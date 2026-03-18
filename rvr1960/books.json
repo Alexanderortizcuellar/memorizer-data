@@ -1,0 +1,332 @@
+[
+  {
+    "index": 1,
+    "name": "G\u00e9nesis",
+    "chapters": 50
+  },
+  {
+    "index": 2,
+    "name": "\u00c9xodo",
+    "chapters": 40
+  },
+  {
+    "index": 3,
+    "name": "Lev\u00edtico",
+    "chapters": 27
+  },
+  {
+    "index": 4,
+    "name": "N\u00fameros",
+    "chapters": 36
+  },
+  {
+    "index": 5,
+    "name": "Deuteronomio",
+    "chapters": 34
+  },
+  {
+    "index": 6,
+    "name": "Josu\u00e9",
+    "chapters": 24
+  },
+  {
+    "index": 7,
+    "name": "Jueces",
+    "chapters": 21
+  },
+  {
+    "index": 8,
+    "name": "Rut",
+    "chapters": 4
+  },
+  {
+    "index": 9,
+    "name": "1 Samuel",
+    "chapters": 31
+  },
+  {
+    "index": 10,
+    "name": "2 Samuel",
+    "chapters": 24
+  },
+  {
+    "index": 11,
+    "name": "1 Reyes",
+    "chapters": 22
+  },
+  {
+    "index": 12,
+    "name": "2 Reyes",
+    "chapters": 25
+  },
+  {
+    "index": 13,
+    "name": "1 Cr\u00f3nicas",
+    "chapters": 29
+  },
+  {
+    "index": 14,
+    "name": "2 Cr\u00f3nicas",
+    "chapters": 36
+  },
+  {
+    "index": 15,
+    "name": "Esdras",
+    "chapters": 10
+  },
+  {
+    "index": 16,
+    "name": "Nehem\u00edas",
+    "chapters": 13
+  },
+  {
+    "index": 17,
+    "name": "Ester",
+    "chapters": 10
+  },
+  {
+    "index": 18,
+    "name": "Job",
+    "chapters": 42
+  },
+  {
+    "index": 19,
+    "name": "Salmos",
+    "chapters": 150
+  },
+  {
+    "index": 20,
+    "name": "Proverbios",
+    "chapters": 31
+  },
+  {
+    "index": 21,
+    "name": "Eclesiast\u00e9s",
+    "chapters": 12
+  },
+  {
+    "index": 22,
+    "name": "Cantares",
+    "chapters": 8
+  },
+  {
+    "index": 23,
+    "name": "Isa\u00edas",
+    "chapters": 66
+  },
+  {
+    "index": 24,
+    "name": "Jerem\u00edas",
+    "chapters": 52
+  },
+  {
+    "index": 25,
+    "name": "Lamentaciones",
+    "chapters": 5
+  },
+  {
+    "index": 26,
+    "name": "Ezequiel",
+    "chapters": 48
+  },
+  {
+    "index": 27,
+    "name": "Daniel",
+    "chapters": 12
+  },
+  {
+    "index": 28,
+    "name": "Oseas",
+    "chapters": 14
+  },
+  {
+    "index": 29,
+    "name": "Joel",
+    "chapters": 3
+  },
+  {
+    "index": 30,
+    "name": "Am\u00f3s",
+    "chapters": 9
+  },
+  {
+    "index": 31,
+    "name": "Abd\u00edas",
+    "chapters": 1
+  },
+  {
+    "index": 32,
+    "name": "Jon\u00e1s",
+    "chapters": 4
+  },
+  {
+    "index": 33,
+    "name": "Miqueas",
+    "chapters": 7
+  },
+  {
+    "index": 34,
+    "name": "Nah\u00fam",
+    "chapters": 3
+  },
+  {
+    "index": 35,
+    "name": "Habacuc",
+    "chapters": 3
+  },
+  {
+    "index": 36,
+    "name": "Sofon\u00edas",
+    "chapters": 3
+  },
+  {
+    "index": 37,
+    "name": "Hageo",
+    "chapters": 2
+  },
+  {
+    "index": 38,
+    "name": "Zacar\u00edas",
+    "chapters": 14
+  },
+  {
+    "index": 39,
+    "name": "Malaqu\u00edas",
+    "chapters": 4
+  },
+  {
+    "index": 40,
+    "name": "S. Mateo",
+    "chapters": 28
+  },
+  {
+    "index": 41,
+    "name": "S. Marcos",
+    "chapters": 16
+  },
+  {
+    "index": 42,
+    "name": "S. Lucas",
+    "chapters": 24
+  },
+  {
+    "index": 43,
+    "name": "S.Juan",
+    "chapters": 21
+  },
+  {
+    "index": 44,
+    "name": "Hechos",
+    "chapters": 28
+  },
+  {
+    "index": 45,
+    "name": "Romanos",
+    "chapters": 16
+  },
+  {
+    "index": 46,
+    "name": "1 Corintios",
+    "chapters": 16
+  },
+  {
+    "index": 47,
+    "name": "2 Corintios",
+    "chapters": 13
+  },
+  {
+    "index": 48,
+    "name": "G\u00e1latas",
+    "chapters": 6
+  },
+  {
+    "index": 49,
+    "name": "Efesios",
+    "chapters": 6
+  },
+  {
+    "index": 50,
+    "name": "Filipenses",
+    "chapters": 4
+  },
+  {
+    "index": 51,
+    "name": "Colosenses",
+    "chapters": 4
+  },
+  {
+    "index": 52,
+    "name": "1 Tesalonicenses",
+    "chapters": 5
+  },
+  {
+    "index": 53,
+    "name": "2 Tesalonicenses",
+    "chapters": 3
+  },
+  {
+    "index": 54,
+    "name": "1 Timoteo",
+    "chapters": 6
+  },
+  {
+    "index": 55,
+    "name": "2 Timoteo",
+    "chapters": 4
+  },
+  {
+    "index": 56,
+    "name": "Tito",
+    "chapters": 3
+  },
+  {
+    "index": 57,
+    "name": "Filem\u00f3n",
+    "chapters": 1
+  },
+  {
+    "index": 58,
+    "name": "Hebreos",
+    "chapters": 13
+  },
+  {
+    "index": 59,
+    "name": "Santiago",
+    "chapters": 5
+  },
+  {
+    "index": 60,
+    "name": "1 Pedro",
+    "chapters": 5
+  },
+  {
+    "index": 61,
+    "name": "2 Pedro",
+    "chapters": 3
+  },
+  {
+    "index": 62,
+    "name": "1 Juan",
+    "chapters": 5
+  },
+  {
+    "index": 63,
+    "name": "2 Juan",
+    "chapters": 1
+  },
+  {
+    "index": 64,
+    "name": "3 Juan",
+    "chapters": 1
+  },
+  {
+    "index": 65,
+    "name": "Judas",
+    "chapters": 1
+  },
+  {
+    "index": 66,
+    "name": "Apocalipsis",
+    "chapters": 22
+  }
+]
