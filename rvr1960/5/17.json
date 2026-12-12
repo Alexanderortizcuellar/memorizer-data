@@ -1,6 +1,11 @@
 {
   "book": "Deuteronomio",
   "chapter": 17,
+  "headings": {
+    "14": [
+      "Instrucciones acerca de un rey"
+    ]
+  },
   "1": "No ofrecer\u00e1s en sacrificio a Jehov\u00e1 tu Dios, buey o cordero en el cual haya falta o alguna cosa mala, pues es abominaci\u00f3n a Jehov\u00e1 tu Dios.",
   "2": "Cuando se hallare en medio de ti, en alguna de tus ciudades que Jehov\u00e1 tu Dios te da, hombre o mujer que haya hecho mal ante los ojos de Jehov\u00e1 tu Dios traspasando su pacto,",
   "3": "que hubiere ido y servido a dioses ajenos, y se hubiere inclinado a ellos, ya sea al sol, o a la luna, o a todo el ej\u00e9rcito del cielo, lo cual yo he prohibido;",

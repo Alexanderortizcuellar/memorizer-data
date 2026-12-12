@@ -1,6 +1,14 @@
 {
   "book": "1 Peter",
   "chapter": 2,
+  "headings": {
+    "1": [
+      "A Living Stone and a Holy People"
+    ],
+    "13": [
+      "Submission to Authority"
+    ]
+  },
   "1": "So put away all malice and all deceit and hypocrisy and envy and all slander.",
   "2": "Like newborn infants, long for the pure spiritual milk, that by it you may grow up into salvation",
   "3": "if indeed you have tasted that the Lord is good.",

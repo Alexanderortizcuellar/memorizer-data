@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 93,
+  "headings": {
+    "1": [
+      "La majestad de Jehov\u00e1"
+    ]
+  },
   "1": "/nJehov\u00e1 reina; se visti\u00f3 de magnificencia; /nJehov\u00e1 se visti\u00f3, se ci\u00f1\u00f3 de poder. /nAfirm\u00f3 tambi\u00e9n el mundo, y no se mover\u00e1.",
   "2": "/nFirme es tu trono desde entonces; /nT\u00fa eres eternamente.",
   "3": "/nAlzaron los r\u00edos, oh Jehov\u00e1, /nLos r\u00edos alzaron su sonido; /nAlzaron los r\u00edos sus ondas.",

@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 132,
+  "headings": {
+    "1": [
+      "Plegaria por bendici\u00f3n sobre el santuario"
+    ]
+  },
   "1": "/nAcu\u00e9rdate, oh Jehov\u00e1, de David, /nY de toda su aflicci\u00f3n;",
   "2": "/nDe c\u00f3mo jur\u00f3 a Jehov\u00e1, /nY prometi\u00f3 al Fuerte de Jacob:",
   "3": "/nNo entrar\u00e9 en la morada de mi casa, /nNi subir\u00e9 sobre el lecho de mi estrado;",

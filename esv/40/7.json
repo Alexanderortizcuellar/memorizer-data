@@ -1,6 +1,29 @@
 {
   "book": "Matthew",
   "chapter": 7,
+  "headings": {
+    "1": [
+      "Judging Others"
+    ],
+    "7": [
+      "Ask, and It Will Be Given"
+    ],
+    "12": [
+      "The Golden Rule"
+    ],
+    "15": [
+      "A Tree and Its Fruit"
+    ],
+    "21": [
+      "I Never Knew You"
+    ],
+    "24": [
+      "Build Your House on the Rock"
+    ],
+    "28": [
+      "The Authority of Jesus"
+    ]
+  },
   "1": "Judge not, that you be not judged.",
   "2": "For with the judgment you pronounce you will be judged, and with the measure you use it will be measured to you.",
   "3": "Why do you see the speck that is in your brother\u2019s eye, but do not notice the log that is in your own eye?",

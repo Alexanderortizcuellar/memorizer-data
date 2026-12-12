@@ -1,6 +1,14 @@
 {
   "book": "Apocalipsis",
   "chapter": 21,
+  "headings": {
+    "1": [
+      "Cielo nuevo y tierra nueva"
+    ],
+    "9": [
+      "La nueva Jerusal\u00e9n"
+    ]
+  },
   "1": "Vi un cielo nuevo y una tierra nueva; porque el primer cielo y la primera tierra pasaron, y el mar ya no exist\u00eda m\u00e1s.",
   "2": "Y yo Juan vi la santa ciudad, la nueva Jerusal\u00e9n, descender del cielo, de Dios, dispuesta como una esposa ataviada para su marido.",
   "3": "Y o\u00ed una gran voz del cielo que dec\u00eda: He aqu\u00ed el tabern\u00e1culo de Dios con los hombres, y \u00e9l morar\u00e1 con ellos; y ellos ser\u00e1n su pueblo, y Dios mismo estar\u00e1 con ellos como su Dios.",

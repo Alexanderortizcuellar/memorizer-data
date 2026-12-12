@@ -1,6 +1,11 @@
 {
   "book": "1 Corintios",
   "chapter": 3,
+  "headings": {
+    "1": [
+      "Colaboradores de Dios"
+    ]
+  },
   "1": "De manera que yo, hermanos, no pude hablaros como a espirituales, sino como a carnales, como a ni\u00f1os en Cristo.",
   "2": "Os di a beber leche, y no vianda; porque a\u00fan no erais capaces, ni sois capaces todav\u00eda,",
   "3": "porque a\u00fan sois carnales; pues habiendo entre vosotros celos, contiendas y disensiones, \u00bfno sois carnales, y and\u00e1is como hombres?",

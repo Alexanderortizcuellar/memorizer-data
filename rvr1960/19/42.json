@@ -1,6 +1,12 @@
 {
   "book": "Salmos",
   "chapter": 42,
+  "headings": {
+    "1": [
+      "LIBRO II",
+      "Mi alma tiene sed de Dios"
+    ]
+  },
   "1": "/nComo el ciervo brama por las corrientes de las aguas, /nAs\u00ed clama por ti, oh Dios, el alma m\u00eda.",
   "2": "/nMi alma tiene sed de Dios, del Dios vivo; /n\u00bfCu\u00e1ndo vendr\u00e9, y me presentar\u00e9 delante de Dios?",
   "3": "/nFueron mis l\u00e1grimas mi pan de d\u00eda y de noche, /nMientras me dicen todos los d\u00edas: \u00bfD\u00f3nde est\u00e1 tu Dios?",

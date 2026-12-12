@@ -1,6 +1,11 @@
 {
   "book": "Proverbios",
   "chapter": 10,
+  "headings": {
+    "1": [
+      "Contraste entre el justo y el malvado"
+    ]
+  },
   "1": "Los proverbios de Salom\u00f3n. /n/nEl hijo sabio alegra al padre, /nPero el hijo necio es tristeza de su madre.",
   "2": "/nLos tesoros de maldad no ser\u00e1n de provecho; /nMas la justicia libra de muerte.",
   "3": "/nJehov\u00e1 no dejar\u00e1 padecer hambre al justo; /nMas la iniquidad lanzar\u00e1 a los imp\u00edos.",

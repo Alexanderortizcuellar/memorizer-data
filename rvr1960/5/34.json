@@ -1,6 +1,11 @@
 {
   "book": "Deuteronomio",
   "chapter": 34,
+  "headings": {
+    "1": [
+      "Muerte y sepultura de Mois\u00e9s"
+    ]
+  },
   "1": "Subi\u00f3 Mois\u00e9s de los campos de Moab al monte Nebo, a la cumbre del Pisga, que est\u00e1 enfrente de Jeric\u00f3; y le mostr\u00f3 Jehov\u00e1 toda la tierra de Galaad hasta Dan,",
   "2": "todo Neftal\u00ed, y la tierra de Efra\u00edn y de Manas\u00e9s, toda la tierra de Jud\u00e1 hasta el mar occidental;",
   "3": "el Neguev, y la llanura, la vega de Jeric\u00f3, ciudad de las palmeras, hasta Zoar.",

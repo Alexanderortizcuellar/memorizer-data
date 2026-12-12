@@ -1,6 +1,20 @@
 {
   "book": "S.Juan",
   "chapter": 3,
+  "headings": {
+    "1": [
+      "Jes\u00fas y Nicodemo"
+    ],
+    "16": [
+      "De tal manera am\u00f3 Dios al mundo"
+    ],
+    "22": [
+      "El amigo del esposo"
+    ],
+    "31": [
+      "El que viene de arriba"
+    ]
+  },
   "1": "Hab\u00eda un hombre de los fariseos que se llamaba Nicodemo, un principal entre los jud\u00edos.",
   "2": "Este vino a Jes\u00fas de noche, y le dijo: Rab\u00ed, sabemos que has venido de Dios como maestro; porque nadie puede hacer estas se\u00f1ales que t\u00fa haces, si no est\u00e1 Dios con \u00e9l.",
   "3": "Respondi\u00f3 Jes\u00fas y le dijo: De cierto, de cierto te digo, que el que no naciere de nuevo, no puede ver el reino de Dios.",

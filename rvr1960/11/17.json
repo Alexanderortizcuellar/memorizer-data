@@ -1,6 +1,14 @@
 {
   "book": "1 Reyes",
   "chapter": 17,
+  "headings": {
+    "1": [
+      "El\u00edas predice la sequ\u00eda"
+    ],
+    "8": [
+      "El\u00edas y la viuda de Sarepta"
+    ]
+  },
   "1": "Entonces El\u00edas tisbita, que era de los moradores de Galaad, dijo a Acab: Vive Jehov\u00e1 Dios de Israel, en cuya presencia estoy, que no habr\u00e1 lluvia ni roc\u00edo en estos a\u00f1os, sino por mi palabra.",
   "2": "Y vino a \u00e9l palabra de Jehov\u00e1, diciendo:",
   "3": "Ap\u00e1rtate de aqu\u00ed, y vu\u00e9lvete al oriente, y esc\u00f3ndete en el arroyo de Querit, que est\u00e1 frente al Jord\u00e1n.",

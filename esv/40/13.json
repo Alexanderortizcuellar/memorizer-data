@@ -1,6 +1,44 @@
 {
   "book": "Matthew",
   "chapter": 13,
+  "headings": {
+    "1": [
+      "The Parable of the Sower"
+    ],
+    "10": [
+      "The Purpose of the Parables"
+    ],
+    "18": [
+      "The Parable of the Sower Explained"
+    ],
+    "24": [
+      "The Parable of the Weeds"
+    ],
+    "31": [
+      "The Mustard Seed and the Leaven"
+    ],
+    "34": [
+      "Prophecy and Parables"
+    ],
+    "36": [
+      "The Parable of the Weeds Explained"
+    ],
+    "44": [
+      "The Parable of the Hidden Treasure"
+    ],
+    "45": [
+      "The Parable of the Pearl of Great Value"
+    ],
+    "47": [
+      "The Parable of the Net"
+    ],
+    "51": [
+      "New and Old Treasures"
+    ],
+    "53": [
+      "Jesus Rejected at Nazareth"
+    ]
+  },
   "1": "That same day Jesus went out of the house and sat beside the sea.",
   "2": "And great crowds gathered about him, so that he got into a boat and sat down. And the whole crowd stood on the beach.",
   "3": "And he told them many things in parables, saying : A sower went out to sow.",

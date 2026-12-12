@@ -1,6 +1,20 @@
 {
   "book": "Numbers",
   "chapter": 14,
+  "headings": {
+    "1": [
+      "The People Rebel"
+    ],
+    "13": [
+      "Moses Intercedes for the People"
+    ],
+    "20": [
+      "God Promises Judgment"
+    ],
+    "39": [
+      "Israel Defeated in Battle"
+    ]
+  },
   "1": "Then all the congregation raised a loud cry, and the people wept that night.",
   "2": "And all the people of Israel grumbled against Moses and Aaron. The whole congregation said to them, Would that we had died in the land of Egypt! Or would that we had died in this wilderness!",
   "3": "Why is the Lord bringing us into this land, to fall by the sword? Our wives and our little ones will become a prey. Would it not be better for us to go back to Egypt?",

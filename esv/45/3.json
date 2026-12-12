@@ -1,6 +1,17 @@
 {
   "book": "Romans",
   "chapter": 3,
+  "headings": {
+    "1": [
+      "God's Righteousness Upheld"
+    ],
+    "9": [
+      "No One Is Righteous"
+    ],
+    "21": [
+      "The Righteousness of God Through Faith"
+    ]
+  },
   "1": "Then what advantage has the Jew? Or what is the value of circumcision?",
   "2": "Much in every way. To begin with, the Jews were entrusted with the oracles of God.",
   "3": "What if some were unfaithful? Does their faithlessness nullify the faithfulness of God?",

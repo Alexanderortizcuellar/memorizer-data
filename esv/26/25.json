@@ -1,6 +1,20 @@
 {
   "book": "Ezekiel",
   "chapter": 25,
+  "headings": {
+    "1": [
+      "Prophecy Against Ammon"
+    ],
+    "8": [
+      "Prophecy Against Moab and Seir"
+    ],
+    "12": [
+      "Prophecy Against Edom"
+    ],
+    "15": [
+      "Prophecy Against Philistia"
+    ]
+  },
   "1": "The word of the Lord came to me:",
   "2": "Son of man, set your face toward the Ammonites and prophesy against them.",
   "3": "Say to the Ammonites, Hear the word of the Lord God : Thus says the Lord God, Because you said, Aha! over my sanctuary when it was profaned, and over the land of Israel when it was made desolate, and over the house of Judah when they went into exile,",

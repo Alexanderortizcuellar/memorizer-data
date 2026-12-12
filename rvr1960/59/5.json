@@ -1,6 +1,14 @@
 {
   "book": "Santiago",
   "chapter": 5,
+  "headings": {
+    "1": [
+      "Contra los ricos opresores"
+    ],
+    "7": [
+      "Sed pacientes y orad"
+    ]
+  },
   "1": "\u00a1Vamos ahora, ricos! Llorad y aullad por las miserias que os vendr\u00e1n.",
   "2": "Vuestras riquezas est\u00e1n podridas, y vuestras ropas est\u00e1n comidas de polilla.",
   "3": "Vuestro oro y plata est\u00e1n enmohecidos; y su moho testificar\u00e1 contra vosotros, y devorar\u00e1 del todo vuestras carnes como fuego. Hab\u00e9is acumulado tesoros para los d\u00edas postreros.",

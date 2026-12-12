@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 27,
+  "headings": {
+    "1": [
+      "Jehov\u00e1 es mi luz y mi salvaci\u00f3n"
+    ]
+  },
   "1": "/nJehov\u00e1 es mi luz y mi salvaci\u00f3n; \u00bfde qui\u00e9n temer\u00e9? /nJehov\u00e1 es la fortaleza de mi vida; \u00bfde qui\u00e9n he de atemorizarme?",
   "2": "/nCuando se juntaron contra m\u00ed los malignos, mis angustiadores y mis enemigos, /nPara comer mis carnes, ellos tropezaron y cayeron.",
   "3": "/nAunque un ej\u00e9rcito acampe contra m\u00ed, /nNo temer\u00e1 mi coraz\u00f3n; /nAunque contra m\u00ed se levante guerra, /nYo estar\u00e9 confiado.",

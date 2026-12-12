@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 70,
+  "headings": {
+    "1": [
+      "S\u00faplica por la liberaci\u00f3n"
+    ]
+  },
   "1": "/nOh Dios, acude a librarme; /nApres\u00farate, oh Dios, a socorrerme.",
   "2": "/nSean avergonzados y confundidos /nLos que buscan mi vida; /nSean vueltos atr\u00e1s y avergonzados /nLos que mi mal desean.",
   "3": "/nSean vueltos atr\u00e1s, en pago de su afrenta hecha, /nLos que dicen: \u00a1Ah! \u00a1Ah!",

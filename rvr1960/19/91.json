@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 91,
+  "headings": {
+    "1": [
+      "Morando bajo la sombra del Omnipotente"
+    ]
+  },
   "1": "/nEl que habita al abrigo del Alt\u00edsimo /nMorar\u00e1 bajo la sombra del Omnipotente.",
   "2": "/nDir\u00e9 yo a Jehov\u00e1: Esperanza m\u00eda, y castillo m\u00edo; /nMi Dios, en quien confiar\u00e9.",
   "3": "/nEl te librar\u00e1 del lazo del cazador, /nDe la peste destructora.",

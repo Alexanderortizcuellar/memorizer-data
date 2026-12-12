@@ -1,6 +1,14 @@
 {
   "book": "2 Reyes",
   "chapter": 22,
+  "headings": {
+    "1": [
+      "Reinado de Jos\u00edas"
+    ],
+    "3": [
+      "Hallazgo del libro de la ley"
+    ]
+  },
   "1": "Cuando Jos\u00edas comenz\u00f3 a reinar era de ocho a\u00f1os, y rein\u00f3 en Jerusal\u00e9n treinta y un a\u00f1os. El nombre de su madre fue Jedida hija de Ada\u00eda, de Boscat.",
   "2": "E hizo lo recto ante los ojos de Jehov\u00e1, y anduvo en todo el camino de David su padre, sin apartarse a derecha ni a izquierda.",
   "3": "A los dieciocho a\u00f1os del rey Jos\u00edas, envi\u00f3 el rey a Saf\u00e1n hijo de Azal\u00eda, hijo de Mesulam, escriba, a la casa de Jehov\u00e1, diciendo:",

@@ -1,6 +1,23 @@
 {
   "book": "S. Lucas",
   "chapter": 2,
+  "headings": {
+    "1": [
+      "Nacimiento de Jes\u00fas"
+    ],
+    "8": [
+      "Los \u00e1ngeles y los pastores"
+    ],
+    "21": [
+      "Presentaci\u00f3n de Jes\u00fas en el templo"
+    ],
+    "39": [
+      "El regreso a Nazaret"
+    ],
+    "41": [
+      "El ni\u00f1o Jes\u00fas en el templo"
+    ]
+  },
   "1": "Aconteci\u00f3 en aquellos d\u00edas, que se promulg\u00f3 un edicto de parte de Augusto C\u00e9sar, que todo el mundo fuese empadronado.",
   "2": "Este primer censo se hizo siendo Cirenio gobernador de Siria.",
   "3": "E iban todos para ser empadronados, cada uno a su ciudad.",

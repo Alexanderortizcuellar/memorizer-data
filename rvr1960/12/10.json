@@ -1,6 +1,14 @@
 {
   "book": "2 Reyes",
   "chapter": 10,
+  "headings": {
+    "1": [
+      "Jeh\u00fa extermina la casa de Acab"
+    ],
+    "18": [
+      "Jeh\u00fa extermina el culto de Baal"
+    ]
+  },
   "1": "Ten\u00eda Acab en Samaria setenta hijos; y Jeh\u00fa escribi\u00f3 cartas y las envi\u00f3 a Samaria a los principales de Jezreel, a los ancianos y a los ayos de Acab, diciendo:",
   "2": "Inmediatamente que lleguen estas cartas a vosotros los que ten\u00e9is a los hijos de vuestro se\u00f1or, y los que tienen carros y gente de a caballo, la ciudad fortificada, y las armas,",
   "3": "escoged al mejor y al m\u00e1s recto de los hijos de vuestro se\u00f1or, y ponedlo en el trono de su padre, y pelead por la casa de vuestro se\u00f1or.",

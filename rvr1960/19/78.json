@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 78,
+  "headings": {
+    "1": [
+      "Fidelidad de Dios hacia su pueblo infiel"
+    ]
+  },
   "1": "/nEscucha, pueblo m\u00edo, mi ley; /nInclinad vuestro o\u00eddo a las palabras de mi boca.",
   "2": "/nAbrir\u00e9 mi boca en proverbios; /nHablar\u00e9 cosas escondidas desde tiempos antiguos,",
   "3": "/nLas cuales hemos o\u00eddo y entendido; /nQue nuestros padres nos las contaron.",

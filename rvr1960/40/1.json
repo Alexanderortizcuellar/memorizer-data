@@ -1,6 +1,14 @@
 {
   "book": "S. Mateo",
   "chapter": 1,
+  "headings": {
+    "1": [
+      "Genealog\u00eda de Jesucristo"
+    ],
+    "18": [
+      "Nacimiento de Jesucristo"
+    ]
+  },
   "1": "Libro de la genealog\u00eda de Jesucristo, hijo de David, hijo de Abraham.",
   "2": "Abraham engendr\u00f3 a Isaac, Isaac a Jacob, y Jacob a Jud\u00e1 y a sus hermanos.",
   "3": "Jud\u00e1 engendr\u00f3 de Tamar a Fares y a Zara, Fares a Esrom, y Esrom a Aram.",

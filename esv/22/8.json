@@ -1,6 +1,24 @@
 {
   "book": "Song of Solomon",
   "chapter": 8,
+  "headings": {
+    "1": [
+      "Longing for Her Beloved"
+    ],
+    "8": [
+      "Final Advice",
+      "Others"
+    ],
+    "10": [
+      "She"
+    ],
+    "13": [
+      "He"
+    ],
+    "14": [
+      "She"
+    ]
+  },
   "1": "Oh that you were like a brother to me who nursed at my mother\u2019s breasts! If I found you outside, I would kiss you, and none would despise me.",
   "2": "I would lead you and bring you into the house of my mother  she who used to teach me. I would give you spiced wine to drink, the juice of my pomegranate.",
   "3": "His left hand is under my head, and his right hand embraces me!",

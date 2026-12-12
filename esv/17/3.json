@@ -1,6 +1,11 @@
 {
   "book": "Esther",
   "chapter": 3,
+  "headings": {
+    "1": [
+      "Haman Plots Against the Jews"
+    ]
+  },
   "1": "After these things King Ahasuerus promoted Haman the Agagite, the son of Hammedatha, and advanced him and set his throne above all the officials who were with him.",
   "2": "And all the king\u2019s servants who were at the king\u2019s gate bowed down and paid homage to Haman, for the king had so commanded concerning him. But Mordecai did not bow down or pay homage.",
   "3": "Then the king\u2019s servants who were at the king\u2019s gate said to Mordecai, Why do you transgress the king\u2019s command?",

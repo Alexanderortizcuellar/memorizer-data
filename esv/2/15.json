@@ -1,6 +1,14 @@
 {
   "book": "Exodus",
   "chapter": 15,
+  "headings": {
+    "1": [
+      "The Song of Moses"
+    ],
+    "22": [
+      "Bitter Water Made Sweet"
+    ]
+  },
   "1": "Then Moses and the people of Israel sang this song to the Lord, saying, I will sing to the Lord, for he has triumphed gloriously; the horse and his rider he has thrown into the sea.",
   "2": "The Lord is my strength and my song, and he has become my salvation; this is my God, and I will praise him, my father\u2019s God, and I will exalt him.",
   "3": "The Lord is a man of war; the Lord is his name.",

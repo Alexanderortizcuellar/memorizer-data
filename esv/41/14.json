@@ -1,6 +1,41 @@
 {
   "book": "Mark",
   "chapter": 14,
+  "headings": {
+    "1": [
+      "The Plot to Kill Jesus"
+    ],
+    "3": [
+      "Jesus Anointed at Bethany"
+    ],
+    "10": [
+      "Judas to Betray Jesus"
+    ],
+    "12": [
+      "The Passover with the Disciples"
+    ],
+    "22": [
+      "Institution of the Lord's Supper"
+    ],
+    "26": [
+      "Jesus Foretells Peter's Denial"
+    ],
+    "32": [
+      "Jesus Prays in Gethsemane"
+    ],
+    "43": [
+      "Betrayal and Arrest of Jesus"
+    ],
+    "51": [
+      "A Young Man Flees"
+    ],
+    "53": [
+      "Jesus Before the Council"
+    ],
+    "66": [
+      "Peter Denies Jesus"
+    ]
+  },
   "1": "It was now two days before the Passover and the Feast of Unleavened Bread. And the chief priests and the scribes were seeking how to arrest him by stealth and kill him,",
   "2": "for they said, Not during the feast, lest there be an uproar from the people.",
   "3": "And while he was at Bethany in the house of Simon the leper, as he was reclining at table, a woman came with an alabaster flask of ointment of pure nard, very costly, and she broke the flask and poured it over his head.",

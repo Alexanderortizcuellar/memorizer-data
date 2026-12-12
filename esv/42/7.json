@@ -1,6 +1,20 @@
 {
   "book": "Luke",
   "chapter": 7,
+  "headings": {
+    "1": [
+      "Jesus Heals a Centurion's Servant"
+    ],
+    "11": [
+      "Jesus Raises a Widow's Son"
+    ],
+    "18": [
+      "Messengers from John the Baptist"
+    ],
+    "36": [
+      "A Sinful Woman Forgiven"
+    ]
+  },
   "1": "After he had finished all his sayings in the hearing of the people, he entered Capernaum.",
   "2": "Now a centurion had a servant who was sick and at the point of death, who was highly valued by him.",
   "3": "When the centurion heard about Jesus, he sent to him elders of the Jews, asking him to come and heal his servant.",

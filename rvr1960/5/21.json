@@ -1,6 +1,14 @@
 {
   "book": "Deuteronomio",
   "chapter": 21,
+  "headings": {
+    "1": [
+      "Expiaci\u00f3n de un asesinato cuyo autor se desconoce"
+    ],
+    "10": [
+      "Diversas leyes"
+    ]
+  },
   "1": "Si en la tierra que Jehov\u00e1 tu Dios te da para que la poseas, fuere hallado alguien muerto, tendido en el campo, y no se supiere qui\u00e9n lo mat\u00f3,",
   "2": "entonces tus ancianos y tus jueces saldr\u00e1n y medir\u00e1n la distancia hasta las ciudades que est\u00e1n alrededor del muerto.",
   "3": "Y los ancianos de la ciudad m\u00e1s cercana al lugar donde fuere hallado el muerto, tomar\u00e1n de las vacas una becerra que no haya trabajado, que no haya llevado yugo;",

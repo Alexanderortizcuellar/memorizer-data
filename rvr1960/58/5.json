@@ -1,6 +1,11 @@
 {
   "book": "Hebreos",
   "chapter": 5,
+  "headings": {
+    "11": [
+      "Advertencia contra la apostas\u00eda"
+    ]
+  },
   "1": "Porque todo sumo sacerdote tomado de entre los hombres es constituido a favor de los hombres en lo que a Dios se refiere, para que presente ofrendas y sacrificios por los pecados;",
   "2": "para que se muestre paciente con los ignorantes y extraviados, puesto que \u00e9l tambi\u00e9n est\u00e1 rodeado de debilidad;",
   "3": "y por causa de ella debe ofrecer por los pecados, tanto por s\u00ed mismo como tambi\u00e9n por el pueblo.",

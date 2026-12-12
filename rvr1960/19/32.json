@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 32,
+  "headings": {
+    "1": [
+      "La dicha del perd\u00f3n"
+    ]
+  },
   "1": "/nBienaventurado aquel cuya transgresi\u00f3n ha sido perdonada, y cubierto su pecado.",
   "2": "/nBienaventurado el hombre a quien Jehov\u00e1 no culpa de iniquidad, /nY en cuyo esp\u00edritu no hay enga\u00f1o.",
   "3": "/nMientras call\u00e9, se envejecieron mis huesos /nEn mi gemir todo el d\u00eda.",

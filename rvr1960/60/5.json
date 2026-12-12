@@ -1,6 +1,14 @@
 {
   "book": "1 Pedro",
   "chapter": 5,
+  "headings": {
+    "1": [
+      "Apacentad la grey de Dios"
+    ],
+    "12": [
+      "Salutaciones finales"
+    ]
+  },
   "1": "Ruego a los ancianos que est\u00e1n entre vosotros, yo anciano tambi\u00e9n con ellos, y testigo de los padecimientos de Cristo, que soy tambi\u00e9n participante de la gloria que ser\u00e1 revelada:",
   "2": "Apacentad la grey de Dios que est\u00e1 entre vosotros, cuidando de ella, no por fuerza, sino voluntariamente; no por ganancia deshonesta, sino con \u00e1nimo pronto;",
   "3": "no como teniendo se\u00f1or\u00edo sobre los que est\u00e1n a vuestro cuidado, sino siendo ejemplos de la grey.",

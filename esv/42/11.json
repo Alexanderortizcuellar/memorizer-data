@@ -1,6 +1,29 @@
 {
   "book": "Luke",
   "chapter": 11,
+  "headings": {
+    "1": [
+      "The Lord's Prayer"
+    ],
+    "14": [
+      "Jesus and Beelzebul"
+    ],
+    "24": [
+      "Return of an Unclean Spirit"
+    ],
+    "27": [
+      "True Blessedness"
+    ],
+    "29": [
+      "The Sign of Jonah"
+    ],
+    "33": [
+      "The Light in You"
+    ],
+    "37": [
+      "Woes to the Pharisees and Lawyers"
+    ]
+  },
   "1": "Now Jesus was praying in a certain place, and when he finished, one of his disciples said to him, Lord, teach us to pray, as John taught his disciples.",
   "2": "And he said to them, When you pray, say : Father, hallowed be your name. Your kingdom come.",
   "3": "Give us each day our daily bread,",

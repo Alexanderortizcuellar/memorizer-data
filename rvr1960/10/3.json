@@ -1,6 +1,17 @@
 {
   "book": "2 Samuel",
   "chapter": 3,
+  "headings": {
+    "2": [
+      "Hijos de David nacidos en Hebr\u00f3n"
+    ],
+    "6": [
+      "Abner pacta con David en Hebr\u00f3n"
+    ],
+    "22": [
+      "Joab mata a Abner"
+    ]
+  },
   "1": "Hubo larga guerra entre la casa de Sa\u00fal y la casa de David; pero David se iba fortaleciendo, y la casa de Sa\u00fal se iba debilitando.",
   "2": "Y nacieron hijos a David en Hebr\u00f3n; su primog\u00e9nito fue Amn\u00f3n, de Ahinoam jezreelita;",
   "3": "su segundo Quileab, de Abigail la mujer de Nabal el de Carmel; el tercero, Absal\u00f3n hijo de Maaca, hija de Talmai rey de Gesur;",

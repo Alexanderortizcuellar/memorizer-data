@@ -1,6 +1,17 @@
 {
   "book": "2 Reyes",
   "chapter": 6,
+  "headings": {
+    "1": [
+      "Eliseo hace flotar el hacha"
+    ],
+    "8": [
+      "Eliseo y los sirios"
+    ],
+    "24": [
+      "Eliseo y el sitio de Samaria"
+    ]
+  },
   "1": "Los hijos de los profetas dijeron a Eliseo: He aqu\u00ed, el lugar en que moramos contigo nos es estrecho.",
   "2": "Vamos ahora al Jord\u00e1n, y tomemos de all\u00ed cada uno una viga, y hagamos all\u00ed lugar en que habitemos. Y \u00e9l dijo: Andad.",
   "3": "Y dijo uno: Te rogamos que vengas con tus siervos. Y \u00e9l respondi\u00f3: Yo ir\u00e9.",

@@ -1,6 +1,11 @@
 {
   "book": "2 Pedro",
   "chapter": 3,
+  "headings": {
+    "1": [
+      "El d\u00eda del Se\u00f1or vendr\u00e1"
+    ]
+  },
   "1": "Amados, esta es la segunda carta que os escribo, y en ambas despierto con exhortaci\u00f3n vuestro limpio entendimiento,",
   "2": "para que teng\u00e1is memoria de las palabras que antes han sido dichas por los santos profetas, y del mandamiento del Se\u00f1or y Salvador dado por vuestros ap\u00f3stoles;",
   "3": "sabiendo primero esto, que en los postreros d\u00edas vendr\u00e1n burladores, andando seg\u00fan sus propias concupiscencias,",

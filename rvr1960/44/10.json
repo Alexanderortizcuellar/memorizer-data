@@ -1,6 +1,11 @@
 {
   "book": "Hechos",
   "chapter": 10,
+  "headings": {
+    "1": [
+      "Pedro y Cornelio"
+    ]
+  },
   "1": "Hab\u00eda en Cesarea un hombre llamado Cornelio, centuri\u00f3n de la compa\u00f1\u00eda llamada la Italiana,",
   "2": "piadoso y temeroso de Dios con toda su casa, y que hac\u00eda muchas limosnas al pueblo, y oraba a Dios siempre.",
   "3": "Este vio claramente en una visi\u00f3n, como a la hora novena del d\u00eda, que un \u00e1ngel de Dios entraba donde \u00e9l estaba, y le dec\u00eda: Cornelio.",

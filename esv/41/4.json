@@ -1,6 +1,26 @@
 {
   "book": "Mark",
   "chapter": 4,
+  "headings": {
+    "1": [
+      "The Parable of the Sower"
+    ],
+    "10": [
+      "The Purpose of the Parables"
+    ],
+    "21": [
+      "A Lamp Under a Basket"
+    ],
+    "26": [
+      "The Parable of the Seed Growing"
+    ],
+    "30": [
+      "The Parable of the Mustard Seed"
+    ],
+    "35": [
+      "Jesus Calms a Storm"
+    ]
+  },
   "1": "Again he began to teach beside the sea. And a very large crowd gathered about him, so that he got into a boat and sat in it on the sea, and the whole crowd was beside the sea on the land.",
   "2": "And he was teaching them many things in parables, and in his teaching he said to them :",
   "3": "Listen! Behold, a sower went out to sow.",

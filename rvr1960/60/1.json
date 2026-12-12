@@ -1,6 +1,17 @@
 {
   "book": "1 Pedro",
   "chapter": 1,
+  "headings": {
+    "1": [
+      "Salutaci\u00f3n"
+    ],
+    "3": [
+      "Una esperanza viva"
+    ],
+    "13": [
+      "Llamamiento a una vida santa"
+    ]
+  },
   "1": "Pedro, ap\u00f3stol de Jesucristo, a los expatriados de la dispersi\u00f3n en el Ponto, Galacia, Capadocia, Asia y Bitinia,",
   "2": "elegidos seg\u00fan la presciencia de Dios Padre en santificaci\u00f3n del Esp\u00edritu, para obedecer y ser rociados con la sangre de Jesucristo: Gracia y paz os sean multiplicadas.",
   "3": "Bendito el Dios y Padre de nuestro Se\u00f1or Jesucristo, que seg\u00fan su grande misericordia nos hizo renacer para una esperanza viva, por la resurrecci\u00f3n de Jesucristo de los muertos,",

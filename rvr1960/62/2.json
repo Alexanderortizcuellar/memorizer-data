@@ -1,6 +1,17 @@
 {
   "book": "1 Juan",
   "chapter": 2,
+  "headings": {
+    "1": [
+      "Cristo, nuestro abogado"
+    ],
+    "7": [
+      "El nuevo mandamiento"
+    ],
+    "18": [
+      "El anticristo"
+    ]
+  },
   "1": "Hijitos m\u00edos, estas cosas os escribo para que no pequ\u00e9is; y si alguno hubiere pecado, abogado tenemos para con el Padre, a Jesucristo el justo.",
   "2": "Y \u00e9l es la propiciaci\u00f3n por nuestros pecados; y no solamente por los nuestros, sino tambi\u00e9n por los de todo el mundo.",
   "3": "Y en esto sabemos que nosotros le conocemos, si guardamos sus mandamientos.",

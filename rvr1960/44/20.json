@@ -1,6 +1,20 @@
 {
   "book": "Hechos",
   "chapter": 20,
+  "headings": {
+    "1": [
+      "Viaje de Pablo a Macedonia y Grecia"
+    ],
+    "7": [
+      "Visita de despedida de Pablo en Troas"
+    ],
+    "13": [
+      "Viaje de Troas a Mileto"
+    ],
+    "17": [
+      "Discurso de despedida de Pablo en Mileto"
+    ]
+  },
   "1": "Despu\u00e9s que ces\u00f3 el alboroto, llam\u00f3 Pablo a los disc\u00edpulos, y habi\u00e9ndolos exhortado y abrazado, se despidi\u00f3 y sali\u00f3 para ir a Macedonia.",
   "2": "Y despu\u00e9s de recorrer aquellas regiones, y de exhortarles con abundancia de palabras, lleg\u00f3 a Grecia.",
   "3": "Despu\u00e9s de haber estado all\u00ed tres meses, y si\u00e9ndole puestas asechanzas por los jud\u00edos para cuando se embarcase para Siria, tom\u00f3 la decisi\u00f3n de volver por Macedonia.",

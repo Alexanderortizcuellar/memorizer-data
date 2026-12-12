@@ -1,6 +1,14 @@
 {
   "book": "Deuteronomio",
   "chapter": 14,
+  "headings": {
+    "3": [
+      "Animales limpios e inmundos"
+    ],
+    "22": [
+      "La ley del diezmo"
+    ]
+  },
   "1": "Hijos sois de Jehov\u00e1 vuestro Dios; no os sajar\u00e9is, ni os rapar\u00e9is a causa de muerto.",
   "2": "Porque eres pueblo santo a Jehov\u00e1 tu Dios, y Jehov\u00e1 te ha escogido para que le seas un pueblo \u00fanico de entre todos los pueblos que est\u00e1n sobre la tierra.",
   "3": "Nada abominable comer\u00e1s.",

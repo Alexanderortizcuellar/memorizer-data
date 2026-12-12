@@ -1,6 +1,11 @@
 {
   "book": "2 Samuel",
   "chapter": 24,
+  "headings": {
+    "1": [
+      "David censa al pueblo"
+    ]
+  },
   "1": "Volvi\u00f3 a encenderse la ira de Jehov\u00e1 contra Israel, e incit\u00f3 a David contra ellos a que dijese: Ve, haz un censo de Israel y de Jud\u00e1.",
   "2": "Y dijo el rey a Joab, general del ej\u00e9rcito que estaba con \u00e9l: Recorre ahora todas las tribus de Israel, desde Dan hasta Beerseba, y haz un censo del pueblo, para que yo sepa el n\u00famero de la gente.",
   "3": "Joab respondi\u00f3 al rey: A\u00f1ada Jehov\u00e1 tu Dios al pueblo cien veces tanto como son, y que lo vea mi se\u00f1or el rey; mas \u00bfpor qu\u00e9 se complace en esto mi se\u00f1or el rey?",

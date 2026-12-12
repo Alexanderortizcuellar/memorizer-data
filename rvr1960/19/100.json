@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 100,
+  "headings": {
+    "1": [
+      "Exhortaci\u00f3n a la gratitud"
+    ]
+  },
   "1": "/nCantad alegres a Dios, habitantes de toda la tierra.",
   "2": "/nServid a Jehov\u00e1 con alegr\u00eda; /nVenid ante su presencia con regocijo.",
   "3": "/nReconoced que Jehov\u00e1 es Dios; /nEl nos hizo, y no nosotros a nosotros mismos; /nPueblo suyo somos, y ovejas de su prado.",

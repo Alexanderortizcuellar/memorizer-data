@@ -1,6 +1,17 @@
 {
   "book": "N\u00fameros",
   "chapter": 5,
+  "headings": {
+    "1": [
+      "Todo inmundo es echado fuera del campamento"
+    ],
+    "5": [
+      "Ley sobre la restituci\u00f3n"
+    ],
+    "11": [
+      "Ley sobre los celos"
+    ]
+  },
   "1": "Jehov\u00e1 habl\u00f3 a Mois\u00e9s, diciendo:",
   "2": "Manda a los hijos de Israel que echen del campamento a todo leproso, y a todos los que padecen flujo de semen, y a todo contaminado con muerto.",
   "3": "As\u00ed a hombres como a mujeres echar\u00e9is; fuera del campamento los echar\u00e9is, para que no contaminen el campamento de aquellos entre los cuales yo habito.",

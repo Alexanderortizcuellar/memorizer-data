@@ -1,6 +1,29 @@
 {
   "book": "Joshua",
   "chapter": 19,
+  "headings": {
+    "1": [
+      "The Inheritance for Simeon"
+    ],
+    "10": [
+      "The Inheritance for Zebulun"
+    ],
+    "17": [
+      "The Inheritance for Issachar"
+    ],
+    "24": [
+      "The Inheritance for Asher"
+    ],
+    "32": [
+      "The Inheritance for Naphtali"
+    ],
+    "40": [
+      "The Inheritance for Dan"
+    ],
+    "49": [
+      "The Inheritance for Joshua"
+    ]
+  },
   "1": "The second lot came out for Simeon, for the tribe of the people of Simeon, according to their clans, and their inheritance was in the midst of the inheritance of the people of Judah.",
   "2": "And they had for their inheritance Beersheba, Sheba, Moladah,",
   "3": "Hazar shual, Balah, Ezem,",

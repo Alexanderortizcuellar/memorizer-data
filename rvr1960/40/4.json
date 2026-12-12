@@ -1,6 +1,14 @@
 {
   "book": "S. Mateo",
   "chapter": 4,
+  "headings": {
+    "1": [
+      "Tentaci\u00f3n de Jes\u00fas"
+    ],
+    "12": [
+      "Jes\u00fas principia su ministerio"
+    ]
+  },
   "1": "Entonces Jes\u00fas fue llevado por el Esp\u00edritu al desierto, para ser tentado por el diablo.",
   "2": "Y despu\u00e9s de haber ayunado cuarenta d\u00edas y cuarenta noches, tuvo hambre.",
   "3": "Y vino a \u00e9l el tentador, y le dijo: Si eres Hijo de Dios, di que estas piedras se conviertan en pan.",

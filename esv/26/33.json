@@ -1,6 +1,17 @@
 {
   "book": "Ezekiel",
   "chapter": 33,
+  "headings": {
+    "1": [
+      "Ezekiel Is Israel's Watchman"
+    ],
+    "10": [
+      "Why Will You Die, Israel?"
+    ],
+    "21": [
+      "Jerusalem Struck Down"
+    ]
+  },
   "1": "The word of the Lord came to me:",
   "2": "Son of man, speak to your people and say to them, If I bring the sword upon a land, and the people of the land take a man from among them, and make him their watchman,",
   "3": "and if he sees the sword coming upon the land and blows the trumpet and warns the people,",

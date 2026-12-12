@@ -1,6 +1,11 @@
 {
   "book": "1 Samuel",
   "chapter": 17,
+  "headings": {
+    "1": [
+      "David mata a Goliat"
+    ]
+  },
   "1": "Los filisteos juntaron sus ej\u00e9rcitos para la guerra, y se congregaron en Soco, que es de Jud\u00e1, y acamparon entre Soco y Azeca, en Efes-damim.",
   "2": "Tambi\u00e9n Sa\u00fal y los hombres de Israel se juntaron, y acamparon en el valle de Ela, y se pusieron en orden de batalla contra los filisteos.",
   "3": "Y los filisteos estaban sobre un monte a un lado, e Israel estaba sobre otro monte al otro lado, y el valle entre ellos.",

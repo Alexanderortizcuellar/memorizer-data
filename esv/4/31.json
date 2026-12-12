@@ -1,6 +1,11 @@
 {
   "book": "Numbers",
   "chapter": 31,
+  "headings": {
+    "1": [
+      "Vengeance on Midian"
+    ]
+  },
   "1": "The Lord spoke to Moses, saying,",
   "2": "Avenge the people of Israel on the Midianites. Afterward you shall be gathered to your people.",
   "3": "So Moses spoke to the people, saying, Arm men from among you for the war, that they may go against Midian to execute the Lord \u2019s vengeance on Midian.",

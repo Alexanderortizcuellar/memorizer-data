@@ -1,6 +1,11 @@
 {
   "book": "2 Samuel",
   "chapter": 19,
+  "headings": {
+    "1": [
+      "David vuelve a Jerusal\u00e9n"
+    ]
+  },
   "1": "Dieron aviso a Joab: He aqu\u00ed el rey llora, y hace duelo por Absal\u00f3n.",
   "2": "Y se volvi\u00f3 aquel d\u00eda la victoria en luto para todo el pueblo; porque oy\u00f3 decir el pueblo aquel d\u00eda que el rey ten\u00eda dolor por su hijo.",
   "3": "Y entr\u00f3 el pueblo aquel d\u00eda en la ciudad escondidamente, como suele entrar a escondidas el pueblo avergonzado que ha huido de la batalla.",

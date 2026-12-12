@@ -1,6 +1,17 @@
 {
   "book": "1 Juan",
   "chapter": 5,
+  "headings": {
+    "1": [
+      "La fe que vence al mundo"
+    ],
+    "6": [
+      "El testimonio del Esp\u00edritu"
+    ],
+    "13": [
+      "El conocimiento de la vida eterna"
+    ]
+  },
   "1": "Todo aquel que cree que Jes\u00fas es el Cristo, es nacido de Dios; y todo aquel que ama al que engendr\u00f3, ama tambi\u00e9n al que ha sido engendrado por \u00e9l.",
   "2": "En esto conocemos que amamos a los hijos de Dios, cuando amamos a Dios, y guardamos sus mandamientos.",
   "3": "Pues este es el amor a Dios, que guardemos sus mandamientos; y sus mandamientos no son gravosos.",

@@ -1,6 +1,11 @@
 {
   "book": "Job",
   "chapter": 14,
+  "headings": {
+    "1": [
+      "Job discurre sobre la brevedad de la vida"
+    ]
+  },
   "1": "El hombre nacido de mujer, /nCorto de d\u00edas, y hastiado de sinsabores,",
   "2": "Sale como una flor y es cortado, /nY huye como la sombra y no permanece.",
   "3": "\u00bfSobre \u00e9ste abres tus ojos, /nY me traes a juicio contigo?",

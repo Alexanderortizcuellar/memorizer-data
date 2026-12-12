@@ -1,6 +1,11 @@
 {
   "book": "Hechos",
   "chapter": 7,
+  "headings": {
+    "1": [
+      "Defensa y muerte de Esteban"
+    ]
+  },
   "1": "El sumo sacerdote dijo entonces: \u00bfEs esto as\u00ed?",
   "2": "Y \u00e9l dijo: Varones hermanos y padres, o\u00edd: El Dios de la gloria apareci\u00f3 a nuestro padre Abraham, estando en Mesopotamia, antes que morase en Har\u00e1n,",
   "3": "y le dijo: Sal de tu tierra y de tu parentela, y ven a la tierra que yo te mostrar\u00e9.",

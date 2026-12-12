@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 8,
+  "headings": {
+    "1": [
+      "La gloria de Dios y la honra del hombre"
+    ]
+  },
   "1": "/n\u00a1Oh Jehov\u00e1, Se\u00f1or nuestro, /nCu\u00e1n glorioso es tu nombre en toda la tierra! /nHas puesto tu gloria sobre los cielos;",
   "2": "/nDe la boca de los ni\u00f1os y de los que maman, fundaste la fortaleza, /nA causa de tus enemigos, /nPara hacer callar al enemigo y al vengativo.",
   "3": "/nCuando veo tus cielos, obra de tus dedos, /nLa luna y las estrellas que t\u00fa formaste,",

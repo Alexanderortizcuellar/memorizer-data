@@ -1,6 +1,23 @@
 {
   "book": "S.Juan",
   "chapter": 20,
+  "headings": {
+    "1": [
+      "La resurrecci\u00f3n"
+    ],
+    "11": [
+      "Jes\u00fas se aparece a Mar\u00eda Magdalena"
+    ],
+    "19": [
+      "Jes\u00fas se aparece a los disc\u00edpulos"
+    ],
+    "24": [
+      "Incredulidad de Tom\u00e1s"
+    ],
+    "30": [
+      "El prop\u00f3sito del libro"
+    ]
+  },
   "1": "El primer d\u00eda de la semana, Mar\u00eda Magdalena fue de ma\u00f1ana, siendo a\u00fan oscuro, al sepulcro; y vio quitada la piedra del sepulcro.",
   "2": "Entonces corri\u00f3, y fue a Sim\u00f3n Pedro y al otro disc\u00edpulo, aquel al que amaba Jes\u00fas, y les dijo: Se han llevado del sepulcro al Se\u00f1or, y no sabemos d\u00f3nde le han puesto.",
   "3": "Y salieron Pedro y el otro disc\u00edpulo, y fueron al sepulcro.",

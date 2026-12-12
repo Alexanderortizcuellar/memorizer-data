@@ -1,6 +1,17 @@
 {
   "book": "2 Tesalonicenses",
   "chapter": 3,
+  "headings": {
+    "1": [
+      "Que la palabra de Dios sea glorificada"
+    ],
+    "6": [
+      "El deber de trabajar"
+    ],
+    "16": [
+      "Bendici\u00f3n final"
+    ]
+  },
   "1": "Por lo dem\u00e1s, hermanos, orad por nosotros, para que la palabra del Se\u00f1or corra y sea glorificada, as\u00ed como lo fue entre vosotros,",
   "2": "y para que seamos librados de hombres perversos y malos; porque no es de todos la fe.",
   "3": "Pero fiel es el Se\u00f1or, que os afirmar\u00e1 y guardar\u00e1 del mal.",

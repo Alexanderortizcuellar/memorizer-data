@@ -1,6 +1,14 @@
 {
   "book": "John",
   "chapter": 15,
+  "headings": {
+    "1": [
+      "I Am the True Vine"
+    ],
+    "18": [
+      "The Hatred of the World"
+    ]
+  },
   "1": "I am the true vine, and my Father is the vinedresser.",
   "2": "Every branch in me that does not bear fruit he takes away, and every branch that does bear fruit he prunes, that it may bear more fruit.",
   "3": "Already you are clean because of the word that I have spoken to you.",

@@ -1,6 +1,14 @@
 {
   "book": "1 Reyes",
   "chapter": 8,
+  "headings": {
+    "1": [
+      "Salom\u00f3n traslada el arca al templo"
+    ],
+    "12": [
+      "Dedicaci\u00f3n del templo"
+    ]
+  },
   "1": "Entonces Salom\u00f3n reuni\u00f3 ante s\u00ed en Jerusal\u00e9n a los ancianos de Israel, a todos los jefes de las tribus, y a los principales de las familias de los hijos de Israel, para traer el arca del pacto de Jehov\u00e1 de la ciudad de David, la cual es Sion.",
   "2": "Y se reunieron con el rey Salom\u00f3n todos los varones de Israel en el mes de Etanim, que es el mes s\u00e9ptimo, en el d\u00eda de la fiesta solemne.",
   "3": "Y vinieron todos los ancianos de Israel, y los sacerdotes tomaron el arca.",

@@ -1,6 +1,35 @@
 {
   "book": "S. Mateo",
   "chapter": 26,
+  "headings": {
+    "1": [
+      "El complot para prender a Jes\u00fas"
+    ],
+    "6": [
+      "Jes\u00fas es ungido en Betania"
+    ],
+    "14": [
+      "Judas ofrece entregar a Jes\u00fas"
+    ],
+    "17": [
+      "Instituci\u00f3n de la Cena del Se\u00f1or"
+    ],
+    "30": [
+      "Jes\u00fas anuncia la negaci\u00f3n de Pedro"
+    ],
+    "36": [
+      "Jes\u00fas ora en Getseman\u00ed"
+    ],
+    "47": [
+      "Arresto de Jes\u00fas"
+    ],
+    "57": [
+      "Jes\u00fas ante el concilio"
+    ],
+    "69": [
+      "Pedro niega a Jes\u00fas"
+    ]
+  },
   "1": "Cuando hubo acabado Jes\u00fas todas estas palabras, dijo a sus disc\u00edpulos:",
   "2": "Sab\u00e9is que dentro de dos d\u00edas se celebra la pascua, y el Hijo del Hombre ser\u00e1 entregado para ser crucificado.",
   "3": "Entonces los principales sacerdotes, los escribas, y los ancianos del pueblo se reunieron en el patio del sumo sacerdote llamado Caif\u00e1s,",

@@ -1,6 +1,11 @@
 {
   "book": "1 Samuel",
   "chapter": 9,
+  "headings": {
+    "1": [
+      "Sa\u00fal es elegido rey"
+    ]
+  },
   "1": "Hab\u00eda un var\u00f3n de Benjam\u00edn, hombre valeroso, el cual se llamaba Cis, hijo de Abiel, hijo de Zeror, hijo de Becorat, hijo de Af\u00eda, hijo de un benjamita.",
   "2": "Y ten\u00eda \u00e9l un hijo que se llamaba Sa\u00fal, joven y hermoso. Entre los hijos de Israel no hab\u00eda otro m\u00e1s hermoso que \u00e9l; de hombros arriba sobrepasaba a cualquiera del pueblo.",
   "3": "Y se hab\u00edan perdido las asnas de Cis, padre de Sa\u00fal; por lo que dijo Cis a Sa\u00fal su hijo: Toma ahora contigo alguno de los criados, y lev\u00e1ntate, y ve a buscar las asnas.",

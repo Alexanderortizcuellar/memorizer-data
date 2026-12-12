@@ -1,6 +1,26 @@
 {
   "book": "Luke",
   "chapter": 10,
+  "headings": {
+    "1": [
+      "Jesus Sends Out the Seventy-Two"
+    ],
+    "13": [
+      "Woe to Unrepentant Cities"
+    ],
+    "17": [
+      "The Return of the Seventy-Two"
+    ],
+    "21": [
+      "Jesus Rejoices in the Father's Will"
+    ],
+    "25": [
+      "The Parable of the Good Samaritan"
+    ],
+    "38": [
+      "Martha and Mary"
+    ]
+  },
   "1": "After this the Lord appointed seventy two others and sent them on ahead of him, two by two, into every town and place where he himself was about to go.",
   "2": "And he said to them, The harvest is plentiful, but the laborers are few. Therefore pray earnestly to the Lord of the harvest to send out laborers into his harvest.",
   "3": "Go your way; behold, I am sending you out as lambs in the midst of wolves.",

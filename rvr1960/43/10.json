@@ -1,6 +1,17 @@
 {
   "book": "S.Juan",
   "chapter": 10,
+  "headings": {
+    "1": [
+      "Par\u00e1bola del redil"
+    ],
+    "7": [
+      "Jes\u00fas, el buen pastor"
+    ],
+    "22": [
+      "Los jud\u00edos rechazan a Jes\u00fas"
+    ]
+  },
   "1": "De cierto, de cierto os digo: El que no entra por la puerta en el redil de las ovejas, sino que sube por otra parte, \u00e9se es ladr\u00f3n y salteador.",
   "2": "Mas el que entra por la puerta, el pastor de las ovejas es.",
   "3": "A \u00e9ste abre el portero, y las ovejas oyen su voz; y a sus ovejas llama por nombre, y las saca.",

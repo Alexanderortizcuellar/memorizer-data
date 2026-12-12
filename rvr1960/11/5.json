@@ -1,6 +1,11 @@
 {
   "book": "1 Reyes",
   "chapter": 5,
+  "headings": {
+    "1": [
+      "Pacto de Salom\u00f3n con Hiram"
+    ]
+  },
   "1": "Hiram rey de Tiro envi\u00f3 tambi\u00e9n sus siervos a Salom\u00f3n, luego que oy\u00f3 que lo hab\u00edan ungido por rey en lugar de su padre; porque Hiram siempre hab\u00eda amado a David.",
   "2": "Entonces Salom\u00f3n envi\u00f3 a decir a Hiram:",
   "3": "T\u00fa sabes que mi padre David no pudo edificar casa al nombre de Jehov\u00e1 su Dios, por las guerras que le rodearon, hasta que Jehov\u00e1 puso sus enemigos bajo las plantas de sus pies.",

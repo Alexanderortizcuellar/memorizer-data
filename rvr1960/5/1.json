@@ -1,6 +1,23 @@
 {
   "book": "Deuteronomio",
   "chapter": 1,
+  "headings": {
+    "1": [
+      "Mois\u00e9s recuerda a Israel las promesas de Jehov\u00e1 en Horeb"
+    ],
+    "9": [
+      "Nombramiento de jueces"
+    ],
+    "19": [
+      "Misi\u00f3n de los doce esp\u00edas"
+    ],
+    "34": [
+      "Dios castiga a Israel"
+    ],
+    "41": [
+      "La derrota en Horma"
+    ]
+  },
   "1": "Estas son las palabras que habl\u00f3 Mois\u00e9s a todo Israel a este lado del Jord\u00e1n en el desierto, en el Arab\u00e1 frente al Mar Rojo, entre Par\u00e1n, Tofel, Lab\u00e1n, Hazerot y Dizahab.",
   "2": "Once jornadas hay desde Horeb, camino del monte de Seir, hasta Cades-barnea.",
   "3": "Y aconteci\u00f3 que a los cuarenta a\u00f1os, en el mes und\u00e9cimo, el primero del mes, Mois\u00e9s habl\u00f3 a los hijos de Israel conforme a todas las cosas que Jehov\u00e1 le hab\u00eda mandado acerca de ellos,",

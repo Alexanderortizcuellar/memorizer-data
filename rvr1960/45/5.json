@@ -1,6 +1,14 @@
 {
   "book": "Romanos",
   "chapter": 5,
+  "headings": {
+    "1": [
+      "Resultados de la justificaci\u00f3n"
+    ],
+    "12": [
+      "Ad\u00e1n y Cristo"
+    ]
+  },
   "1": "Justificados, pues, por la fe, tenemos paz para con Dios por medio de nuestro Se\u00f1or Jesucristo;",
   "2": "por quien tambi\u00e9n tenemos entrada por la fe a esta gracia en la cual estamos firmes, y nos gloriamos en la esperanza de la gloria de Dios.",
   "3": "Y no s\u00f3lo esto, sino que tambi\u00e9n nos gloriamos en las tribulaciones, sabiendo que la tribulaci\u00f3n produce paciencia;",

@@ -1,6 +1,17 @@
 {
   "book": "2 Reyes",
   "chapter": 18,
+  "headings": {
+    "1": [
+      "Reinado de Ezequ\u00edas"
+    ],
+    "9": [
+      "Ca\u00edda de Samaria"
+    ],
+    "13": [
+      "Senaquerib invade a Jud\u00e1"
+    ]
+  },
   "1": "En el tercer a\u00f1o de Oseas hijo de Ela, rey de Israel, comenz\u00f3 a reinar Ezequ\u00edas hijo de Acaz rey de Jud\u00e1.",
   "2": "Cuando comenz\u00f3 a reinar era de veinticinco a\u00f1os, y rein\u00f3 en Jerusal\u00e9n veintinueve a\u00f1os. El nombre de su madre fue Abi hija de Zacar\u00edas.",
   "3": "Hizo lo recto ante los ojos de Jehov\u00e1, conforme a todas las cosas que hab\u00eda hecho David su padre.",

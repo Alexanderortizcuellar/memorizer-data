@@ -1,6 +1,14 @@
 {
   "book": "Deuteronomio",
   "chapter": 28,
+  "headings": {
+    "1": [
+      "Bendiciones de la obediencia"
+    ],
+    "15": [
+      "Consecuencias de la desobediencia"
+    ]
+  },
   "1": "Acontecer\u00e1 que si oyeres atentamente la voz de Jehov\u00e1 tu Dios, para guardar y poner por obra todos sus mandamientos que yo te prescribo hoy, tambi\u00e9n Jehov\u00e1 tu Dios te exaltar\u00e1 sobre todas las naciones de la tierra.",
   "2": "Y vendr\u00e1n sobre ti todas estas bendiciones, y te alcanzar\u00e1n, si oyeres la voz de Jehov\u00e1 tu Dios.",
   "3": "Bendito ser\u00e1s t\u00fa en la ciudad, y bendito t\u00fa en el campo.",

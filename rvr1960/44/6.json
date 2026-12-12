@@ -1,6 +1,14 @@
 {
   "book": "Hechos",
   "chapter": 6,
+  "headings": {
+    "1": [
+      "Elecci\u00f3n de siete di\u00e1conos"
+    ],
+    "8": [
+      "Arresto de Esteban"
+    ]
+  },
   "1": "En aquellos d\u00edas, como creciera el n\u00famero de los disc\u00edpulos, hubo murmuraci\u00f3n de los griegos contra los hebreos, de que las viudas de aqu\u00e9llos eran desatendidas en la distribuci\u00f3n diaria.",
   "2": "Entonces los doce convocaron a la multitud de los disc\u00edpulos, y dijeron: No es justo que nosotros dejemos la palabra de Dios, para servir a las mesas.",
   "3": "Buscad, pues, hermanos, de entre vosotros a siete varones de buen testimonio, llenos del Esp\u00edritu Santo y de sabidur\u00eda, a quienes encarguemos de este trabajo.",

@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 57,
+  "headings": {
+    "1": [
+      "Plegaria pidiendo ser librado de los perseguidores"
+    ]
+  },
   "1": "/nTen misericordia de m\u00ed, oh Dios, ten misericordia de m\u00ed; /nPorque en ti ha confiado mi alma, /nY en la sombra de tus alas me amparar\u00e9 /nHasta que pasen los quebrantos.",
   "2": "/nClamar\u00e9 al Dios Alt\u00edsimo, /nAl Dios que me favorece.",
   "3": "/nEl enviar\u00e1 desde los cielos, y me salvar\u00e1 /nDe la infamia del que me acosa; Selah /nDios enviar\u00e1 su misericordia y su verdad.",

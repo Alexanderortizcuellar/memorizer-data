@@ -1,6 +1,17 @@
 {
   "book": "S.Juan",
   "chapter": 19,
+  "headings": {
+    "17": [
+      "Crucifixi\u00f3n y muerte de Jes\u00fas"
+    ],
+    "31": [
+      "El costado de Jes\u00fas traspasado"
+    ],
+    "38": [
+      "Jes\u00fas es sepultado"
+    ]
+  },
   "1": "As\u00ed que, entonces tom\u00f3 Pilato a Jes\u00fas, y le azot\u00f3.",
   "2": "Y los soldados entretejieron una corona de espinas, y la pusieron sobre su cabeza, y le vistieron con un manto de p\u00farpura;",
   "3": "y le dec\u00edan: \u00a1Salve, Rey de los jud\u00edos! y le daban de bofetadas.",

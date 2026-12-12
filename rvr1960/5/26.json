@@ -1,6 +1,11 @@
 {
   "book": "Deuteronomio",
   "chapter": 26,
+  "headings": {
+    "1": [
+      "Primicias y diezmos"
+    ]
+  },
   "1": "Cuando hayas entrado en la tierra que Jehov\u00e1 tu Dios te da por herencia, y tomes posesi\u00f3n de ella y la habites,",
   "2": "entonces tomar\u00e1s de las primicias de todos los frutos que sacares de la tierra que Jehov\u00e1 tu Dios te da, y las pondr\u00e1s en una canasta, e ir\u00e1s al lugar que Jehov\u00e1 tu Dios escogiere para hacer habitar all\u00ed su nombre.",
   "3": "Y te presentar\u00e1s al sacerdote que hubiere en aquellos d\u00edas, y le dir\u00e1s: Declaro hoy a Jehov\u00e1 tu Dios, que he entrado en la tierra que jur\u00f3 Jehov\u00e1 a nuestros padres que nos dar\u00eda.",

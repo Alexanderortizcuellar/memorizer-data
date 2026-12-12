@@ -1,6 +1,14 @@
 {
   "book": "Esther",
   "chapter": 9,
+  "headings": {
+    "1": [
+      "The Jews Destroy Their Enemies"
+    ],
+    "20": [
+      "The Feast of Purim Inaugurated"
+    ]
+  },
   "1": "Now in the twelfth month, which is the month of Adar, on the thirteenth day of the same, when the king\u2019s command and edict were about to be carried out, on the very day when the enemies of the Jews hoped to gain the mastery over them, the reverse occurred : the Jews gained mastery over those who hated them.",
   "2": "The Jews gathered in their cities throughout all the provinces of King Ahasuerus to lay hands on those who sought their harm. And no one could stand against them, for the fear of them had fallen on all peoples.",
   "3": "All the officials of the provinces and the satraps and the governors and the royal agents also helped the Jews, for the fear of Mordecai had fallen on them.",

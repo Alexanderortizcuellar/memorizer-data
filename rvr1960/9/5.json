@@ -1,6 +1,11 @@
 {
   "book": "1 Samuel",
   "chapter": 5,
+  "headings": {
+    "1": [
+      "El arca en tierra de los filisteos"
+    ]
+  },
   "1": "Cuando los filisteos capturaron el arca de Dios, la llevaron desde Eben-ezer a Asdod.",
   "2": "Y tomaron los filisteos el arca de Dios, y la metieron en la casa de Dag\u00f3n, y la pusieron junto a Dag\u00f3n.",
   "3": "Y cuando al siguiente d\u00eda los de Asdod se levantaron de ma\u00f1ana, he aqu\u00ed Dag\u00f3n postrado en tierra delante del arca de Jehov\u00e1; y tomaron a Dag\u00f3n y lo volvieron a su lugar.",

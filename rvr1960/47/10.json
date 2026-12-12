@@ -1,6 +1,11 @@
 {
   "book": "2 Corintios",
   "chapter": 10,
+  "headings": {
+    "1": [
+      "Pablo defiende su ministerio"
+    ]
+  },
   "1": "Yo Pablo os ruego por la mansedumbre y ternura de Cristo, yo que estando presente ciertamente soy humilde entre vosotros, mas ausente soy osado para con vosotros;",
   "2": "ruego, pues, que cuando est\u00e9 presente, no tenga que usar de aquella osad\u00eda con que estoy dispuesto a proceder resueltamente contra algunos que nos tienen como si anduvi\u00e9semos seg\u00fan la carne.",
   "3": "Pues aunque andamos en la carne, no militamos seg\u00fan la carne;",

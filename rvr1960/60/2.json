@@ -1,6 +1,17 @@
 {
   "book": "1 Pedro",
   "chapter": 2,
+  "headings": {
+    "4": [
+      "La piedra viva"
+    ],
+    "9": [
+      "El pueblo de Dios"
+    ],
+    "11": [
+      "Vivid como siervos de Dios"
+    ]
+  },
   "1": "Desechando, pues, toda malicia, todo enga\u00f1o, hipocres\u00eda, envidias, y todas las detracciones,",
   "2": "desead, como ni\u00f1os reci\u00e9n nacidos, la leche espiritual no adulterada, para que por ella crezc\u00e1is para salvaci\u00f3n,",
   "3": "si es que hab\u00e9is gustado la benignidad del Se\u00f1or.",

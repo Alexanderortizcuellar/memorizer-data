@@ -1,6 +1,17 @@
 {
   "book": "S. Mateo",
   "chapter": 11,
+  "headings": {
+    "1": [
+      "Los mensajeros de Juan el Bautista"
+    ],
+    "20": [
+      "Ayes sobre las ciudades impenitentes"
+    ],
+    "25": [
+      "Venid a m\u00ed y descansad"
+    ]
+  },
   "1": "Cuando Jes\u00fas termin\u00f3 de dar instrucciones a sus doce disc\u00edpulos, se fue de all\u00ed a ense\u00f1ar y a predicar en las ciudades de ellos.",
   "2": "Y al o\u00edr Juan, en la c\u00e1rcel, los hechos de Cristo, le envi\u00f3 dos de sus disc\u00edpulos,",
   "3": "para preguntarle: \u00bfEres t\u00fa aquel que hab\u00eda de venir, o esperaremos a otro?",

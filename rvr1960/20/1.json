@@ -1,6 +1,14 @@
 {
   "book": "Proverbios",
   "chapter": 1,
+  "headings": {
+    "1": [
+      "Motivo de los proverbios"
+    ],
+    "8": [
+      "Amonestaciones de la Sabidur\u00eda"
+    ]
+  },
   "1": "Los proverbios de Salom\u00f3n, hijo de David, rey de Israel.",
   "2": "/nPara entender sabidur\u00eda y doctrina, /nPara conocer razones prudentes,",
   "3": "/nPara recibir el consejo de prudencia, /nJusticia, juicio y equidad;",

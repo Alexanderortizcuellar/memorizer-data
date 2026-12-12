@@ -1,6 +1,17 @@
 {
   "book": "1 Timoteo",
   "chapter": 3,
+  "headings": {
+    "1": [
+      "Requisitos de los obispos"
+    ],
+    "8": [
+      "Requisitos de los di\u00e1conos"
+    ],
+    "14": [
+      "El misterio de la piedad"
+    ]
+  },
   "1": "Palabra fiel: Si alguno anhela obispado, buena obra desea.",
   "2": "Pero es necesario que el obispo sea irreprensible, marido de una sola mujer, sobrio, prudente, decoroso, hospedador, apto para ense\u00f1ar;",
   "3": "no dado al vino, no pendenciero, no codicioso de ganancias deshonestas, sino amable, apacible, no avaro;",

@@ -1,6 +1,11 @@
 {
   "book": "Proverbios",
   "chapter": 3,
+  "headings": {
+    "1": [
+      "Exhortaci\u00f3n a la obediencia"
+    ]
+  },
   "1": "/nHijo m\u00edo, no te olvides de mi ley, /nY tu coraz\u00f3n guarde mis mandamientos;",
   "2": "/nPorque largura de d\u00edas y a\u00f1os de vida /nY paz te aumentar\u00e1n.",
   "3": "/nNunca se aparten de ti la misericordia y la verdad; /nAtalas a tu cuello, /nEscr\u00edbelas en la tabla de tu coraz\u00f3n;",

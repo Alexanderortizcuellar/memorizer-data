@@ -1,6 +1,14 @@
 {
   "book": "Ephesians",
   "chapter": 3,
+  "headings": {
+    "1": [
+      "The Mystery of the Gospel Revealed"
+    ],
+    "14": [
+      "Prayer for Spiritual Strength"
+    ]
+  },
   "1": "For this reason I, Paul, a prisoner for Christ Jesus on behalf of you Gentiles ",
   "2": "assuming that you have heard of the stewardship of God\u2019s grace that was given to me for you,",
   "3": "how the mystery was made known to me by revelation, as I have written briefly.",

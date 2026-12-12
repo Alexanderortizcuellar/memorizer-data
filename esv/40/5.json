@@ -1,6 +1,38 @@
 {
   "book": "Matthew",
   "chapter": 5,
+  "headings": {
+    "1": [
+      "The Sermon on the Mount"
+    ],
+    "2": [
+      "The Beatitudes"
+    ],
+    "13": [
+      "Salt and Light"
+    ],
+    "17": [
+      "Christ Came to Fulfill the Law"
+    ],
+    "21": [
+      "Anger"
+    ],
+    "27": [
+      "Lust"
+    ],
+    "31": [
+      "Divorce"
+    ],
+    "33": [
+      "Oaths"
+    ],
+    "38": [
+      "Retaliation"
+    ],
+    "43": [
+      "Love Your Enemies"
+    ]
+  },
   "1": "Seeing the crowds, he went up on the mountain, and when he sat down, his disciples came to him.",
   "2": "And he opened his mouth and taught them, saying :",
   "3": "Blessed are the poor in spirit, for theirs is the kingdom of heaven.",

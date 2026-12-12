@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 96,
+  "headings": {
+    "1": [
+      "C\u00e1ntico de alabanza"
+    ]
+  },
   "1": "/nCantad a Jehov\u00e1 c\u00e1ntico nuevo; /nCantad a Jehov\u00e1, toda la tierra.",
   "2": "/nCantad a Jehov\u00e1, bendecid su nombre; /nAnunciad de d\u00eda en d\u00eda su salvaci\u00f3n.",
   "3": "/nProclamad entre las naciones su gloria, /nEn todos los pueblos sus maravillas.",

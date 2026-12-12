@@ -1,6 +1,17 @@
 {
   "book": "Hechos",
   "chapter": 12,
+  "headings": {
+    "1": [
+      "Jacobo, muerto; Pedro, encarcelado"
+    ],
+    "6": [
+      "Pedro es librado de la c\u00e1rcel"
+    ],
+    "20": [
+      "Muerte de Herodes"
+    ]
+  },
   "1": "En aquel mismo tiempo el rey Herodes ech\u00f3 mano a algunos de la iglesia para maltratarles.",
   "2": "Y mat\u00f3 a espada a Jacobo, hermano de Juan.",
   "3": "Y viendo que esto hab\u00eda agradado a los jud\u00edos, procedi\u00f3 a prender tambi\u00e9n a Pedro. Eran entonces los d\u00edas de los panes sin levadura.",

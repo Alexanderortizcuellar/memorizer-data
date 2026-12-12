@@ -1,6 +1,11 @@
 {
   "book": "Daniel",
   "chapter": 7,
+  "headings": {
+    "1": [
+      "Visi\u00f3n de las cuatro bestias"
+    ]
+  },
   "1": "En el primer a\u00f1o de Belsasar rey de Babilonia tuvo Daniel un sue\u00f1o, y visiones de su cabeza mientras estaba en su lecho; luego escribi\u00f3 el sue\u00f1o, y relat\u00f3 lo principal del asunto.",
   "2": "Daniel dijo: Miraba yo en mi visi\u00f3n de noche, y he aqu\u00ed que los cuatro vientos del cielo combat\u00edan en el gran mar.",
   "3": "Y cuatro bestias grandes, diferentes la una de la otra, sub\u00edan del mar.",

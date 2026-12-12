@@ -1,6 +1,17 @@
 {
   "book": "Hechos",
   "chapter": 1,
+  "headings": {
+    "1": [
+      "La promesa del Esp\u00edritu Santo"
+    ],
+    "6": [
+      "La ascensi\u00f3n"
+    ],
+    "12": [
+      "Elecci\u00f3n del sucesor de Judas"
+    ]
+  },
   "1": "En el primer tratado, oh Te\u00f3filo, habl\u00e9 acerca de todas las cosas que Jes\u00fas comenz\u00f3 a hacer y a ense\u00f1ar,",
   "2": "hasta el d\u00eda en que fue recibido arriba, despu\u00e9s de haber dado mandamientos por el Esp\u00edritu Santo a los ap\u00f3stoles que hab\u00eda escogido;",
   "3": "a quienes tambi\u00e9n, despu\u00e9s de haber padecido, se present\u00f3 vivo con muchas pruebas indubitables, apareci\u00e9ndoseles durante cuarenta d\u00edas y habl\u00e1ndoles acerca del reino de Dios.",

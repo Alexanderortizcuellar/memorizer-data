@@ -1,6 +1,26 @@
 {
   "book": "Mark",
   "chapter": 10,
+  "headings": {
+    "1": [
+      "Teaching About Divorce"
+    ],
+    "13": [
+      "Let the Children Come to Me"
+    ],
+    "17": [
+      "The Rich Young Man"
+    ],
+    "32": [
+      "Jesus Foretells His Death a Third Time"
+    ],
+    "35": [
+      "The Request of James and John"
+    ],
+    "46": [
+      "Jesus Heals Blind Bartimaeus"
+    ]
+  },
   "1": "And he left there and went to the region of Judea and beyond the Jordan, and crowds gathered to him again. And again, as was his custom, he taught them.",
   "2": "And Pharisees came up and in order to test him asked, Is it lawful for a man to divorce his wife?",
   "3": "He answered them, What did Moses command you?",

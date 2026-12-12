@@ -1,6 +1,17 @@
 {
   "book": "2 Kings",
   "chapter": 24,
+  "headings": {
+    "8": [
+      "Jehoiachin Reigns in Judah"
+    ],
+    "10": [
+      "Jerusalem Captured"
+    ],
+    "18": [
+      "Zedekiah Reigns in Judah"
+    ]
+  },
   "1": "In his days, Nebuchadnezzar king of Babylon came up, and Jehoiakim became his servant for three years. Then he turned and rebelled against him.",
   "2": "And the Lord sent against him bands of the Chaldeans and bands of the Syrians and bands of the Moabites and bands of the Ammonites, and sent them against Judah to destroy it, according to the word of the Lord that he spoke by his servants the prophets.",
   "3": "Surely this came upon Judah at the command of the Lord, to remove them out of his sight, for the sins of Manasseh, according to all that he had done,",

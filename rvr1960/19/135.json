@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 135,
+  "headings": {
+    "1": [
+      "La grandeza del Se\u00f1or y la vanidad de los \u00eddolos"
+    ]
+  },
   "1": "/nAlabad el nombre de Jehov\u00e1; /nAlabadle, siervos de Jehov\u00e1;",
   "2": "/nLos que est\u00e1is en la casa de Jehov\u00e1, /nEn los atrios de la casa de nuestro Dios.",
   "3": "/nAlabad a JAH, porque \u00e9l es bueno; /nCantad salmos a su nombre, porque \u00e9l es benigno.",

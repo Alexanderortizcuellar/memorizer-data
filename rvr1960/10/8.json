@@ -1,6 +1,14 @@
 {
   "book": "2 Samuel",
   "chapter": 8,
+  "headings": {
+    "1": [
+      "David extiende sus dominios"
+    ],
+    "15": [
+      "Oficiales de David"
+    ]
+  },
   "1": "Despu\u00e9s de esto, aconteci\u00f3 que David derrot\u00f3 a los filisteos y los someti\u00f3, y tom\u00f3 David a Meteg-ama de mano de los filisteos.",
   "2": "Derrot\u00f3 tambi\u00e9n a los de Moab, y los midi\u00f3 con cordel, haci\u00e9ndolos tender por tierra; y midi\u00f3 dos cordeles para hacerlos morir, y un cordel entero para preservarles la vida; y fueron los moabitas siervos de David, y pagaron tributo.",
   "3": "Asimismo derrot\u00f3 David a Hadad=ezer hijo de Rehob, rey de Soba, al ir \u00e9ste a recuperar su territorio al r\u00edo Eufrates.",

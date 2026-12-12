@@ -1,6 +1,14 @@
 {
   "book": "1 Juan",
   "chapter": 4,
+  "headings": {
+    "1": [
+      "El Esp\u00edritu de Dios y el esp\u00edritu del anticristo"
+    ],
+    "7": [
+      "Dios es amor"
+    ]
+  },
   "1": "Amados, no cre\u00e1is a todo esp\u00edritu, sino probad los esp\u00edritus si son de Dios; porque muchos falsos profetas han salido por el mundo.",
   "2": "En esto conoced el Esp\u00edritu de Dios: Todo esp\u00edritu que confiesa que Jesucristo ha venido en carne, es de Dios;",
   "3": "y todo esp\u00edritu que no confiesa que Jesucristo ha venido en carne, no es de Dios; y este es el esp\u00edritu del anticristo, el cual vosotros hab\u00e9is o\u00eddo que viene, y que ahora ya est\u00e1 en el mundo.",

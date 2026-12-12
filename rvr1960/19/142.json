@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 142,
+  "headings": {
+    "1": [
+      "Petici\u00f3n de ayuda en medio de la prueba"
+    ]
+  },
   "1": "/nCon mi voz clamar\u00e9 a Jehov\u00e1; /nCon mi voz pedir\u00e9 a Jehov\u00e1 misericordia.",
   "2": "/nDelante de \u00e9l expondr\u00e9 mi queja; /nDelante de \u00e9l manifestar\u00e9 mi angustia.",
   "3": "/nCuando mi esp\u00edritu se angustiaba dentro de m\u00ed, t\u00fa conociste mi senda. /nEn el camino en que andaba, me escondieron lazo.",

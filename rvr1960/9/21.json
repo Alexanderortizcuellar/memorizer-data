@@ -1,6 +1,11 @@
 {
   "book": "1 Samuel",
   "chapter": 21,
+  "headings": {
+    "1": [
+      "David huye de Sa\u00fal"
+    ]
+  },
   "1": "Vino David a Nob, al sacerdote Ahimelec; y se sorprendi\u00f3 Ahimelec de su encuentro, y le dijo: \u00bfC\u00f3mo vienes t\u00fa solo, y nadie contigo?",
   "2": "Y respondi\u00f3 David al sacerdote Ahimelec: El rey me encomend\u00f3 un asunto, y me dijo: Nadie sepa cosa alguna del asunto a que te env\u00edo, y lo que te he encomendado; y yo les se\u00f1al\u00e9 a los criados un cierto lugar.",
   "3": "Ahora, pues, \u00bfqu\u00e9 tienes a mano? Dame cinco panes, o lo que tengas.",

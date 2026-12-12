@@ -1,6 +1,20 @@
 {
   "book": "Ephesians",
   "chapter": 6,
+  "headings": {
+    "1": [
+      "Children and Parents"
+    ],
+    "5": [
+      "Bondservants and Masters"
+    ],
+    "10": [
+      "The Whole Armor of God"
+    ],
+    "21": [
+      "Final Greetings"
+    ]
+  },
   "1": "Children, obey your parents in the Lord, for this is right.",
   "2": "Honor your father and mother ( this is the first commandment with a promise ),",
   "3": "that it may go well with you and that you may live long in the land.",

@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 44,
+  "headings": {
+    "1": [
+      "Liberaciones pasadas y pruebas presentes"
+    ]
+  },
   "1": "/nOh Dios, con nuestros o\u00eddos hemos o\u00eddo, nuestros padres nos han contado, /nLa obra que hiciste en sus d\u00edas, en los tiempos antiguos.",
   "2": "/nT\u00fa con tu mano echaste las naciones, y los plantaste a ellos; /nAfligiste a los pueblos, y los arrojaste.",
   "3": "/nPorque no se apoderaron de la tierra por su espada, /nNi su brazo los libr\u00f3; /nSino tu diestra, y tu brazo, y la luz de tu rostro, /nPorque te complaciste en ellos.",

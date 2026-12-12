@@ -1,6 +1,20 @@
 {
   "book": "John",
   "chapter": 5,
+  "headings": {
+    "1": [
+      "The Healing at the Pool on the Sabbath"
+    ],
+    "18": [
+      "Jesus Is Equal with God"
+    ],
+    "19": [
+      "The Authority of the Son"
+    ],
+    "30": [
+      "Witnesses to Jesus"
+    ]
+  },
   "1": "After this there was a feast of the Jews, and Jesus went up to Jerusalem.",
   "2": "Now there is in Jerusalem by the Sheep Gate a pool, in Aramaic called Bethesda, which has five roofed colonnades.",
   "3": "In these lay a multitude of invalids  blind, lame, and paralyzed.",

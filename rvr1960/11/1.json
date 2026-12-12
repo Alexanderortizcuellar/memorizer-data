@@ -1,6 +1,17 @@
 {
   "book": "1 Reyes",
   "chapter": 1,
+  "headings": {
+    "1": [
+      "Abisag sirve a David"
+    ],
+    "5": [
+      "Adon\u00edas usurpa el trono"
+    ],
+    "28": [
+      "David proclama rey a Salom\u00f3n"
+    ]
+  },
   "1": "Cuando el rey David era viejo y avanzado en d\u00edas, le cubr\u00edan de ropas, pero no se calentaba.",
   "2": "Le dijeron, por tanto, sus siervos: Busquen para mi se\u00f1or el rey una joven virgen, para que est\u00e9 delante del rey y lo abrigue, y duerma a su lado, y entrar\u00e1 en calor mi se\u00f1or el rey.",
   "3": "Y buscaron una joven hermosa por toda la tierra de Israel, y hallaron a Abisag sunamita, y la trajeron al rey.",

@@ -1,6 +1,14 @@
 {
   "book": "1 Tesalonicenses",
   "chapter": 2,
+  "headings": {
+    "1": [
+      "Ministerio de Pablo en Tesal\u00f3nica"
+    ],
+    "17": [
+      "Ausencia de Pablo de la iglesia"
+    ]
+  },
   "1": "Porque vosotros mismos sab\u00e9is, hermanos, que nuestra visita a vosotros no result\u00f3 vana;",
   "2": "pues habiendo antes padecido y sido ultrajados en Filipos, como sab\u00e9is, tuvimos denuedo en nuestro Dios para anunciaros el evangelio de Dios en medio de gran oposici\u00f3n.",
   "3": "Porque nuestra exhortaci\u00f3n no procedi\u00f3 de error ni de impureza, ni fue por enga\u00f1o,",

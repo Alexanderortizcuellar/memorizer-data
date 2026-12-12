@@ -1,6 +1,11 @@
 {
   "book": "Lamentaciones",
   "chapter": 1,
+  "headings": {
+    "1": [
+      "Tristezas de Sion la cautiva"
+    ]
+  },
   "1": "/n\u00a1C\u00f3mo ha quedado sola la ciudad populosa! /nLa grande entre las naciones se ha vuelto como viuda, /nLa se\u00f1ora de provincias ha sido hecha tributaria.",
   "2": "/nAmargamente llora en la noche, y sus l\u00e1grimas est\u00e1n en sus mejillas. /nNo tiene quien la consuele de todos sus amantes; /nTodos sus amigos le faltaron, se le volvieron enemigos.",
   "3": "/nJud\u00e1 ha ido en cautiverio a causa de la aflicci\u00f3n y de la dura servidumbre; /nElla habit\u00f3 entre las naciones, y no hall\u00f3 descanso; /nTodos sus perseguidores la alcanzaron entre las estrechuras.",

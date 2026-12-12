@@ -1,6 +1,14 @@
 {
   "book": "1 Chronicles",
   "chapter": 1,
+  "headings": {
+    "1": [
+      "From Adam to Abraham"
+    ],
+    "28": [
+      "From Abraham to Jacob"
+    ]
+  },
   "1": "Adam, Seth, Enosh;",
   "2": "Kenan, Mahalalel, Jared;",
   "3": "Enoch, Methuselah, Lamech;",

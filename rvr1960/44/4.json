@@ -1,6 +1,17 @@
 {
   "book": "Hechos",
   "chapter": 4,
+  "headings": {
+    "1": [
+      "Pedro y Juan ante el concilio"
+    ],
+    "23": [
+      "Los creyentes piden confianza y valor"
+    ],
+    "32": [
+      "Todas las cosas en com\u00fan"
+    ]
+  },
   "1": "Hablando ellos al pueblo, vinieron sobre ellos los sacerdotes con el jefe de la guardia del templo, y los saduceos,",
   "2": "resentidos de que ense\u00f1asen al pueblo, y anunciasen en Jes\u00fas la resurrecci\u00f3n de entre los muertos.",
   "3": "Y les echaron mano, y los pusieron en la c\u00e1rcel hasta el d\u00eda siguiente, porque era ya tarde.",

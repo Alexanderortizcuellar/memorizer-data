@@ -1,6 +1,11 @@
 {
   "book": "Leviticus",
   "chapter": 8,
+  "headings": {
+    "1": [
+      "Consecration of Aaron and His Sons"
+    ]
+  },
   "1": "The Lord spoke to Moses, saying,",
   "2": "Take Aaron and his sons with him, and the garments and the anointing oil and the bull of the sin offering and the two rams and the basket of unleavened bread.",
   "3": "And assemble all the congregation at the entrance of the tent of meeting.",

@@ -1,6 +1,11 @@
 {
   "book": "2 Reyes",
   "chapter": 2,
+  "headings": {
+    "1": [
+      "Eliseo sucede a El\u00edas"
+    ]
+  },
   "1": "Aconteci\u00f3 que cuando quiso Jehov\u00e1 alzar a El\u00edas en un torbellino al cielo, El\u00edas ven\u00eda con Eliseo de Gilgal.",
   "2": "Y dijo El\u00edas a Eliseo: Qu\u00e9date ahora aqu\u00ed, porque Jehov\u00e1 me ha enviado a Bet-el. Y Eliseo dijo: Vive Jehov\u00e1, y vive tu alma, que no te dejar\u00e9. Descendieron, pues, a Bet-el.",
   "3": "Y saliendo a Eliseo los hijos de los profetas que estaban en Bet-el, le dijeron: \u00bfSabes que Jehov\u00e1 te quitar\u00e1 hoy a tu se\u00f1or de sobre ti? Y \u00e9l dijo: S\u00ed, yo lo s\u00e9; callad.",

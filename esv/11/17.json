@@ -1,6 +1,17 @@
 {
   "book": "1 Kings",
   "chapter": 17,
+  "headings": {
+    "1": [
+      "Elijah Predicts a Drought"
+    ],
+    "8": [
+      "The Widow of Zarephath"
+    ],
+    "17": [
+      "Elijah Raises the Widow's Son"
+    ]
+  },
   "1": "Now Elijah the Tishbite, of Tishbe in Gilead, said to Ahab, As the Lord, the God of Israel, lives, before whom I stand, there shall be neither dew nor rain these years, except by my word.",
   "2": "And the word of the Lord came to him:",
   "3": "Depart from here and turn eastward and hide yourself by the brook Cherith, which is east of the Jordan.",

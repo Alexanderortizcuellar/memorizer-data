@@ -1,6 +1,17 @@
 {
   "book": "Habacuc",
   "chapter": 1,
+  "headings": {
+    "1": [
+      "Habacuc se queja de injusticia"
+    ],
+    "5": [
+      "Los caldeos castigar\u00e1n a Jud\u00e1"
+    ],
+    "12": [
+      "Protesta de Habacuc"
+    ]
+  },
   "1": "La profec\u00eda que vio el profeta Habacuc.",
   "2": "\u00bfHasta cu\u00e1ndo, oh Jehov\u00e1, clamar\u00e9, y no oir\u00e1s; y dar\u00e9 voces a ti a causa de la violencia, y no salvar\u00e1s?",
   "3": "\u00bfPor qu\u00e9 me haces ver iniquidad, y haces que vea molestia? Destrucci\u00f3n y violencia est\u00e1n delante de m\u00ed, y pleito y contienda se levantan.",

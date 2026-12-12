@@ -1,6 +1,11 @@
 {
   "book": "Daniel",
   "chapter": 3,
+  "headings": {
+    "1": [
+      "Rescatados del horno de fuego"
+    ]
+  },
   "1": "El rey Nabucodonosor hizo una estatua de oro cuya altura era de sesenta codos, y su anchura de seis codos; la levant\u00f3 en el campo de Dura, en la provincia de Babilonia.",
   "2": "Y envi\u00f3 el rey Nabucodonosor a que se reuniesen los s\u00e1trapas, los magistrados y capitanes, oidores, tesoreros, consejeros, jueces, y todos los gobernadores de las provincias, para que viniesen a la dedicaci\u00f3n de la estatua que el rey Nabucodonosor hab\u00eda levantado.",
   "3": "Fueron, pues, reunidos los s\u00e1trapas, magistrados, capitanes, oidores, tesoreros, consejeros, jueces, y todos los gobernadores de las provincias, a la dedicaci\u00f3n de la estatua que el rey Nabucodonosor hab\u00eda levantado; y estaban en pie delante de la estatua que hab\u00eda levantado el rey Nabucodonosor.",

@@ -1,6 +1,11 @@
 {
   "book": "Daniel",
   "chapter": 2,
+  "headings": {
+    "1": [
+      "Daniel interpreta el sue\u00f1o de Nabucodonosor"
+    ]
+  },
   "1": "En el segundo a\u00f1o del reinado de Nabucodonosor, tuvo Nabucodonosor sue\u00f1os, y se perturb\u00f3 su esp\u00edritu, y se le fue el sue\u00f1o.",
   "2": "Hizo llamar el rey a magos, astr\u00f3logos, encantadores y caldeos, para que le explicasen sus sue\u00f1os. Vinieron, pues, y se presentaron delante del rey.",
   "3": "Y el rey les dijo: He tenido un sue\u00f1o, y mi esp\u00edritu se ha turbado por saber el sue\u00f1o.",

@@ -1,6 +1,20 @@
 {
   "book": "Ezekiel",
   "chapter": 28,
+  "headings": {
+    "1": [
+      "Prophecy Against the Prince of Tyre"
+    ],
+    "11": [
+      "A Lament over the King of Tyre"
+    ],
+    "20": [
+      "Prophecy Against Sidon"
+    ],
+    "25": [
+      "Israel Gathered in Security"
+    ]
+  },
   "1": "The word of the Lord came to me:",
   "2": "Son of man, say to the prince of Tyre, Thus says the Lord God : Because your heart is proud, and you have said, I am a god, I sit in the seat of the gods, in the heart of the seas, yet you are but a man, and no god, though you make your heart like the heart of a god ",
   "3": "you are indeed wiser than Daniel; no secret is hidden from you;",

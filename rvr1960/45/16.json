@@ -1,6 +1,14 @@
 {
   "book": "Romanos",
   "chapter": 16,
+  "headings": {
+    "1": [
+      "Saludos personales"
+    ],
+    "25": [
+      "Doxolog\u00eda final"
+    ]
+  },
   "1": "Os recomiendo adem\u00e1s nuestra hermana Febe, la cual es diaconisa de la iglesia en Cencrea;",
   "2": "que la recib\u00e1is en el Se\u00f1or, como es digno de los santos, y que la ayud\u00e9is en cualquier cosa en que necesite de vosotros; porque ella ha ayudado a muchos, y a m\u00ed mismo.",
   "3": "Saludad a Priscila y a Aquila, mis colaboradores en Cristo Jes\u00fas,",

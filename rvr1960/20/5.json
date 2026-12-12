@@ -1,6 +1,11 @@
 {
   "book": "Proverbios",
   "chapter": 5,
+  "headings": {
+    "1": [
+      "Amonestaci\u00f3n contra la impureza"
+    ]
+  },
   "1": "/nHijo m\u00edo, est\u00e1 atento a mi sabidur\u00eda, /nY a mi inteligencia inclina tu o\u00eddo,",
   "2": "/nPara que guardes consejo, /nY tus labios conserven la ciencia.",
   "3": "/nPorque los labios de la mujer extra\u00f1a destilan miel, /nY su paladar es m\u00e1s blando que el aceite;",

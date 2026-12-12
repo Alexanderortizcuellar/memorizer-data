@@ -1,6 +1,14 @@
 {
   "book": "Apocalipsis",
   "chapter": 7,
+  "headings": {
+    "1": [
+      "Los 144 mil sellados"
+    ],
+    "9": [
+      "La multitud vestida de ropas blancas"
+    ]
+  },
   "1": "Despu\u00e9s de esto vi a cuatro \u00e1ngeles en pie sobre los cuatro \u00e1ngulos de la tierra, que deten\u00edan los cuatro vientos de la tierra, para que no soplase viento alguno sobre la tierra, ni sobre el mar, ni sobre ning\u00fan \u00e1rbol.",
   "2": "Vi tambi\u00e9n a otro \u00e1ngel que sub\u00eda de donde sale el sol, y ten\u00eda el sello del Dios vivo; y clam\u00f3 a gran voz a los cuatro \u00e1ngeles, a quienes se les hab\u00eda dado el poder de hacer da\u00f1o a la tierra y al mar,",
   "3": "diciendo: No hag\u00e1is da\u00f1o a la tierra, ni al mar, ni a los \u00e1rboles, hasta que hayamos sellado en sus frentes a los siervos de nuestro Dios.",

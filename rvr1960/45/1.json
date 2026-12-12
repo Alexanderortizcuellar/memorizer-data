@@ -1,6 +1,20 @@
 {
   "book": "Romanos",
   "chapter": 1,
+  "headings": {
+    "1": [
+      "Salutaci\u00f3n"
+    ],
+    "8": [
+      "Deseo de Pablo de visitar Roma"
+    ],
+    "16": [
+      "El poder del evangelio"
+    ],
+    "18": [
+      "La culpabilidad del hombre"
+    ]
+  },
   "1": "Pablo, siervo de Jesucristo, llamado a ser ap\u00f3stol, apartado para el evangelio de Dios,",
   "2": "que \u00e9l hab\u00eda prometido antes por sus profetas en las santas Escrituras,",
   "3": "acerca de su Hijo, nuestro Se\u00f1or Jesucristo, que era del linaje de David seg\u00fan la carne,",

@@ -1,6 +1,20 @@
 {
   "book": "Mark",
   "chapter": 7,
+  "headings": {
+    "1": [
+      "Traditions and Commandments"
+    ],
+    "14": [
+      "What Defiles a Person"
+    ],
+    "24": [
+      "The Syrophoenician Woman's Faith"
+    ],
+    "31": [
+      "Jesus Heals a Deaf Man"
+    ]
+  },
   "1": "Now when the Pharisees gathered to him, with some of the scribes who had come from Jerusalem,",
   "2": "they saw that some of his disciples ate with hands that were defiled, that is, unwashed.",
   "3": "( For the Pharisees and all the Jews do not eat unless they wash their hands properly, holding to the tradition of the elders,",

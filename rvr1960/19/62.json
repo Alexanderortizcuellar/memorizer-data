@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 62,
+  "headings": {
+    "1": [
+      "Dios, el \u00fanico refugio"
+    ]
+  },
   "1": "/nEn Dios solamente est\u00e1 acallada mi alma; /nDe \u00e9l viene mi salvaci\u00f3n.",
   "2": "/nEl solamente es mi roca y mi salvaci\u00f3n; /nEs mi refugio, no resbalar\u00e9 mucho.",
   "3": "/n\u00bfHasta cu\u00e1ndo maquinar\u00e9is contra un hombre, /nTratando todos vosotros de aplastarle /nComo pared desplomada y como cerca derribada?",

@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 103,
+  "headings": {
+    "1": [
+      "Alabanza por las bendiciones de Dios"
+    ]
+  },
   "1": "/nBendice, alma m\u00eda, a Jehov\u00e1, /nY bendiga todo mi ser su santo nombre.",
   "2": "/nBendice, alma m\u00eda, a Jehov\u00e1, /nY no olvides ninguno de sus beneficios.",
   "3": "/nEl es quien perdona todas tus iniquidades, /nEl que sana todas tus dolencias;",

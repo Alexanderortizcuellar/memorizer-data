@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 115,
+  "headings": {
+    "1": [
+      "Dios y los \u00eddolos"
+    ]
+  },
   "1": "/nNo a nosotros, oh Jehov\u00e1, no a nosotros, /nSino a tu nombre da gloria, /nPor tu misericordia, por tu verdad.",
   "2": "/n\u00bfPor qu\u00e9 han de decir las gentes: /n\u00bfD\u00f3nde est\u00e1 ahora su Dios?",
   "3": "/nNuestro Dios est\u00e1 en los cielos; /nTodo lo que quiso ha hecho.",

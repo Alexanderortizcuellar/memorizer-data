@@ -1,6 +1,11 @@
 {
   "book": "1 Samuel",
   "chapter": 11,
+  "headings": {
+    "1": [
+      "Sa\u00fal derrota a los amonitas"
+    ]
+  },
   "1": "Despu\u00e9s subi\u00f3 Nahas amonita, y acamp\u00f3 contra Jabes de Galaad. Y todos los de Jabes dijeron a Nahas: Haz alianza con nosotros, y te serviremos.",
   "2": "Y Nahas amonita les respondi\u00f3: Con esta condici\u00f3n har\u00e9 alianza con vosotros, que a cada uno de todos vosotros saque el ojo derecho, y ponga esta afrenta sobre todo Israel.",
   "3": "Entonces los ancianos de Jabes le dijeron: Danos siete d\u00edas, para que enviemos mensajeros por todo el territorio de Israel; y si no hay nadie que nos defienda, saldremos a ti.",

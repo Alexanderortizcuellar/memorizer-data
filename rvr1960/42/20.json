@@ -1,6 +1,26 @@
 {
   "book": "S. Lucas",
   "chapter": 20,
+  "headings": {
+    "1": [
+      "La autoridad de Jes\u00fas"
+    ],
+    "9": [
+      "Los labradores malvados"
+    ],
+    "19": [
+      "La cuesti\u00f3n del tributo"
+    ],
+    "27": [
+      "La pregunta sobre la resurrecci\u00f3n"
+    ],
+    "41": [
+      "\u00bfDe qui\u00e9n es hijo el Cristo?"
+    ],
+    "45": [
+      "Jes\u00fas acusa a los escribas"
+    ]
+  },
   "1": "Sucedi\u00f3 un d\u00eda, que ense\u00f1ando Jes\u00fas al pueblo en el templo, y anunciando el evangelio, llegaron los principales sacerdotes y los escribas, con los ancianos,",
   "2": "y le hablaron diciendo: Dinos: \u00bfcon qu\u00e9 autoridad haces estas cosas? \u00bfo qui\u00e9n es el que te ha dado esta autoridad?",
   "3": "Respondiendo Jes\u00fas, les dijo: Os har\u00e9 yo tambi\u00e9n una pregunta; respondedme:",

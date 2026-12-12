@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 35,
+  "headings": {
+    "1": [
+      "Plegaria pidiendo ser librado de los enemigos"
+    ]
+  },
   "1": "/nDisputa, oh Jehov\u00e1, con los que contra m\u00ed contienden; /nPelea contra los que me combaten.",
   "2": "/nEcha mano al escudo y al pav\u00e9s, /nY lev\u00e1ntate en mi ayuda.",
   "3": "/nSaca la lanza, cierra contra mis perseguidores; /nDi a mi alma: Yo soy tu salvaci\u00f3n.",

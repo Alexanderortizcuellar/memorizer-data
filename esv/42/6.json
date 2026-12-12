@@ -1,6 +1,38 @@
 {
   "book": "Luke",
   "chapter": 6,
+  "headings": {
+    "1": [
+      "Jesus Is Lord of the Sabbath"
+    ],
+    "6": [
+      "A Man with a Withered Hand"
+    ],
+    "12": [
+      "The Twelve Apostles"
+    ],
+    "17": [
+      "Jesus Ministers to a Great Multitude"
+    ],
+    "20": [
+      "The Beatitudes"
+    ],
+    "24": [
+      "Jesus Pronounces Woes"
+    ],
+    "27": [
+      "Love Your Enemies"
+    ],
+    "37": [
+      "Judging Others"
+    ],
+    "43": [
+      "A Tree and Its Fruit"
+    ],
+    "46": [
+      "Build Your House on the Rock"
+    ]
+  },
   "1": "On a Sabbath, while he was going through the grainfields, his disciples plucked and ate some heads of grain, rubbing them in their hands.",
   "2": "But some of the Pharisees said, Why are you doing what is not lawful to do on the Sabbath?",
   "3": "And Jesus answered them, Have you not read what David did when he was hungry, he and those who were with him :",

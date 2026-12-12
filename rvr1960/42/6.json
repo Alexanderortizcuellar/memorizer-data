@@ -1,6 +1,35 @@
 {
   "book": "S. Lucas",
   "chapter": 6,
+  "headings": {
+    "1": [
+      "Los disc\u00edpulos recogen espigas en el d\u00eda de reposo"
+    ],
+    "6": [
+      "El hombre de la mano seca"
+    ],
+    "12": [
+      "Elecci\u00f3n de los doce ap\u00f3stoles"
+    ],
+    "17": [
+      "Jes\u00fas atiende a una multitud"
+    ],
+    "20": [
+      "Bienaventuranzas y ayes"
+    ],
+    "27": [
+      "El amor hacia los enemigos, y la regla de oro"
+    ],
+    "37": [
+      "El juzgar a los dem\u00e1s"
+    ],
+    "43": [
+      "Por sus frutos los conocer\u00e9is"
+    ],
+    "46": [
+      "Los dos cimientos"
+    ]
+  },
   "1": "Aconteci\u00f3 en un d\u00eda de reposo, que pasando Jes\u00fas por los sembrados, sus disc\u00edpulos arrancaban espigas y com\u00edan, restreg\u00e1ndolas con las manos.",
   "2": "Y algunos de los fariseos les dijeron: \u00bfPor qu\u00e9 hac\u00e9is lo que no es l\u00edcito hacer en los d\u00edas de reposo?",
   "3": "Respondiendo Jes\u00fas, les dijo: \u00bfNi aun esto hab\u00e9is le\u00eddo, lo que hizo David cuando tuvo hambre \u00e9l, y los que con \u00e9l estaban;",

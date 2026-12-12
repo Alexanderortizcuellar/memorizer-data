@@ -1,6 +1,29 @@
 {
   "book": "2 Reyes",
   "chapter": 15,
+  "headings": {
+    "1": [
+      "Reinado de Azar\u00edas"
+    ],
+    "8": [
+      "Reinado de Zacar\u00edas"
+    ],
+    "13": [
+      "Reinado de Salum"
+    ],
+    "17": [
+      "Reinado de Manahem"
+    ],
+    "23": [
+      "Reinado de Peka\u00eda"
+    ],
+    "27": [
+      "Reinado de Peka"
+    ],
+    "32": [
+      "Reinado de Jotam"
+    ]
+  },
   "1": "En el a\u00f1o veintisiete de Jeroboam rey de Israel, comenz\u00f3 a reinar Azar\u00edas hijo de Amas\u00edas, rey de Jud\u00e1.",
   "2": "Cuando comenz\u00f3 a reinar era de diecis\u00e9is a\u00f1os, y cincuenta y dos a\u00f1os rein\u00f3 en Jerusal\u00e9n; el nombre de su madre fue Jecol\u00edas, de Jerusal\u00e9n.",
   "3": "E hizo lo recto ante los ojos de Jehov\u00e1, conforme a todas las cosas que su padre Amas\u00edas hab\u00eda hecho.",

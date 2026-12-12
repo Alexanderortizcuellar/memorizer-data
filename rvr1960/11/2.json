@@ -1,6 +1,17 @@
 {
   "book": "1 Reyes",
   "chapter": 2,
+  "headings": {
+    "1": [
+      "Mandato de David a Salom\u00f3n"
+    ],
+    "10": [
+      "Muerte de David"
+    ],
+    "13": [
+      "Salom\u00f3n afirma su reino"
+    ]
+  },
   "1": "Llegaron los d\u00edas en que David hab\u00eda de morir, y orden\u00f3 a Salom\u00f3n su hijo, diciendo:",
   "2": "Yo sigo el camino de todos en la tierra; esfu\u00e9rzate, y s\u00e9 hombre.",
   "3": "Guarda los preceptos de Jehov\u00e1 tu Dios, andando en sus caminos, y observando sus estatutos y mandamientos, sus decretos y sus testimonios, de la manera que est\u00e1 escrito en la ley de Mois\u00e9s, para que prosperes en todo lo que hagas y en todo aquello que emprendas;",

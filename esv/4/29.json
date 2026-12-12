@@ -1,6 +1,17 @@
 {
   "book": "Numbers",
   "chapter": 29,
+  "headings": {
+    "1": [
+      "Offerings for the Feast of Trumpets"
+    ],
+    "7": [
+      "Offerings for the Day of Atonement"
+    ],
+    "12": [
+      "Offerings for the Feast of Booths"
+    ]
+  },
   "1": "On the first day of the seventh month you shall have a holy convocation. You shall not do any ordinary work. It is a day for you to blow the trumpets,",
   "2": "and you shall offer a burnt offering, for a pleasing aroma to the Lord : one bull from the herd, one ram, seven male lambs a year old without blemish;",
   "3": "also their grain offering of fine flour mixed with oil, three tenths of an ephah for the bull, two tenths for the ram,",

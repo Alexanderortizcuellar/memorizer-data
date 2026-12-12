@@ -1,6 +1,14 @@
 {
   "book": "2 Timothy",
   "chapter": 2,
+  "headings": {
+    "1": [
+      "A Good Soldier of Christ Jesus"
+    ],
+    "14": [
+      "A Worker Approved by God"
+    ]
+  },
   "1": "You then, my child, be strengthened by the grace that is in Christ Jesus,",
   "2": "and what you have heard from me in the presence of many witnesses entrust to faithful men who will be able to teach others also.",
   "3": "Share in suffering as a good soldier of Christ Jesus.",

@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 22,
+  "headings": {
+    "1": [
+      "Un grito de angustia y un canto de alabanza"
+    ]
+  },
   "1": "/nDios m\u00edo, Dios m\u00edo, \u00bfpor qu\u00e9 me has desamparado? /n\u00bfPor qu\u00e9 est\u00e1s tan lejos de mi salvaci\u00f3n, y de las palabras de mi clamor?",
   "2": "/nDios m\u00edo, clamo de d\u00eda, y no respondes; /nY de noche, y no hay para m\u00ed reposo.",
   "3": "/nPero t\u00fa eres santo, /nT\u00fa que habitas entre las alabanzas de Israel.",

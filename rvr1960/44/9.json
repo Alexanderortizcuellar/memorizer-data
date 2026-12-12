@@ -1,6 +1,26 @@
 {
   "book": "Hechos",
   "chapter": 9,
+  "headings": {
+    "1": [
+      "Conversi\u00f3n de Saulo"
+    ],
+    "20": [
+      "Saulo predica en Damasco"
+    ],
+    "23": [
+      "Saulo escapa de los jud\u00edos"
+    ],
+    "26": [
+      "Saulo en Jerusal\u00e9n"
+    ],
+    "32": [
+      "Curaci\u00f3n de Eneas"
+    ],
+    "36": [
+      "Dorcas es resucitada"
+    ]
+  },
   "1": "Saulo, respirando a\u00fan amenazas y muerte contra los disc\u00edpulos del Se\u00f1or, vino al sumo sacerdote,",
   "2": "y le pidi\u00f3 cartas para las sinagogas de Damasco, a fin de que si hallase algunos hombres o mujeres de este Camino, los trajese presos a Jerusal\u00e9n.",
   "3": "Mas yendo por el camino, aconteci\u00f3 que al llegar cerca de Damasco, repentinamente le rode\u00f3 un resplandor de luz del cielo;",

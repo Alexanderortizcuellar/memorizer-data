@@ -1,6 +1,38 @@
 {
   "book": "Matthew",
   "chapter": 27,
+  "headings": {
+    "1": [
+      "Jesus Delivered to Pilate"
+    ],
+    "3": [
+      "Judas Hangs Himself"
+    ],
+    "11": [
+      "Jesus Before Pilate"
+    ],
+    "15": [
+      "The Crowd Chooses Barabbas"
+    ],
+    "24": [
+      "Pilate Delivers Jesus to Be Crucified"
+    ],
+    "27": [
+      "Jesus Is Mocked"
+    ],
+    "32": [
+      "The Crucifixion"
+    ],
+    "45": [
+      "The Death of Jesus"
+    ],
+    "57": [
+      "Jesus Is Buried"
+    ],
+    "62": [
+      "The Guard at the Tomb"
+    ]
+  },
   "1": "When morning came, all the chief priests and the elders of the people took counsel against Jesus to put him to death.",
   "2": "And they bound him and led him away and delivered him over to Pilate the governor.",
   "3": "Then when Judas, his betrayer, saw that Jesus was condemned, he changed his mind and brought back the thirty pieces of silver to the chief priests and the elders,",

@@ -1,6 +1,17 @@
 {
   "book": "2 Juan",
   "chapter": 1,
+  "headings": {
+    "1": [
+      "Salutaci\u00f3n"
+    ],
+    "4": [
+      "Permaneced en la doctrina de Cristo"
+    ],
+    "12": [
+      "Espero ir a vosotros"
+    ]
+  },
   "1": "El anciano a la se\u00f1ora elegida y a sus hijos, a quienes yo amo en la verdad; y no s\u00f3lo yo, sino tambi\u00e9n todos los que han conocido la verdad,",
   "2": "a causa de la verdad que permanece en nosotros, y estar\u00e1 para siempre con nosotros:",
   "3": "Sea con vosotros gracia, misericordia y paz, de Dios Padre y del Se\u00f1or Jesucristo, Hijo del Padre, en verdad y en amor.",

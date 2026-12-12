@@ -1,6 +1,17 @@
 {
   "book": "2 Corintios",
   "chapter": 2,
+  "headings": {
+    "5": [
+      "Pablo perdona al ofensor"
+    ],
+    "12": [
+      "Ansiedad de Pablo en Troas"
+    ],
+    "14": [
+      "Triunfantes en Cristo"
+    ]
+  },
   "1": "Esto, pues, determin\u00e9 para conmigo, no ir otra vez a vosotros con tristeza.",
   "2": "Porque si yo os contristo, \u00bfqui\u00e9n ser\u00e1 luego el que me alegre, sino aquel a quien yo contrist\u00e9?",
   "3": "Y esto mismo os escrib\u00ed, para que cuando llegue no tenga tristeza de parte de aquellos de quienes me debiera gozar; confiando en vosotros todos que mi gozo es el de todos vosotros.",

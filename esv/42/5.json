@@ -1,6 +1,23 @@
 {
   "book": "Luke",
   "chapter": 5,
+  "headings": {
+    "1": [
+      "Jesus Calls the First Disciples"
+    ],
+    "12": [
+      "Jesus Cleanses a Leper"
+    ],
+    "17": [
+      "Jesus Heals a Paralytic"
+    ],
+    "27": [
+      "Jesus Calls Levi"
+    ],
+    "33": [
+      "A Question About Fasting"
+    ]
+  },
   "1": "On one occasion, while the crowd was pressing in on him to hear the word of God, he was standing by the lake of Gennesaret,",
   "2": "and he saw two boats by the lake, but the fishermen had gone out of them and were washing their nets.",
   "3": "Getting into one of the boats, which was Simon\u2019s, he asked him to put out a little from the land. And he sat down and taught the people from the boat.",

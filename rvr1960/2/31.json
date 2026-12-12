@@ -1,6 +1,17 @@
 {
   "book": "\u00c9xodo",
   "chapter": 31,
+  "headings": {
+    "1": [
+      "Llamamiento de Bezaleel y de Aholiab"
+    ],
+    "12": [
+      "El d\u00eda de reposo como se\u00f1al"
+    ],
+    "18": [
+      "El becerro de oro"
+    ]
+  },
   "1": "Habl\u00f3 Jehov\u00e1 a Mois\u00e9s, diciendo:",
   "2": "Mira, yo he llamado por nombre a Bezaleel hijo de Uri, hijo de Hur, de la tribu de Jud\u00e1;",
   "3": "y lo he llenado del Esp\u00edritu de Dios, en sabidur\u00eda y en inteligencia, en ciencia y en todo arte,",

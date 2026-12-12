@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 71,
+  "headings": {
+    "1": [
+      "Oraci\u00f3n de un anciano"
+    ]
+  },
   "1": "/nEn ti, oh Jehov\u00e1, me he refugiado; /nNo sea yo avergonzado jam\u00e1s.",
   "2": "/nSoc\u00f3rreme y l\u00edbrame en tu justicia; /nInclina tu o\u00eddo y s\u00e1lvame.",
   "3": "/nS\u00e9 para m\u00ed una roca de refugio, adonde recurra yo continuamente. /nT\u00fa has dado mandamiento para salvarme, /nPorque t\u00fa eres mi roca y mi fortaleza.",

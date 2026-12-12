@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 65,
+  "headings": {
+    "1": [
+      "La generosidad de Dios en la naturaleza"
+    ]
+  },
   "1": "/nTuya es la alabanza en Sion, oh Dios, /nY a ti se pagar\u00e1n los votos.",
   "2": "/nT\u00fa oyes la oraci\u00f3n; /nA ti vendr\u00e1 toda carne.",
   "3": "/nLas iniquidades prevalecen contra m\u00ed; /nMas nuestras rebeliones t\u00fa las perdonar\u00e1s.",

@@ -1,6 +1,29 @@
 {
   "book": "Mark",
   "chapter": 12,
+  "headings": {
+    "1": [
+      "The Parable of the Tenants"
+    ],
+    "13": [
+      "Paying Taxes to Caesar"
+    ],
+    "18": [
+      "The Sadducees Ask About the Resurrection"
+    ],
+    "28": [
+      "The Great Commandment"
+    ],
+    "35": [
+      "Whose Son Is the Christ?"
+    ],
+    "38": [
+      "Beware of the Scribes"
+    ],
+    "41": [
+      "The Widow's Offering"
+    ]
+  },
   "1": "And he began to speak to them in parables. A man planted a vineyard and put a fence around it and dug a pit for the winepress and built a tower, and leased it to tenants and went into another country.",
   "2": "When the season came, he sent a servant to the tenants to get from them some of the fruit of the vineyard.",
   "3": "And they took him and beat him and sent him away empty handed.",

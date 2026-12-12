@@ -1,6 +1,17 @@
 {
   "book": "1 Timoteo",
   "chapter": 6,
+  "headings": {
+    "3": [
+      "Piedad y contentamiento"
+    ],
+    "11": [
+      "La buena batalla de la fe"
+    ],
+    "20": [
+      "Encargo final de Pablo a Timoteo"
+    ]
+  },
   "1": "Todos los que est\u00e1n bajo el yugo de esclavitud, tengan a sus amos por dignos de todo honor, para que no sea blasfemado el nombre de Dios y la doctrina.",
   "2": "Y los que tienen amos creyentes, no los tengan en menos por ser hermanos, sino s\u00edrvanles mejor, por cuanto son creyentes y amados los que se benefician de su buen servicio. Esto ense\u00f1a y exhorta.",
   "3": "Si alguno ense\u00f1a otra cosa, y no se conforma a las sanas palabras de nuestro Se\u00f1or Jesucristo, y a la doctrina que es conforme a la piedad,",

@@ -1,6 +1,14 @@
 {
   "book": "Esdras",
   "chapter": 1,
+  "headings": {
+    "1": [
+      "El decreto de Ciro"
+    ],
+    "5": [
+      "El regreso a Jerusal\u00e9n"
+    ]
+  },
   "1": "En el primer a\u00f1o de Ciro rey de Persia, para que se cumpliese la palabra de Jehov\u00e1 por boca de Jerem\u00edas, despert\u00f3 Jehov\u00e1 el esp\u00edritu de Ciro rey de Persia, el cual hizo pregonar de palabra y tambi\u00e9n por escrito por todo su reino, diciendo:",
   "2": "As\u00ed ha dicho Ciro rey de Persia: Jehov\u00e1 el Dios de los cielos me ha dado todos los reinos de la tierra, y me ha mandado que le edifique casa en Jerusal\u00e9n, que est\u00e1 en Jud\u00e1.",
   "3": "Quien haya entre vosotros de su pueblo, sea Dios con \u00e9l, y suba a Jerusal\u00e9n que est\u00e1 en Jud\u00e1, y edifique la casa a Jehov\u00e1 Dios de Israel (\u00e9l es el Dios), la cual est\u00e1 en Jerusal\u00e9n.",

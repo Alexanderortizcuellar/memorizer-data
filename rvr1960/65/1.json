@@ -1,6 +1,20 @@
 {
   "book": "Judas",
   "chapter": 1,
+  "headings": {
+    "1": [
+      "Salutaci\u00f3n"
+    ],
+    "3": [
+      "Falsas doctrinas y falsos maestros"
+    ],
+    "17": [
+      "Amonestaciones y exhortaciones"
+    ],
+    "24": [
+      "Doxolog\u00eda"
+    ]
+  },
   "1": "Judas, siervo de Jesucristo, y hermano de Jacobo, a los llamados, santificados en Dios Padre, y guardados en Jesucristo:",
   "2": "Misericordia y paz y amor os sean multiplicados.",
   "3": "Amados, por la gran solicitud que ten\u00eda de escribiros acerca de nuestra com\u00fan salvaci\u00f3n, me ha sido necesario escribiros exhort\u00e1ndoos que contend\u00e1is ardientemente por la fe que ha sido una vez dada a los santos.",

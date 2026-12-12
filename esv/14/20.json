@@ -1,6 +1,17 @@
 {
   "book": "2 Chronicles",
   "chapter": 20,
+  "headings": {
+    "1": [
+      "Jehoshaphat's Prayer"
+    ],
+    "24": [
+      "The LORD Delivers Judah"
+    ],
+    "35": [
+      "The End of Jehoshaphat's Reign"
+    ]
+  },
   "1": "After this the Moabites and Ammonites, and with them some of the Meunites, came against Jehoshaphat for battle.",
   "2": "Some men came and told Jehoshaphat, A great multitude is coming against you from Edom, from beyond the sea; and, behold, they are in Hazazon tamar (that is, Engedi ).",
   "3": "Then Jehoshaphat was afraid and set his face to seek the Lord, and proclaimed a fast throughout all Judah.",

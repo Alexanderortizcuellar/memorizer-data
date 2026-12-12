@@ -1,6 +1,23 @@
 {
   "book": "Leviticus",
   "chapter": 25,
+  "headings": {
+    "1": [
+      "The Sabbath Year"
+    ],
+    "8": [
+      "The Year of Jubilee"
+    ],
+    "23": [
+      "Redemption of Property"
+    ],
+    "35": [
+      "Kindness for Poor Brothers"
+    ],
+    "47": [
+      "Redeeming a Poor Man"
+    ]
+  },
   "1": "The Lord spoke to Moses on Mount Sinai, saying,",
   "2": "Speak to the people of Israel and say to them, When you come into the land that I give you, the land shall keep a Sabbath to the Lord.",
   "3": "For six years you shall sow your field, and for six years you shall prune your vineyard and gather in its fruits,",

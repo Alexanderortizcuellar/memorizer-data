@@ -1,6 +1,20 @@
 {
   "book": "1 Kings",
   "chapter": 15,
+  "headings": {
+    "1": [
+      "Abijam Reigns in Judah"
+    ],
+    "9": [
+      "Asa Reigns in Judah"
+    ],
+    "25": [
+      "Nadab Reigns in Israel"
+    ],
+    "33": [
+      "Baasha Reigns in Israel"
+    ]
+  },
   "1": "Now in the eighteenth year of King Jeroboam the son of Nebat, Abijam began to reign over Judah.",
   "2": "He reigned for three years in Jerusalem. His mother\u2019s name was Maacah the daughter of Abishalom.",
   "3": "And he walked in all the sins that his father did before him, and his heart was not wholly true to the Lord his God, as the heart of David his father.",

@@ -1,6 +1,11 @@
 {
   "book": "1 Samuel",
   "chapter": 15,
+  "headings": {
+    "1": [
+      "Sa\u00fal desobedece y es desechado"
+    ]
+  },
   "1": "Despu\u00e9s Samuel dijo a Sa\u00fal: Jehov\u00e1 me envi\u00f3 a que te ungiese por rey sobre su pueblo Israel; ahora, pues, est\u00e1 atento a las palabras de Jehov\u00e1.",
   "2": "As\u00ed ha dicho Jehov\u00e1 de los ej\u00e9rcitos: Yo castigar\u00e9 lo que hizo Amalec a Israel al opon\u00e9rsele en el camino cuando sub\u00eda de Egipto.",
   "3": "Ve, pues, y hiere a Amalec, y destruye todo lo que tiene, y no te apiades de \u00e9l; mata a hombres, mujeres, ni\u00f1os, y aun los de pecho, vacas, ovejas, camellos y asnos.",

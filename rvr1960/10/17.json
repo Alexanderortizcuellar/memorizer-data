@@ -1,6 +1,11 @@
 {
   "book": "2 Samuel",
   "chapter": 17,
+  "headings": {
+    "1": [
+      "Consejos de Ahitofel y de Husai"
+    ]
+  },
   "1": "Entonces Ahitofel dijo a Absal\u00f3n: Yo escoger\u00e9 ahora doce mil hombres, y me levantar\u00e9 y seguir\u00e9 a David esta noche,",
   "2": "y caer\u00e9 sobre \u00e9l mientras est\u00e1 cansado y d\u00e9bil de manos; lo atemorizar\u00e9, y todo el pueblo que est\u00e1 con \u00e9l huir\u00e1, y matar\u00e9 al rey solo.",
   "3": "As\u00ed har\u00e9 volver a ti todo el pueblo (pues t\u00fa buscas solamente la vida de un hombre); y cuando ellos hayan vuelto, todo el pueblo estar\u00e1 en paz.",

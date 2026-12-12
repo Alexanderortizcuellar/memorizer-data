@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 13,
+  "headings": {
+    "1": [
+      "Plegaria pidiendo ayuda en la aflicci\u00f3n"
+    ]
+  },
   "1": "/n\u00bfHasta cu\u00e1ndo, Jehov\u00e1? \u00bfMe olvidar\u00e1s para siempre? /n\u00bfHasta cu\u00e1ndo esconder\u00e1s tu rostro de m\u00ed?",
   "2": "/n\u00bfHasta cu\u00e1ndo pondr\u00e9 consejos en mi alma, /nCon tristezas en mi coraz\u00f3n cada d\u00eda? /n\u00bfHasta cu\u00e1ndo ser\u00e1 enaltecido mi enemigo sobre m\u00ed?",
   "3": "/nMira, resp\u00f3ndeme, oh Jehov\u00e1 Dios m\u00edo; /nAlumbra mis ojos, para que no duerma de muerte;",

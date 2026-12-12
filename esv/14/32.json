@@ -1,6 +1,20 @@
 {
   "book": "2 Chronicles",
   "chapter": 32,
+  "headings": {
+    "1": [
+      "Sennacherib Invades Judah"
+    ],
+    "9": [
+      "Sennacherib Blasphemes"
+    ],
+    "20": [
+      "The LORD Delivers Jerusalem"
+    ],
+    "24": [
+      "Hezekiah's Pride and Achievements"
+    ]
+  },
   "1": "After these things and these acts of faithfulness, Sennacherib king of Assyria came and invaded Judah and encamped against the fortified cities, thinking to win them for himself.",
   "2": "And when Hezekiah saw that Sennacherib had come and intended to fight against Jerusalem,",
   "3": "he planned with his officers and his mighty men to stop the water of the springs that were outside the city; and they helped him.",

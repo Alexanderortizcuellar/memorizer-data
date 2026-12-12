@@ -1,6 +1,17 @@
 {
   "book": "Isaiah",
   "chapter": 42,
+  "headings": {
+    "1": [
+      "The LORD's Chosen Servant"
+    ],
+    "10": [
+      "Sing to the LORD a New Song"
+    ],
+    "18": [
+      "Israel's Failure to Hear and See"
+    ]
+  },
   "1": "Behold my servant, whom I uphold, my chosen, in whom my soul delights; I have put my Spirit upon him; he will bring forth justice to the nations.",
   "2": "He will not cry aloud or lift up his voice, or make it heard in the street;",
   "3": "a bruised reed he will not break, and a faintly burning wick he will not quench; he will faithfully bring forth justice.",

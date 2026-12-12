@@ -1,6 +1,11 @@
 {
   "book": "1 Reyes",
   "chapter": 21,
+  "headings": {
+    "1": [
+      "Acab y la vi\u00f1a de Nabot"
+    ]
+  },
   "1": "Pasadas estas cosas, aconteci\u00f3 que Nabot de Jezreel ten\u00eda all\u00ed una vi\u00f1a junto al palacio de Acab rey de Samaria.",
   "2": "Y Acab habl\u00f3 a Nabot, diciendo: Dame tu vi\u00f1a para un huerto de legumbres, porque est\u00e1 cercana a mi casa, y yo te dar\u00e9 por ella otra vi\u00f1a mejor que esta; o si mejor te pareciere, te pagar\u00e9 su valor en dinero.",
   "3": "Y Nabot respondi\u00f3 a Acab: Gu\u00e1rdeme Jehov\u00e1 de que yo te d\u00e9 a ti la heredad de mis padres.",

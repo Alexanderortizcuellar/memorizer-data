@@ -1,6 +1,14 @@
 {
   "book": "S.Juan",
   "chapter": 15,
+  "headings": {
+    "1": [
+      "Jes\u00fas, la vid verdadera"
+    ],
+    "18": [
+      "El mundo os aborrecer\u00e1"
+    ]
+  },
   "1": "Yo soy la vid verdadera, y mi Padre es el labrador.",
   "2": "Todo p\u00e1mpano que en m\u00ed no lleva fruto, lo quitar\u00e1; y todo aquel que lleva fruto, lo limpiar\u00e1, para que lleve m\u00e1s fruto.",
   "3": "Ya vosotros est\u00e1is limpios por la palabra que os he hablado.",

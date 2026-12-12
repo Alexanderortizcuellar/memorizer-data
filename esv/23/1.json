@@ -1,6 +1,14 @@
 {
   "book": "Isaiah",
   "chapter": 1,
+  "headings": {
+    "2": [
+      "The Wickedness of Judah"
+    ],
+    "21": [
+      "The Unfaithful City"
+    ]
+  },
   "1": "The vision of Isaiah the son of Amoz, which he saw concerning Judah and Jerusalem in the days of Uzziah, Jotham, Ahaz, and Hezekiah, kings of Judah.",
   "2": "Hear, O heavens, and give ear, O earth; for the Lord has spoken : Children have I reared and brought up, but they have rebelled against me.",
   "3": "The ox knows its owner, and the donkey its master\u2019s crib, but Israel does not know, my people do not understand.",

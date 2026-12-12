@@ -1,6 +1,14 @@
 {
   "book": "Malachi",
   "chapter": 1,
+  "headings": {
+    "2": [
+      "The LORD's Love for Israel"
+    ],
+    "6": [
+      "The Priests' Polluted Offerings"
+    ]
+  },
   "1": "The oracle of the word of the Lord to Israel by Malachi.",
   "2": "I have loved you, says the Lord. But you say, How have you loved us? Is not Esau Jacob\u2019s brother? declares the Lord. Yet I have loved Jacob",
   "3": "but Esau I have hated. I have laid waste his hill country and left his heritage to jackals of the desert.",

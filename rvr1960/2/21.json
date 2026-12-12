@@ -1,6 +1,17 @@
 {
   "book": "\u00c9xodo",
   "chapter": 21,
+  "headings": {
+    "1": [
+      "Leyes sobre los esclavos"
+    ],
+    "12": [
+      "Leyes sobre actos de violencia"
+    ],
+    "26": [
+      "Leyes sobre responsabilidades de amos y due\u00f1os"
+    ]
+  },
   "1": "Estas son las leyes que les propondr\u00e1s.",
   "2": "Si comprares siervo hebreo, seis a\u00f1os servir\u00e1; mas al s\u00e9ptimo saldr\u00e1 libre, de balde.",
   "3": "Si entr\u00f3 solo, solo saldr\u00e1; si ten\u00eda mujer, saldr\u00e1 \u00e9l y su mujer con \u00e9l.",

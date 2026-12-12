@@ -1,6 +1,11 @@
 {
   "book": "Apocalipsis",
   "chapter": 5,
+  "headings": {
+    "1": [
+      "El rollo y el Cordero"
+    ]
+  },
   "1": "Y vi en la mano derecha del que estaba sentado en el trono un libro escrito por dentro y por fuera, sellado con siete sellos.",
   "2": "Y vi a un \u00e1ngel fuerte que pregonaba a gran voz: \u00bfQui\u00e9n es digno de abrir el libro y desatar sus sellos?",
   "3": "Y ninguno, ni en el cielo ni en la tierra ni debajo de la tierra, pod\u00eda abrir el libro, ni aun mirarlo.",

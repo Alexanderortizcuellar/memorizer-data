@@ -1,6 +1,23 @@
 {
   "book": "1 Kings",
   "chapter": 22,
+  "headings": {
+    "1": [
+      "Ahab and the False Prophets"
+    ],
+    "13": [
+      "Micaiah Prophesies Against Ahab"
+    ],
+    "29": [
+      "Ahab Killed in Battle"
+    ],
+    "41": [
+      "Jehoshaphat Reigns in Judah"
+    ],
+    "51": [
+      "Ahaziah Reigns in Israel"
+    ]
+  },
   "1": "For three years Syria and Israel continued without war.",
   "2": "But in the third year Jehoshaphat the king of Judah came down to the king of Israel.",
   "3": "And the king of Israel said to his servants, Do you know that Ramoth gilead belongs to us, and we keep quiet and do not take it out of the hand of the king of Syria?",

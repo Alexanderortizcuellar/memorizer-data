@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 127,
+  "headings": {
+    "1": [
+      "La prosperidad viene de Jehov\u00e1"
+    ]
+  },
   "1": "/nSi Jehov\u00e1 no edificare la casa, /nEn vano trabajan los que la edifican; /nSi Jehov\u00e1 no guardare la ciudad, /nEn vano vela la guardia.",
   "2": "/nPor dem\u00e1s es que os levant\u00e9is de madrugada, y vay\u00e1is tarde a reposar, /nY que com\u00e1is pan de dolores; /nPues que a su amado dar\u00e1 Dios el sue\u00f1o.",
   "3": "/nHe aqu\u00ed, herencia de Jehov\u00e1 son los hijos; /nCosa de estima el fruto del vientre.",

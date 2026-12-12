@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 45,
+  "headings": {
+    "1": [
+      "C\u00e1ntico de las bodas del rey"
+    ]
+  },
   "1": "/nRebosa mi coraz\u00f3n palabra buena; /nDirijo al rey mi canto; /nMi lengua es pluma de escribiente muy ligero.",
   "2": "/nEres el m\u00e1s hermoso de los hijos de los hombres; /nLa gracia se derram\u00f3 en tus labios; /nPor tanto, Dios te ha bendecido para siempre.",
   "3": "/nCi\u00f1e tu espada sobre el muslo, oh valiente, /nCon tu gloria y con tu majestad.",

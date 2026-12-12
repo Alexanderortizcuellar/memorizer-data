@@ -1,6 +1,14 @@
 {
   "book": "2 Samuel",
   "chapter": 6,
+  "headings": {
+    "1": [
+      "David intenta llevar el arca a Jerusal\u00e9n"
+    ],
+    "12": [
+      "David trae el arca a Jerusal\u00e9n"
+    ]
+  },
   "1": "David volvi\u00f3 a reunir a todos los escogidos de Israel, treinta mil.",
   "2": "Y se levant\u00f3 David y parti\u00f3 de Baala de Jud\u00e1 con todo el pueblo que ten\u00eda consigo, para hacer pasar de all\u00ed el arca de Dios, sobre la cual era invocado el nombre de Jehov\u00e1 de los ej\u00e9rcitos, que mora entre los querubines.",
   "3": "Pusieron el arca de Dios sobre un carro nuevo, y la llevaron de la casa de Abinadab, que estaba en el collado; y Uza y Ah\u00edo, hijos de Abinadab, guiaban el carro nuevo.",

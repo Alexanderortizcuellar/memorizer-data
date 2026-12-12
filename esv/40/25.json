@@ -1,6 +1,17 @@
 {
   "book": "Matthew",
   "chapter": 25,
+  "headings": {
+    "1": [
+      "The Parable of the Ten Virgins"
+    ],
+    "14": [
+      "The Parable of the Talents"
+    ],
+    "31": [
+      "The Final Judgment"
+    ]
+  },
   "1": "Then the kingdom of heaven will be like ten virgins who took their lamps and went to meet the bridegroom.",
   "2": "Five of them were foolish, and five were wise.",
   "3": "For when the foolish took their lamps, they took no oil with them,",

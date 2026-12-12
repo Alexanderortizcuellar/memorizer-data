@@ -1,6 +1,11 @@
 {
   "book": "Josu\u00e9",
   "chapter": 3,
+  "headings": {
+    "1": [
+      "El paso del Jord\u00e1n"
+    ]
+  },
   "1": "Josu\u00e9 se levant\u00f3 de ma\u00f1ana, y \u00e9l y todos los hijos de Israel partieron de Sitim y vinieron hasta el Jord\u00e1n, y reposaron all\u00ed antes de pasarlo.",
   "2": "Y despu\u00e9s de tres d\u00edas, los oficiales recorrieron el campamento,",
   "3": "y mandaron al pueblo, diciendo: Cuando ve\u00e1is el arca del pacto de Jehov\u00e1 vuestro Dios, y los levitas sacerdotes que la llevan, vosotros saldr\u00e9is de vuestro lugar y marchar\u00e9is en pos de ella,",

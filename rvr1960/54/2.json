@@ -1,6 +1,11 @@
 {
   "book": "1 Timoteo",
   "chapter": 2,
+  "headings": {
+    "1": [
+      "Instrucciones sobre la oraci\u00f3n"
+    ]
+  },
   "1": "Exhorto ante todo, a que se hagan rogativas, oraciones, peticiones y acciones de gracias, por todos los hombres;",
   "2": "por los reyes y por todos los que est\u00e1n en eminencia, para que vivamos quieta y reposadamente en toda piedad y honestidad.",
   "3": "Porque esto es bueno y agradable delante de Dios nuestro Salvador,",

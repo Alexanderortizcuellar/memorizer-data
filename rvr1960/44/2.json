@@ -1,6 +1,17 @@
 {
   "book": "Hechos",
   "chapter": 2,
+  "headings": {
+    "1": [
+      "La venida del Esp\u00edritu Santo"
+    ],
+    "14": [
+      "Primer discurso de Pedro"
+    ],
+    "43": [
+      "La vida de los primeros cristianos"
+    ]
+  },
   "1": "Cuando lleg\u00f3 el d\u00eda de Pentecost\u00e9s, estaban todos un\u00e1nimes juntos.",
   "2": "Y de repente vino del cielo un estruendo como de un viento recio que soplaba, el cual llen\u00f3 toda la casa donde estaban sentados;",
   "3": "y se les aparecieron lenguas repartidas, como de fuego, asent\u00e1ndose sobre cada uno de ellos.",

@@ -1,6 +1,23 @@
 {
   "book": "Matthew",
   "chapter": 15,
+  "headings": {
+    "1": [
+      "Traditions and Commandments"
+    ],
+    "10": [
+      "What Defiles a Person"
+    ],
+    "21": [
+      "The Faith of a Canaanite Woman"
+    ],
+    "29": [
+      "Jesus Heals Many"
+    ],
+    "32": [
+      "Jesus Feeds the Four Thousand"
+    ]
+  },
   "1": "Then Pharisees and scribes came to Jesus from Jerusalem and said,",
   "2": "Why do your disciples break the tradition of the elders? For they do not wash their hands when they eat.",
   "3": "He answered them, And why do you break the commandment of God for the sake of your tradition?",

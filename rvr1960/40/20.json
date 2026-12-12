@@ -1,6 +1,20 @@
 {
   "book": "S. Mateo",
   "chapter": 20,
+  "headings": {
+    "1": [
+      "Los obreros de la vi\u00f1a"
+    ],
+    "17": [
+      "Nuevamente Jes\u00fas anuncia su muerte"
+    ],
+    "20": [
+      "Petici\u00f3n de Santiago y de Juan"
+    ],
+    "29": [
+      "Dos ciegos reciben la vista"
+    ]
+  },
   "1": "Porque el reino de los cielos es semejante a un hombre, padre de familia, que sali\u00f3 por la ma\u00f1ana a contratar obreros para su vi\u00f1a.",
   "2": "Y habiendo convenido con los obreros en un denario al d\u00eda, los envi\u00f3 a su vi\u00f1a.",
   "3": "Saliendo cerca de la hora tercera del d\u00eda, vio a otros que estaban en la plaza desocupados;",

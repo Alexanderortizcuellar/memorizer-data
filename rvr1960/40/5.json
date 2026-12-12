@@ -1,6 +1,35 @@
 {
   "book": "S. Mateo",
   "chapter": 5,
+  "headings": {
+    "1": [
+      "El Serm\u00f3n del monte: Las bienaventuranzas"
+    ],
+    "13": [
+      "La sal de la tierra"
+    ],
+    "14": [
+      "La luz del mundo"
+    ],
+    "17": [
+      "Jes\u00fas y la ley"
+    ],
+    "21": [
+      "Jes\u00fas y la ira"
+    ],
+    "27": [
+      "Jes\u00fas y el adulterio"
+    ],
+    "31": [
+      "Jes\u00fas y el divorcio"
+    ],
+    "33": [
+      "Jes\u00fas y los juramentos"
+    ],
+    "38": [
+      "El amor hacia los enemigos"
+    ]
+  },
   "1": "Viendo la multitud, subi\u00f3 al monte; y sent\u00e1ndose, vinieron a \u00e9l sus disc\u00edpulos.",
   "2": "Y abriendo su boca les ense\u00f1aba, diciendo:",
   "3": "Bienaventurados los pobres en esp\u00edritu, porque de ellos es el reino de los cielos.",

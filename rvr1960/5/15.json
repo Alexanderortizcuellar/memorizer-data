@@ -1,6 +1,20 @@
 {
   "book": "Deuteronomio",
   "chapter": 15,
+  "headings": {
+    "1": [
+      "El a\u00f1o de remisi\u00f3n"
+    ],
+    "7": [
+      "Pr\u00e9stamos a los pobres"
+    ],
+    "12": [
+      "Leyes sobre los esclavos"
+    ],
+    "19": [
+      "Consagraci\u00f3n de los primog\u00e9nitos machos"
+    ]
+  },
   "1": "Cada siete a\u00f1os har\u00e1s remisi\u00f3n.",
   "2": "Y esta es la manera de la remisi\u00f3n: perdonar\u00e1 a su deudor todo aquel que hizo empr\u00e9stito de su mano, con el cual oblig\u00f3 a su pr\u00f3jimo; no lo demandar\u00e1 m\u00e1s a su pr\u00f3jimo, o a su hermano, porque es pregonada la remisi\u00f3n de Jehov\u00e1.",
   "3": "Del extranjero demandar\u00e1s el reintegro; pero lo que tu hermano tuviere tuyo, lo perdonar\u00e1 tu mano,",

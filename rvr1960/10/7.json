@@ -1,6 +1,11 @@
 {
   "book": "2 Samuel",
   "chapter": 7,
+  "headings": {
+    "1": [
+      "Pacto de Dios con David"
+    ]
+  },
   "1": "Aconteci\u00f3 que cuando ya el rey habitaba en su casa, despu\u00e9s que Jehov\u00e1 le hab\u00eda dado reposo de todos sus enemigos en derredor,",
   "2": "dijo el rey al profeta Nat\u00e1n: Mira ahora, yo habito en casa de cedro, y el arca de Dios est\u00e1 entre cortinas.",
   "3": "Y Nat\u00e1n dijo al rey: Anda, y haz todo lo que est\u00e1 en tu coraz\u00f3n, porque Jehov\u00e1 est\u00e1 contigo.",

@@ -1,6 +1,11 @@
 {
   "book": "1 Samuel",
   "chapter": 22,
+  "headings": {
+    "6": [
+      "Sa\u00fal mata a los sacerdotes de Nob"
+    ]
+  },
   "1": "Y\u00e9ndose luego David de all\u00ed, huy\u00f3 a la cueva de Adulam; y cuando sus hermanos y toda la casa de su padre lo supieron, vinieron all\u00ed a \u00e9l.",
   "2": "Y se juntaron con \u00e9l todos los afligidos, y todo el que estaba endeudado, y todos los que se hallaban en amargura de esp\u00edritu, y fue hecho jefe de ellos; y tuvo consigo como cuatrocientos hombres.",
   "3": "Y se fue David de all\u00ed a Mizpa de Moab, y dijo al rey de Moab: Yo te ruego que mi padre y mi madre est\u00e9n con vosotros, hasta que sepa lo que Dios har\u00e1 de m\u00ed.",

@@ -1,6 +1,14 @@
 {
   "book": "Genesis",
   "chapter": 32,
+  "headings": {
+    "1": [
+      "Jacob Fears Esau"
+    ],
+    "22": [
+      "Jacob Wrestles with God"
+    ]
+  },
   "1": "Jacob went on his way, and the angels of God met him.",
   "2": "And when Jacob saw them he said, This is God\u2019s camp! So he called the name of that place Mahanaim.",
   "3": "And Jacob sent messengers before him to Esau his brother in the land of Seir, the country of Edom,",

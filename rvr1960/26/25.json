@@ -1,6 +1,20 @@
 {
   "book": "Ezequiel",
   "chapter": 25,
+  "headings": {
+    "1": [
+      "Profec\u00eda contra Am\u00f3n"
+    ],
+    "8": [
+      "Profec\u00eda contra Moab"
+    ],
+    "12": [
+      "Profec\u00eda contra Edom"
+    ],
+    "15": [
+      "Profec\u00eda contra los filisteos"
+    ]
+  },
   "1": "Vino a m\u00ed palabra de Jehov\u00e1, diciendo:",
   "2": "Hijo de hombre, pon tu rostro hacia los hijos de Am\u00f3n,  y profetiza contra ellos.",
   "3": "Y dir\u00e1s a los hijos de Am\u00f3n: O\u00edd palabra de Jehov\u00e1 el Se\u00f1or. As\u00ed dice Jehov\u00e1 el Se\u00f1or: Por cuanto dijiste:  \u00a1Ea, bien!, cuando mi santuario era profanado, y la tierra de Israel era asolada, y llevada en cautiverio la casa de Jud\u00e1;",

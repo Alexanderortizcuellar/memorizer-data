@@ -1,6 +1,14 @@
 {
   "book": "Deuteronomio",
   "chapter": 11,
+  "headings": {
+    "1": [
+      "La grandeza de Jehov\u00e1"
+    ],
+    "8": [
+      "Bendiciones de la Tierra Prometida"
+    ]
+  },
   "1": "Amar\u00e1s, pues, a Jehov\u00e1 tu Dios, y guardar\u00e1s sus ordenanzas, sus estatutos, sus decretos y sus mandamientos, todos los d\u00edas.",
   "2": "Y comprended hoy, porque no hablo con vuestros hijos que no han sabido ni visto el castigo de Jehov\u00e1 vuestro Dios, su grandeza, su mano poderosa, y su brazo extendido,",
   "3": "y sus se\u00f1ales, y sus obras que hizo en medio de Egipto a Fara\u00f3n rey de Egipto, y a toda su tierra;",

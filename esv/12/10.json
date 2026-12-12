@@ -1,6 +1,17 @@
 {
   "book": "2 Kings",
   "chapter": 10,
+  "headings": {
+    "1": [
+      "Jehu Slaughters Ahab's Descendants"
+    ],
+    "18": [
+      "Jehu Strikes Down the Prophets of Baal"
+    ],
+    "28": [
+      "Jehu Reigns in Israel"
+    ]
+  },
   "1": "Now Ahab had seventy sons in Samaria. So Jehu wrote letters and sent them to Samaria, to the rulers of the city, to the elders, and to the guardians of the sons of Ahab, saying,",
   "2": "Now then, as soon as this letter comes to you, seeing your master\u2019s sons are with you, and there are with you chariots and horses, fortified cities also, and weapons,",
   "3": "select the best and fittest of your master\u2019s sons and set him on his father\u2019s throne and fight for your master\u2019s house.",

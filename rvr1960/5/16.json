@@ -1,6 +1,14 @@
 {
   "book": "Deuteronomio",
   "chapter": 16,
+  "headings": {
+    "1": [
+      "Fiestas anuales"
+    ],
+    "18": [
+      "Administraci\u00f3n de la justicia"
+    ]
+  },
   "1": "Guardar\u00e1s el mes de Abib, y har\u00e1s pascua a Jehov\u00e1 tu Dios; porque en el mes de Abib te sac\u00f3 Jehov\u00e1 tu Dios de Egipto, de noche.",
   "2": "Y sacrificar\u00e1s la pascua a Jehov\u00e1 tu Dios, de las ovejas y de las vacas, en el lugar que Jehov\u00e1 escogiere para que habite all\u00ed su nombre.",
   "3": "No comer\u00e1s con ella pan con levadura; siete d\u00edas comer\u00e1s con ella pan sin levadura, pan de aflicci\u00f3n, porque aprisa saliste de tierra de Egipto; para que todos los d\u00edas de tu vida te acuerdes del d\u00eda en que saliste de la tierra de Egipto.",

@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 5,
+  "headings": {
+    "1": [
+      "Plegaria pidiendo protecci\u00f3n"
+    ]
+  },
   "1": "/nEscucha, oh Jehov\u00e1, mis palabras; /nConsidera mi gemir.",
   "2": "/nEst\u00e1 atento a la voz de mi clamor, Rey m\u00edo y Dios m\u00edo, /nPorque a ti orar\u00e9.",
   "3": "/nOh Jehov\u00e1, de ma\u00f1ana oir\u00e1s mi voz; /nDe ma\u00f1ana me presentar\u00e9 delante de ti, y esperar\u00e9.",

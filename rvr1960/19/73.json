@@ -1,6 +1,12 @@
 {
   "book": "Salmos",
   "chapter": 73,
+  "headings": {
+    "1": [
+      "LIBRO III",
+      "El destino de los malos"
+    ]
+  },
   "1": "/nCiertamente es bueno Dios para con Israel, /nPara con los limpios de coraz\u00f3n.",
   "2": "/nEn cuanto a m\u00ed, casi se deslizaron mis pies; /nPor poco resbalaron mis pasos.",
   "3": "/nPorque tuve envidia de los arrogantes, /nViendo la prosperidad de los imp\u00edos.",

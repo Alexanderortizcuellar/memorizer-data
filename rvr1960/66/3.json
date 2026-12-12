@@ -1,6 +1,17 @@
 {
   "book": "Apocalipsis",
   "chapter": 3,
+  "headings": {
+    "1": [
+      "El mensaje a Sardis"
+    ],
+    "7": [
+      "El mensaje a Filadelfia"
+    ],
+    "14": [
+      "El mensaje a Laodicea"
+    ]
+  },
   "1": "Escribe al \u00e1ngel de la iglesia en Sardis: El que tiene los siete esp\u00edritus de Dios, y las siete estrellas, dice esto: Yo conozco tus obras, que tienes nombre de que vives, y est\u00e1s muerto.",
   "2": "S\u00e9 vigilante, y afirma las otras cosas que est\u00e1n para morir; porque no he hallado tus obras perfectas delante de Dios.",
   "3": "Acu\u00e9rdate, pues, de lo que has recibido y o\u00eddo; y gu\u00e1rdalo, y arrepi\u00e9ntete. Pues si no velas, vendr\u00e9 sobre ti como ladr\u00f3n, y no sabr\u00e1s a qu\u00e9 hora vendr\u00e9 sobre ti.",

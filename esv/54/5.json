@@ -1,6 +1,11 @@
 {
   "book": "1 Timothy",
   "chapter": 5,
+  "headings": {
+    "1": [
+      "Instructions for the Church"
+    ]
+  },
   "1": "Do not rebuke an older man but encourage him as you would a father, younger men as brothers,",
   "2": "older women as mothers, younger women as sisters, in all purity.",
   "3": "Honor widows who are truly widows.",

@@ -1,6 +1,11 @@
 {
   "book": "2 Samuel",
   "chapter": 9,
+  "headings": {
+    "1": [
+      "Bondad de David hacia Mefi-boset"
+    ]
+  },
   "1": "Dijo David: \u00bfHa quedado alguno de la casa de Sa\u00fal, a quien haga yo misericordia por amor de Jonat\u00e1n?",
   "2": "Y hab\u00eda un siervo de la casa de Sa\u00fal, que se llamaba Siba, al cual llamaron para que viniese a David. Y el rey le dijo: \u00bfEres t\u00fa Siba? Y \u00e9l respondi\u00f3: Tu siervo.",
   "3": "El rey le dijo: \u00bfNo ha quedado nadie de la casa de Sa\u00fal, a quien haga yo misericordia de Dios? Y Siba respondi\u00f3 al rey: A\u00fan ha quedado un hijo de Jonat\u00e1n, lisiado de los pies.",

@@ -1,6 +1,17 @@
 {
   "book": "2 Pedro",
   "chapter": 1,
+  "headings": {
+    "1": [
+      "Salutaci\u00f3n"
+    ],
+    "3": [
+      "Part\u00edcipes de la naturaleza divina"
+    ],
+    "16": [
+      "Testigos presenciales de la gloria de Cristo"
+    ]
+  },
   "1": "Sim\u00f3n Pedro, siervo y ap\u00f3stol de Jesucristo, a los que hab\u00e9is alcanzado, por la justicia de nuestro Dios y Salvador Jesucristo, una fe igualmente preciosa que la nuestra:",
   "2": "Gracia y paz os sean multiplicadas, en el conocimiento de Dios y de nuestro Se\u00f1or Jes\u00fas.",
   "3": "Como todas las cosas que pertenecen a la vida y a la piedad nos han sido dadas por su divino poder, mediante el conocimiento de aquel que nos llam\u00f3 por su gloria y excelencia,",

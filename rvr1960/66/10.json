@@ -1,6 +1,11 @@
 {
   "book": "Apocalipsis",
   "chapter": 10,
+  "headings": {
+    "1": [
+      "El \u00e1ngel con el librito"
+    ]
+  },
   "1": "Vi descender del cielo a otro \u00e1ngel fuerte, envuelto en una nube, con el arco iris sobre su cabeza; y su rostro era como el sol, y sus pies como columnas de fuego.",
   "2": "Ten\u00eda en su mano un librito abierto; y puso su pie derecho sobre el mar, y el izquierdo sobre la tierra;",
   "3": "y clam\u00f3 a gran voz, como ruge un le\u00f3n; y cuando hubo clamado, siete truenos emitieron sus voces.",

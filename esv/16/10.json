@@ -1,6 +1,14 @@
 {
   "book": "Nehemiah",
   "chapter": 10,
+  "headings": {
+    "1": [
+      "The People Who Sealed the Covenant"
+    ],
+    "28": [
+      "The Obligations of the Covenant"
+    ]
+  },
   "1": "On the seals are the names of Nehemiah the governor, the son of Hacaliah, Zedekiah,",
   "2": "Seraiah, Azariah, Jeremiah,",
   "3": "Pashhur, Amariah, Malchijah,",

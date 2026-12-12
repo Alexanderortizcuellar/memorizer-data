@@ -1,6 +1,23 @@
 {
   "book": "S. Mateo",
   "chapter": 22,
+  "headings": {
+    "1": [
+      "Par\u00e1bola de la fiesta de bodas"
+    ],
+    "15": [
+      "La cuesti\u00f3n del tributo"
+    ],
+    "23": [
+      "La pregunta sobre la resurrecci\u00f3n"
+    ],
+    "34": [
+      "El gran mandamiento"
+    ],
+    "41": [
+      "\u00bfDe qui\u00e9n es hijo el Cristo?"
+    ]
+  },
   "1": "Respondiendo Jes\u00fas, les volvi\u00f3 a hablar en par\u00e1bolas, diciendo:",
   "2": "El reino de los cielos es semejante a un rey que hizo fiesta de bodas a su hijo;",
   "3": "y envi\u00f3 a sus siervos a llamar a los convidados a las bodas; mas \u00e9stos no quisieron venir.",

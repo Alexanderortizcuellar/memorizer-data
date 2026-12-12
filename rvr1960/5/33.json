@@ -1,6 +1,11 @@
 {
   "book": "Deuteronomio",
   "chapter": 33,
+  "headings": {
+    "1": [
+      "Mois\u00e9s bendice a las doce tribus de Israel"
+    ]
+  },
   "1": "Esta es la bendici\u00f3n con la cual bendijo Mois\u00e9s var\u00f3n de Dios a los hijos de Israel, antes que muriese.",
   "2": "Dijo: Jehov\u00e1 vino de Sina\u00ed, Y de Seir les esclareci\u00f3; Resplandeci\u00f3 desde el monte de Par\u00e1n, Y vino de entre diez millares de santos, Con la ley de fuego a su mano derecha.",
   "3": "Aun am\u00f3 a su pueblo; Todos los consagrados a \u00e9l estaban en su mano; Por tanto, ellos siguieron en tus pasos, Recibiendo direcci\u00f3n de ti,",

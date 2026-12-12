@@ -1,6 +1,11 @@
 {
   "book": "1 Reyes",
   "chapter": 6,
+  "headings": {
+    "1": [
+      "Salom\u00f3n edifica el templo"
+    ]
+  },
   "1": "En el a\u00f1o cuatrocientos ochenta despu\u00e9s que los hijos de Israel salieron de Egipto, el cuarto a\u00f1o del principio del reino de Salom\u00f3n sobre Israel, en el mes de Zif, que es el mes segundo, comenz\u00f3 \u00e9l a edificar la casa de Jehov\u00e1.",
   "2": "La casa que el rey Salom\u00f3n edific\u00f3 a Jehov\u00e1 ten\u00eda sesenta codos  de largo y veinte de ancho, y treinta codos de alto.",
   "3": "Y el p\u00f3rtico delante del templo de la casa ten\u00eda veinte codos  de largo a lo ancho de la casa, y el ancho delante de la casa era de diez codos.",

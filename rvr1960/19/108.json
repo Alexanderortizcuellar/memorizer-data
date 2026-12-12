@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 108,
+  "headings": {
+    "1": [
+      "Petici\u00f3n de ayuda contra el enemigo"
+    ]
+  },
   "1": "/nMi coraz\u00f3n est\u00e1 dispuesto, oh Dios; /nCantar\u00e9 y entonar\u00e9 salmos; esta es mi gloria.",
   "2": "/nDespi\u00e9rtate, salterio y arpa; /nDespertar\u00e9 al alba.",
   "3": "/nTe alabar\u00e9, oh Jehov\u00e1, entre los pueblos; /nA ti cantar\u00e9 salmos entre las naciones.",

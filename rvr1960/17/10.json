@@ -1,6 +1,11 @@
 {
   "book": "Ester",
   "chapter": 10,
+  "headings": {
+    "1": [
+      "Grandeza de Mardoqueo"
+    ]
+  },
   "1": "El rey Asuero impuso tributo sobre la tierra y hasta las costas del mar.",
   "2": "Y todos los hechos de su poder y autoridad, y el relato sobre la grandeza de Mardoqueo, con que el rey le engrandeci\u00f3, \u00bfno est\u00e1 escrito en el libro de las cr\u00f3nicas de los reyes de Media y de Persia?",
   "3": "Porque Mardoqueo el jud\u00edo fue el segundo despu\u00e9s del rey Asuero, y grande entre los jud\u00edos, y estimado por la multitud de sus hermanos, porque procur\u00f3 el bienestar de su pueblo y habl\u00f3 paz para todo su linaje."

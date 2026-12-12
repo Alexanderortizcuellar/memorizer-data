@@ -1,6 +1,11 @@
 {
   "book": "2 Samuel",
   "chapter": 22,
+  "headings": {
+    "1": [
+      "C\u00e1ntico de liberaci\u00f3n de David"
+    ]
+  },
   "1": "Habl\u00f3 David a Jehov\u00e1 las palabras de este c\u00e1ntico, el d\u00eda que Jehov\u00e1 le hab\u00eda librado de la mano de todos sus enemigos, y de la mano de Sa\u00fal.",
   "2": "Dijo: Jehov\u00e1 es mi roca y mi fortaleza, y mi libertador;",
   "3": "Dios m\u00edo, fortaleza m\u00eda, en \u00e9l confiar\u00e9; Mi escudo, y el fuerte de mi salvaci\u00f3n, mi alto refugio; Salvador m\u00edo; de violencia me libraste.",

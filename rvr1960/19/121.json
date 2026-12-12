@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 121,
+  "headings": {
+    "1": [
+      "Jehov\u00e1 es tu guardador"
+    ]
+  },
   "1": "/nAlzar\u00e9 mis ojos a los montes; /n\u00bfDe d\u00f3nde vendr\u00e1 mi socorro?",
   "2": "/nMi socorro viene de Jehov\u00e1, /nQue hizo los cielos y la tierra.",
   "3": "/nNo dar\u00e1 tu pie al resbaladero, /nNi se dormir\u00e1 el que te guarda.",

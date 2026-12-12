@@ -1,6 +1,26 @@
 {
   "book": "S. Marcos",
   "chapter": 8,
+  "headings": {
+    "1": [
+      "Alimentaci\u00f3n de los cuatro mil"
+    ],
+    "11": [
+      "La demanda de una se\u00f1al"
+    ],
+    "14": [
+      "La levadura de los fariseos"
+    ],
+    "22": [
+      "Un ciego sanado en Betsaida"
+    ],
+    "27": [
+      "La confesi\u00f3n de Pedro"
+    ],
+    "31": [
+      "Jes\u00fas anuncia su muerte"
+    ]
+  },
   "1": "En aquellos d\u00edas, como hab\u00eda una gran multitud, y no ten\u00edan qu\u00e9 comer, Jes\u00fas llam\u00f3 a sus disc\u00edpulos, y les dijo:",
   "2": "Tengo compasi\u00f3n de la gente, porque ya hace tres d\u00edas que est\u00e1n conmigo, y no tienen qu\u00e9 comer;",
   "3": "y si los enviare en ayunas a sus casas, se desmayar\u00e1n en el camino, pues algunos de ellos han venido de lejos.",

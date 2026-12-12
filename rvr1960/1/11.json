@@ -1,6 +1,17 @@
 {
   "book": "G\u00e9nesis",
   "chapter": 11,
+  "headings": {
+    "1": [
+      "La torre de Babel"
+    ],
+    "10": [
+      "Los descendientes de Sem"
+    ],
+    "27": [
+      "Los descendientes de Tar\u00e9"
+    ]
+  },
   "1": "Ten\u00eda entonces toda la tierra una sola lengua y unas mismas palabras.",
   "2": "Y aconteci\u00f3 que cuando salieron de oriente, hallaron una llanura en la tierra de Sinar, y se estabecieron all\u00ed.",
   "3": "Y se dijeron unos a otros: Vamos, hagamos ladrillo y coz\u00e1moslo con fuego. Y les sirvi\u00f3 el ladrillo en lugar de piedra, y el asfalto en lugar de mezcla.",

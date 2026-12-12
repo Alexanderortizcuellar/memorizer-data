@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 89,
+  "headings": {
+    "1": [
+      "Pacto de Dios con David"
+    ]
+  },
   "1": "/nLas misericordias de Jehov\u00e1 cantar\u00e9 perpetuamente; /nDe generaci\u00f3n en generaci\u00f3n har\u00e9 notoria tu fidelidad con mi boca.",
   "2": "/nPorque dije: Para siempre ser\u00e1 edificada misericordia; /nEn los cielos mismos afirmar\u00e1s tu verdad.",
   "3": "/nHice pacto con mi escogido; /nJur\u00e9 a David mi siervo, diciendo:",

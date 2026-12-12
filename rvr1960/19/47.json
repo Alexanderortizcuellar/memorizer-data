@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 47,
+  "headings": {
+    "1": [
+      "Dios, el Rey de toda la tierra"
+    ]
+  },
   "1": "/nPueblos todos, batid las manos; /nAclamad a Dios con voz de j\u00fabilo.",
   "2": "/nPorque Jehov\u00e1 el Alt\u00edsimo es temible; /nRey grande sobre toda la tierra.",
   "3": "/nEl someter\u00e1 a los pueblos debajo de nosotros, /nY a las naciones debajo de nuestros pies.",

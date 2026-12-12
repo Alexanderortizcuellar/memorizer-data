@@ -1,6 +1,38 @@
 {
   "book": "Matthew",
   "chapter": 26,
+  "headings": {
+    "1": [
+      "The Plot to Kill Jesus"
+    ],
+    "6": [
+      "Jesus Anointed at Bethany"
+    ],
+    "14": [
+      "Judas to Betray Jesus"
+    ],
+    "17": [
+      "The Passover with the Disciples"
+    ],
+    "26": [
+      "Institution of the Lord's Supper"
+    ],
+    "30": [
+      "Jesus Foretells Peter's Denial"
+    ],
+    "36": [
+      "Jesus Prays in Gethsemane"
+    ],
+    "47": [
+      "Betrayal and Arrest of Jesus"
+    ],
+    "57": [
+      "Jesus Before Caiaphas and the Council"
+    ],
+    "69": [
+      "Peter Denies Jesus"
+    ]
+  },
   "1": "When Jesus had finished all these sayings, he said to his disciples,",
   "2": "You know that after two days the Passover is coming, and the Son of Man will be delivered up to be crucified.",
   "3": "Then the chief priests and the elders of the people gathered in the palace of the high priest, whose name was Caiaphas,",

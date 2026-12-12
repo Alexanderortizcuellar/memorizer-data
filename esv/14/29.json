@@ -1,6 +1,17 @@
 {
   "book": "2 Chronicles",
   "chapter": 29,
+  "headings": {
+    "1": [
+      "Hezekiah Reigns in Judah"
+    ],
+    "3": [
+      "Hezekiah Cleanses the Temple"
+    ],
+    "20": [
+      "Hezekiah Restores Temple Worship"
+    ]
+  },
   "1": "Hezekiah began to reign when he was twenty five years old, and he reigned twenty nine years in Jerusalem. His mother\u2019s name was Abijah the daughter of Zechariah.",
   "2": "And he did what was right in the eyes of the Lord, according to all that David his father had done.",
   "3": "In the first year of his reign, in the first month, he opened the doors of the house of the Lord and repaired them.",

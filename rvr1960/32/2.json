@@ -1,6 +1,11 @@
 {
   "book": "Jon\u00e1s",
   "chapter": 2,
+  "headings": {
+    "1": [
+      "Oraci\u00f3n de Jon\u00e1s"
+    ]
+  },
   "1": "Entonces or\u00f3 Jon\u00e1s a Jehov\u00e1 su Dios desde el vientre del pez,",
   "2": "y dijo: /nInvoqu\u00e9 en mi angustia a Jehov\u00e1, y \u00e9l me oy\u00f3; /nDesde el seno del Seol clam\u00e9, /nY mi voz o\u00edste.",
   "3": "/nMe echaste a lo profundo, en medio de los mares, /nY me rode\u00f3 la corriente; /nTodas tus ondas y tus olas pasaron sobre m\u00ed.",

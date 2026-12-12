@@ -1,6 +1,14 @@
 {
   "book": "2 Samuel",
   "chapter": 2,
+  "headings": {
+    "1": [
+      "David es proclamado rey de Jud\u00e1"
+    ],
+    "8": [
+      "Guerra entre David y la casa de Sa\u00fal"
+    ]
+  },
   "1": "Despu\u00e9s de esto aconteci\u00f3 que David consult\u00f3 a Jehov\u00e1, diciendo: \u00bfSubir\u00e9 a alguna de las ciudades de Jud\u00e1? Y Jehov\u00e1 le respondi\u00f3: Sube. David volvi\u00f3 a decir: \u00bfA d\u00f3nde subir\u00e9? Y \u00e9l le dijo: A Hebr\u00f3n.",
   "2": "David subi\u00f3 all\u00e1, y con \u00e9l sus dos mujeres, Ahinoam jezreelita y Abigail, la que fue mujer de Nabal el de Carmel.",
   "3": "Llev\u00f3 tambi\u00e9n David consigo a los hombres que con \u00e9l hab\u00edan estado, cada uno con su familia; los cuales moraron en las ciudades de Hebr\u00f3n.",

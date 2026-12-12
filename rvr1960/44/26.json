@@ -1,6 +1,26 @@
 {
   "book": "Hechos",
   "chapter": 26,
+  "headings": {
+    "1": [
+      "Defensa de Pablo ante Agripa"
+    ],
+    "4": [
+      "Vida anterior de Pablo"
+    ],
+    "9": [
+      "Pablo el perseguidor"
+    ],
+    "12": [
+      "Pablo relata su conversi\u00f3n"
+    ],
+    "19": [
+      "Pablo obedece a la visi\u00f3n"
+    ],
+    "24": [
+      "Pablo insta a Agripa a que crea"
+    ]
+  },
   "1": "Entonces Agripa dijo a Pablo: Se te permite hablar por ti mismo. Pablo entonces, extendiendo la mano, comenz\u00f3 as\u00ed su defensa:",
   "2": "Me tengo por dichoso, oh rey Agripa, de que haya de defenderme hoy delante de ti de todas las cosas de que soy acusado por los jud\u00edos.",
   "3": "Mayormente porque t\u00fa conoces todas las costumbres y cuestiones que hay entre los jud\u00edos; por lo cual te ruego que me oigas con paciencia.",

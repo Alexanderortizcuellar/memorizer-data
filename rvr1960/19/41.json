@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 41,
+  "headings": {
+    "1": [
+      "Oraci\u00f3n pidiendo salud"
+    ]
+  },
   "1": "/nBienaventurado el que piensa en el pobre; /nEn el d\u00eda malo lo librar\u00e1 Jehov\u00e1.",
   "2": "/nJehov\u00e1 lo guardar\u00e1, y le dar\u00e1 vida; /nSer\u00e1 bienaventurado en la tierra, /nY no lo entregar\u00e1s a la voluntad de sus enemigos.",
   "3": "/nJehov\u00e1 lo sustentar\u00e1 sobre el lecho del dolor; /nMullir\u00e1s toda su cama en su enfermedad.",

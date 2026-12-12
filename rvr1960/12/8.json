@@ -1,6 +1,20 @@
 {
   "book": "2 Reyes",
   "chapter": 8,
+  "headings": {
+    "1": [
+      "Los bienes de la sunamita devueltos"
+    ],
+    "7": [
+      "Hazael reina en Siria"
+    ],
+    "16": [
+      "Reinado de Joram de Jud\u00e1"
+    ],
+    "25": [
+      "Reinado de Ocoz\u00edas de Jud\u00e1"
+    ]
+  },
   "1": "Habl\u00f3 Eliseo a aquella mujer a cuyo hijo \u00e9l hab\u00eda hecho vivir, diciendo: Lev\u00e1ntate, vete t\u00fa y toda tu casa a vivir donde puedas; porque Jehov\u00e1 ha llamado el hambre, la cual vendr\u00e1 sobre la tierra por siete a\u00f1os.",
   "2": "Entonces la mujer se levant\u00f3, e hizo como el var\u00f3n de Dios le dijo; y se fue ella con su familia, y vivi\u00f3 en tierra de los filisteos siete a\u00f1os.",
   "3": "Y cuando hab\u00edan pasado los siete a\u00f1os, la mujer volvi\u00f3 de la tierra de los filisteos; despu\u00e9s sali\u00f3 para implorar al rey por su casa y por sus tierras.",

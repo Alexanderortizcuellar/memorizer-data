@@ -1,6 +1,14 @@
 {
   "book": "Santiago",
   "chapter": 3,
+  "headings": {
+    "1": [
+      "La lengua"
+    ],
+    "13": [
+      "La sabidur\u00eda de lo alto"
+    ]
+  },
   "1": "Hermanos m\u00edos, no os hag\u00e1is maestros muchos de vosotros, sabiendo que recibiremos mayor condenaci\u00f3n.",
   "2": "Porque todos ofendemos muchas veces. Si alguno no ofende en palabra, \u00e9ste es var\u00f3n perfecto, capaz tambi\u00e9n de refrenar todo el cuerpo.",
   "3": "He aqu\u00ed nosotros ponemos freno en la boca de los caballos para que nos obedezcan, y dirigimos as\u00ed todo su cuerpo.",

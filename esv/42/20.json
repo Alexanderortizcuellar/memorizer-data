@@ -1,6 +1,26 @@
 {
   "book": "Luke",
   "chapter": 20,
+  "headings": {
+    "1": [
+      "The Authority of Jesus Challenged"
+    ],
+    "9": [
+      "The Parable of the Wicked Tenants"
+    ],
+    "19": [
+      "Paying Taxes to Caesar"
+    ],
+    "27": [
+      "Sadducees Ask About the Resurrection"
+    ],
+    "41": [
+      "Whose Son Is the Christ?"
+    ],
+    "45": [
+      "Beware of the Scribes"
+    ]
+  },
   "1": "One day, as Jesus was teaching the people in the temple and preaching the gospel, the chief priests and the scribes with the elders came up",
   "2": "and said to him, Tell us by what authority you do these things, or who it is that gave you this authority.",
   "3": "He answered them, I also will ask you a question. Now tell me,",

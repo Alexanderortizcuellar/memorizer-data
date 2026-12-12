@@ -1,6 +1,12 @@
 {
   "book": "Psalm",
   "chapter": 23,
+  "headings": {
+    "1": [
+      "The LORD Is My Shepherd",
+      "A Psalm of David."
+    ]
+  },
   "1": "The Lord Is My Shepherd A Psalm of David. The Lord is my shepherd; I shall not want.",
   "2": "He makes me lie down in green pastures. He leads me beside still waters.",
   "3": "He restores my soul. He leads me in paths of righteousness for his name\u2019s sake.",

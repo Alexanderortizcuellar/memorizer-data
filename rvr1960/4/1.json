@@ -1,6 +1,14 @@
 {
   "book": "N\u00fameros",
   "chapter": 1,
+  "headings": {
+    "1": [
+      "Censo de Israel en Sina\u00ed"
+    ],
+    "47": [
+      "Nombramiento de los levitas"
+    ]
+  },
   "1": "Habl\u00f3 Jehov\u00e1 a Mois\u00e9s en el desierto de Sina\u00ed, en el tabern\u00e1culo de reuni\u00f3n, en el d\u00eda primero del mes segundo, en el segundo a\u00f1o de su salida de la tierra de Egipto, diciendo:",
   "2": "Tomad el censo de toda la congregaci\u00f3n de los hijos de Israel por sus familias, por las casas de sus padres, con la cuenta de los nombres, todos los varones por sus cabezas.",
   "3": "De veinte a\u00f1os arriba, todos los que pueden salir a la guerra en Israel, los contar\u00e9is t\u00fa y Aar\u00f3n por sus ej\u00e9rcitos.",

@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 58,
+  "headings": {
+    "1": [
+      "Plegaria pidiendo el castigo de los malos"
+    ]
+  },
   "1": "/nOh congregaci\u00f3n, \u00bfpronunci\u00e1is en verdad justicia? /n\u00bfJuzg\u00e1is rectamente, hijos de los hombres?",
   "2": "/nAntes en el coraz\u00f3n maquin\u00e1is iniquidades; /nHac\u00e9is pesar la violencia de vuestras manos en la tierra.",
   "3": "/nSe apartaron los imp\u00edos desde la matriz; /nSe descarriaron hablando mentira desde que nacieron.",

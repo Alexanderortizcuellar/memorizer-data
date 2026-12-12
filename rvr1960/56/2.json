@@ -1,6 +1,11 @@
 {
   "book": "Tito",
   "chapter": 2,
+  "headings": {
+    "1": [
+      "Ense\u00f1anza de la sana doctrina"
+    ]
+  },
   "1": "Pero t\u00fa habla lo que est\u00e1 de acuerdo con la sana doctrina.",
   "2": "Que los ancianos sean sobrios, serios, prudentes, sanos en la fe, en el amor, en la paciencia.",
   "3": "Las ancianas asimismo sean reverentes en su porte; no calumniadoras, no esclavas del vino, maestras del bien;",

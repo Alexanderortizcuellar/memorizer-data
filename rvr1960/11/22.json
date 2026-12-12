@@ -1,6 +1,17 @@
 {
   "book": "1 Reyes",
   "chapter": 22,
+  "headings": {
+    "1": [
+      "Mica\u00edas profetiza la derrota de Acab"
+    ],
+    "41": [
+      "Reinado de Josafat"
+    ],
+    "51": [
+      "Reinado de Ocoz\u00edas de Israel"
+    ]
+  },
   "1": "Tres a\u00f1os pasaron sin guerra entre los sirios e Israel.",
   "2": "Y aconteci\u00f3 al tercer a\u00f1o, que Josafat rey de Jud\u00e1 descendi\u00f3 al rey de Israel.",
   "3": "Y el rey de Israel dijo a sus siervos: \u00bfNo sab\u00e9is que Ramot de Galaad es nuestra, y nosotros no hemos hecho nada para tomarla de mano del rey de Siria?",

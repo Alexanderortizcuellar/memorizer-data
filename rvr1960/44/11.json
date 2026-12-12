@@ -1,6 +1,14 @@
 {
   "book": "Hechos",
   "chapter": 11,
+  "headings": {
+    "1": [
+      "Informe de Pedro a la iglesia de Jerusal\u00e9n"
+    ],
+    "19": [
+      "La iglesia en Antioqu\u00eda"
+    ]
+  },
   "1": "Oyeron los ap\u00f3stoles y los hermanos que estaban en Judea, que tambi\u00e9n los gentiles hab\u00edan recibido la palabra de Dios.",
   "2": "Y cuando Pedro subi\u00f3 a Jerusal\u00e9n, disputaban con \u00e9l los que eran de la circuncisi\u00f3n,",
   "3": "diciendo: \u00bfPor qu\u00e9 has entrado en casa de hombres incircuncisos, y has comido con ellos?",

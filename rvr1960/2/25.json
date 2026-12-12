@@ -1,6 +1,20 @@
 {
   "book": "\u00c9xodo",
   "chapter": 25,
+  "headings": {
+    "1": [
+      "La ofrenda para el tabern\u00e1culo"
+    ],
+    "10": [
+      "El arca del testimonio"
+    ],
+    "23": [
+      "La mesa para el pan de la proposici\u00f3n"
+    ],
+    "31": [
+      "El candelero de oro"
+    ]
+  },
   "1": "Jehov\u00e1 habl\u00f3 a Mois\u00e9s, diciendo:",
   "2": "Di a los hijos de Israel que tomen para m\u00ed ofrenda; de todo var\u00f3n que la diere de su voluntad, de coraz\u00f3n, tomar\u00e9is mi ofrenda.",
   "3": "Esta es la ofrenda que tomar\u00e9is de ellos: oro, plata, cobre,",

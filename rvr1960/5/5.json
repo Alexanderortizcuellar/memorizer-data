@@ -1,6 +1,14 @@
 {
   "book": "Deuteronomio",
   "chapter": 5,
+  "headings": {
+    "1": [
+      "Los Diez Mandamientos"
+    ],
+    "22": [
+      "El terror del pueblo"
+    ]
+  },
   "1": "Llam\u00f3 Mois\u00e9s a todo Israel y les dijo: Oye, Israel, los estatutos y decretos que yo pronuncio hoy en vuestros o\u00eddos; aprendedlos, y guardadlos, para ponerlos por obra.",
   "2": "Jehov\u00e1 nuestro Dios hizo pacto con nosotros en Horeb.",
   "3": "No con nuestros padres hizo Jehov\u00e1 este pacto, sino con nosotros todos los que estamos aqu\u00ed hoy vivos.",

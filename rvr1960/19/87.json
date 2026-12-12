@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 87,
+  "headings": {
+    "1": [
+      "El privilegio de morar en Sion"
+    ]
+  },
   "1": "/nSu cimiento est\u00e1 en el monte santo.",
   "2": "/nAma Jehov\u00e1 las puertas de Sion /nM\u00e1s que todas las moradas de Jacob.",
   "3": "/nCosas gloriosas se han dicho de ti, /nCiudad de Dios. Selah",

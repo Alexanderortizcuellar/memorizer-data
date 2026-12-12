@@ -1,6 +1,17 @@
 {
   "book": "Hechos",
   "chapter": 18,
+  "headings": {
+    "1": [
+      "Pablo en Corinto"
+    ],
+    "22": [
+      "Pablo regresa a Antioqu\u00eda y comienza su tercer viaje misionero"
+    ],
+    "24": [
+      "Apolos predica en \u00c9feso"
+    ]
+  },
   "1": "Despu\u00e9s de estas cosas, Pablo sali\u00f3 de Atenas y fue a Corinto.",
   "2": "Y hall\u00f3 a un jud\u00edo llamado Aquila, natural del Ponto, reci\u00e9n venido de Italia con Priscila su mujer, por cuanto Claudio hab\u00eda mandado que todos los jud\u00edos saliesen de Roma. Fue a ellos,",
   "3": "y como era del mismo oficio, se qued\u00f3 con ellos, y trabajaban juntos, pues el oficio de ellos era hacer tiendas.",

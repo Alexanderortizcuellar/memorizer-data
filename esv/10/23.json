@@ -1,6 +1,14 @@
 {
   "book": "2 Samuel",
   "chapter": 23,
+  "headings": {
+    "1": [
+      "The Last Words of David"
+    ],
+    "8": [
+      "David's Mighty Men"
+    ]
+  },
   "1": "Now these are the last words of David : The oracle of David, the son of Jesse, the oracle of the man who was raised on high, the anointed of the God of Jacob, the sweet psalmist of Israel :",
   "2": "The Spirit of the Lord speaks by me; his word is on my tongue.",
   "3": "The God of Israel has spoken; the Rock of Israel has said to me: When one rules justly over men, ruling in the fear of God,",

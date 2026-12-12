@@ -1,6 +1,17 @@
 {
   "book": "Ezequiel",
   "chapter": 33,
+  "headings": {
+    "1": [
+      "El deber del atalaya"
+    ],
+    "10": [
+      "El camino de Dios es justo"
+    ],
+    "21": [
+      "Nuevas de la ca\u00edda de Jerusal\u00e9n"
+    ]
+  },
   "1": "Vino a m\u00ed palabra de Jehov\u00e1, diciendo:",
   "2": "Hijo de hombre, habla a los hijos de tu pueblo, y diles: Cuando trajere yo espada sobre la tierra, y el pueblo de la tierra tomare un hombre de su territorio y lo pusiere por atalaya,",
   "3": "y \u00e9l viere venir la espada sobre la tierra, y tocare trompeta y avisare al pueblo,",

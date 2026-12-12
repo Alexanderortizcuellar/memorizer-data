@@ -1,6 +1,14 @@
 {
   "book": "Santiago",
   "chapter": 2,
+  "headings": {
+    "1": [
+      "Amonestaci\u00f3n contra la parcialidad"
+    ],
+    "14": [
+      "La fe sin obras es muerta"
+    ]
+  },
   "1": "Hermanos m\u00edos, que vuestra fe en nuestro glorioso Se\u00f1or Jesucristo sea sin acepci\u00f3n de personas.",
   "2": "Porque si en vuestra congregaci\u00f3n entra un hombre con anillo de oro y con ropa espl\u00e9ndida, y tambi\u00e9n entra un pobre con vestido andrajoso,",
   "3": "y mir\u00e1is con agrado al que trae la ropa espl\u00e9ndida y le dec\u00eds: Si\u00e9ntate t\u00fa aqu\u00ed en buen lugar; y dec\u00eds al pobre: Estate t\u00fa all\u00ed en pie, o si\u00e9ntate aqu\u00ed bajo mi estrado;",

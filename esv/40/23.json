@@ -1,6 +1,14 @@
 {
   "book": "Matthew",
   "chapter": 23,
+  "headings": {
+    "1": [
+      "Seven Woes to the Scribes and Pharisees"
+    ],
+    "37": [
+      "Lament over Jerusalem"
+    ]
+  },
   "1": "Then Jesus said to the crowds and to his disciples,",
   "2": "The scribes and the Pharisees sit on Moses \u2019 seat,",
   "3": "so do and observe whatever they tell you, but not the works they do. For they preach, but do not practice.",

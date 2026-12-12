@@ -1,6 +1,17 @@
 {
   "book": "2 Chronicles",
   "chapter": 28,
+  "headings": {
+    "1": [
+      "Ahaz Reigns in Judah"
+    ],
+    "5": [
+      "Judah Defeated"
+    ],
+    "22": [
+      "Ahaz's Idolatry"
+    ]
+  },
   "1": "Ahaz was twenty years old when he began to reign, and he reigned sixteen years in Jerusalem. And he did not do what was right in the eyes of the Lord, as his father David had done,",
   "2": "but he walked in the ways of the kings of Israel. He even made metal images for the Baals,",
   "3": "and he made offerings in the Valley of the Son of Hinnom and burned his sons as an offering, according to the abominations of the nations whom the Lord drove out before the people of Israel.",

@@ -1,6 +1,11 @@
 {
   "book": "1 Corintios",
   "chapter": 15,
+  "headings": {
+    "1": [
+      "La resurrecci\u00f3n de los muertos"
+    ]
+  },
   "1": "Adem\u00e1s os declaro, hermanos, el evangelio que os he predicado, el cual tambi\u00e9n recibisteis, en el cual tambi\u00e9n persever\u00e1is;",
   "2": "por el cual asimismo, si reten\u00e9is la palabra que os he predicado, sois salvos, si no cre\u00edsteis en vano.",
   "3": "Porque primeramente os he ense\u00f1ado lo que asimismo recib\u00ed: Que Cristo muri\u00f3 por nuestros pecados, conforme a las Escrituras;",

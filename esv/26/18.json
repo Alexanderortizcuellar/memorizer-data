@@ -1,6 +1,11 @@
 {
   "book": "Ezekiel",
   "chapter": 18,
+  "headings": {
+    "1": [
+      "The Soul Who Sins Shall Die"
+    ]
+  },
   "1": "The word of the Lord came to me:",
   "2": "What do you mean by repeating this proverb concerning the land of Israel, The fathers have eaten sour grapes, and the children\u2019s teeth are set on edge?",
   "3": "As I live, declares the Lord God, this proverb shall no more be used by you in Israel.",

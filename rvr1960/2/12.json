@@ -1,6 +1,17 @@
 {
   "book": "\u00c9xodo",
   "chapter": 12,
+  "headings": {
+    "1": [
+      "La Pascua"
+    ],
+    "29": [
+      "Muerte de los primog\u00e9nitos"
+    ],
+    "37": [
+      "Los israelitas salen de Egipto"
+    ]
+  },
   "1": "Habl\u00f3 Jehov\u00e1 a Mois\u00e9s y a Aar\u00f3n en la tierra de Egipto, diciendo:",
   "2": "Este mes os ser\u00e1 principio de los meses; para vosotros ser\u00e1 \u00e9ste el primero en los meses del a\u00f1o.",
   "3": "Hablad a toda la congregaci\u00f3n de Israel, diciendo: En el diez de este mes t\u00f3mese cada uno un cordero seg\u00fan las familias de los padres, un cordero por familia.",

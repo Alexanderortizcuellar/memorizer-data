@@ -1,6 +1,38 @@
 {
   "book": "S. Marcos",
   "chapter": 1,
+  "headings": {
+    "1": [
+      "Predicaci\u00f3n de Juan el Bautista"
+    ],
+    "9": [
+      "El bautismo de Jes\u00fas"
+    ],
+    "12": [
+      "Tentaci\u00f3n de Jes\u00fas"
+    ],
+    "14": [
+      "Jes\u00fas principia su ministerio"
+    ],
+    "16": [
+      "Jes\u00fas llama a cuatro pescadores"
+    ],
+    "21": [
+      "Un hombre que ten\u00eda un esp\u00edritu inmundo"
+    ],
+    "29": [
+      "Jes\u00fas sana a la suegra de Pedro"
+    ],
+    "32": [
+      "Muchos sanados al ponerse el sol"
+    ],
+    "35": [
+      "Jes\u00fas recorre Galilea predicando"
+    ],
+    "40": [
+      "Jes\u00fas sana a un leproso"
+    ]
+  },
   "1": "Principio del evangelio de Jesucristo, Hijo de Dios.",
   "2": "Como est\u00e1 escrito en Isa\u00edas el profeta: He aqu\u00ed yo env\u00edo mi mensajero delante de tu faz, El cual preparar\u00e1 tu camino delante de ti.",
   "3": "Voz del que clama en el desierto: Preparad el camino del Se\u00f1or; Enderezad sus sendas.",

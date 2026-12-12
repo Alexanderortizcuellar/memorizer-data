@@ -1,6 +1,25 @@
 {
   "book": "Song of Solomon",
   "chapter": 6,
+  "headings": {
+    "1": [
+      "Others"
+    ],
+    "2": [
+      "Together in the Garden of Love",
+      "She"
+    ],
+    "4": [
+      "Solomon and His Bride Delight in Each Other",
+      "He"
+    ],
+    "11": [
+      "She"
+    ],
+    "13": [
+      "Others"
+    ]
+  },
   "1": "Where has your beloved gone, O most beautiful among women? Where has your beloved turned, that we may seek him with you?",
   "2": "My beloved has gone down to his garden to the beds of spices, to graze in the gardens and to gather lilies.",
   "3": "I am my beloved\u2019s and my beloved is mine; he grazes among the lilies.",

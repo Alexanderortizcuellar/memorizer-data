@@ -1,6 +1,11 @@
 {
   "book": "Proverbios",
   "chapter": 4,
+  "headings": {
+    "1": [
+      "Beneficios de la sabidur\u00eda"
+    ]
+  },
   "1": "/nO\u00edd, hijos, la ense\u00f1anza de un padre, /nY estad atentos, para que conozc\u00e1is cordura.",
   "2": "/nPorque os doy buena ense\u00f1anza; /nNo desampar\u00e9is mi ley.",
   "3": "/nPorque yo tambi\u00e9n fui hijo de mi padre, /nDelicado y \u00fanico delante de mi madre.",

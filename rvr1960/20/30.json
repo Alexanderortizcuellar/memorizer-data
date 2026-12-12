@@ -1,6 +1,11 @@
 {
   "book": "Proverbios",
   "chapter": 30,
+  "headings": {
+    "1": [
+      "Las palabras de Agur"
+    ]
+  },
   "1": "Palabras de Agur, hijo de Jaqu\u00e9; la profec\u00eda que dijo el var\u00f3n a Itiel, a Itiel y a Ucal.",
   "2": "/nCiertamente m\u00e1s rudo soy yo que ninguno, /nNi tengo entendimiento de hombre.",
   "3": "/nYo ni aprend\u00ed sabidur\u00eda, /nNi conozco la ciencia del Santo.",

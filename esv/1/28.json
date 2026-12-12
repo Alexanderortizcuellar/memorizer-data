@@ -1,6 +1,17 @@
 {
   "book": "Genesis",
   "chapter": 28,
+  "headings": {
+    "1": [
+      "Jacob Sent to Laban"
+    ],
+    "6": [
+      "Esau Marries an Ishmaelite"
+    ],
+    "10": [
+      "Jacob's Dream"
+    ]
+  },
   "1": "Then Isaac called Jacob and blessed him and directed him, You must not take a wife from the Canaanite women.",
   "2": "Arise, go to Paddan aram to the house of Bethuel your mother\u2019s father, and take as your wife from there one of the daughters of Laban your mother\u2019s brother.",
   "3": "God Almighty bless you and make you fruitful and multiply you, that you may become a company of peoples.",

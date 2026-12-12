@@ -1,6 +1,14 @@
 {
   "book": "1 Kings",
   "chapter": 3,
+  "headings": {
+    "1": [
+      "Solomon's Prayer for Wisdom"
+    ],
+    "16": [
+      "Solomon's Wisdom"
+    ]
+  },
   "1": "Solomon made a marriage alliance with Pharaoh king of Egypt. He took Pharaoh\u2019s daughter and brought her into the city of David until he had finished building his own house and the house of the Lord and the wall around Jerusalem.",
   "2": "The people were sacrificing at the high places, however, because no house had yet been built for the name of the Lord.",
   "3": "Solomon loved the Lord, walking in the statutes of David his father, only he sacrificed and made offerings at the high places.",

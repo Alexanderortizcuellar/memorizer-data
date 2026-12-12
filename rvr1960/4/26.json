@@ -1,6 +1,20 @@
 {
   "book": "N\u00fameros",
   "chapter": 26,
+  "headings": {
+    "1": [
+      "Censo del pueblo en Moab"
+    ],
+    "52": [
+      "Orden para la repartici\u00f3n de la tierra"
+    ],
+    "57": [
+      "Censo de la tribu de Lev\u00ed"
+    ],
+    "63": [
+      "Caleb y Josu\u00e9 sobreviven"
+    ]
+  },
   "1": "Aconteci\u00f3 despu\u00e9s de la mortandad, que Jehov\u00e1 habl\u00f3 a Mois\u00e9s y a Eleazar hijo del sacerdote Aar\u00f3n, diciendo:",
   "2": "Tomad el censo de toda la congregaci\u00f3n de los hijos de Israel, de veinte a\u00f1os arriba, por las casas de sus padres, todos los que pueden salir a la guerra en Israel.",
   "3": "Y Mois\u00e9s y el sacerdote Eleazar hablaron con ellos en los campos de Moab, junto al Jord\u00e1n frente a Jeric\u00f3, diciendo:",

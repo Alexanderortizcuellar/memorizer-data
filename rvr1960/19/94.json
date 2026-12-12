@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 94,
+  "headings": {
+    "1": [
+      "Oraci\u00f3n clamando por venganza"
+    ]
+  },
   "1": "/nJehov\u00e1, Dios de las venganzas, /nDios de las venganzas, mu\u00e9strate.",
   "2": "/nEngrand\u00e9cete, oh Juez de la tierra; /nDa el pago a los soberbios.",
   "3": "/n\u00bfHasta cu\u00e1ndo los imp\u00edos, /nHasta cu\u00e1ndo, oh Jehov\u00e1, se gozar\u00e1n los imp\u00edos?",

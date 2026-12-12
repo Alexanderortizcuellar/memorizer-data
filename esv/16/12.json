@@ -1,6 +1,17 @@
 {
   "book": "Nehemiah",
   "chapter": 12,
+  "headings": {
+    "1": [
+      "Priests and Levites"
+    ],
+    "27": [
+      "Dedication of the Wall"
+    ],
+    "44": [
+      "Service at the Temple"
+    ]
+  },
   "1": "These are the priests and the Levites who came up with Zerubbabel the son of Shealtiel, and Jeshua : Seraiah, Jeremiah, Ezra,",
   "2": "Amariah, Malluch, Hattush,",
   "3": "Shecaniah, Rehum, Meremoth,",

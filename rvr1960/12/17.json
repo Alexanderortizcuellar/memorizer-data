@@ -1,6 +1,14 @@
 {
   "book": "2 Reyes",
   "chapter": 17,
+  "headings": {
+    "1": [
+      "Ca\u00edda de Samaria y cautiverio de Israel"
+    ],
+    "24": [
+      "Asiria puebla de nuevo a Samaria"
+    ]
+  },
   "1": "En el a\u00f1o duod\u00e9cimo de Acaz rey de Jud\u00e1, comenz\u00f3 a reinar Oseas hijo de Ela en Samaria sobre Israel; y rein\u00f3 nueve a\u00f1os.",
   "2": "E hizo lo malo ante los ojos de Jehov\u00e1, aunque no como los reyes de Israel que hab\u00edan sido antes de \u00e9l.",
   "3": "Contra \u00e9ste subi\u00f3 Salmanasar rey de los asirios; y Oseas fue hecho su siervo, y le pagaba tributo.",

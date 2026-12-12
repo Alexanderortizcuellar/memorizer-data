@@ -1,6 +1,31 @@
 {
   "book": "Song of Solomon",
   "chapter": 1,
+  "headings": {
+    "2": [
+      "The Bride Confesses Her Love",
+      "She"
+    ],
+    "5": [
+      "She"
+    ],
+    "8": [
+      "Solomon and His Bride Delight in Each Other",
+      "He"
+    ],
+    "11": [
+      "Others"
+    ],
+    "12": [
+      "She"
+    ],
+    "15": [
+      "He"
+    ],
+    "16": [
+      "She"
+    ]
+  },
   "1": "The Song of Songs, which is Solomon\u2019s.",
   "2": "Let him kiss me with the kisses of his mouth! For your love is better than wine;",
   "3": "your anointing oils are fragrant; your name is oil poured out; therefore virgins love you.",

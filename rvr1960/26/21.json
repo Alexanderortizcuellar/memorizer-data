@@ -1,6 +1,14 @@
 {
   "book": "Ezequiel",
   "chapter": 21,
+  "headings": {
+    "1": [
+      "La espada afilada de Jehov\u00e1"
+    ],
+    "28": [
+      "Juicio contra los amonitas"
+    ]
+  },
   "1": "Vino a m\u00ed palabra de Jehov\u00e1, diciendo:",
   "2": "Hijo de hombre, pon tu rostro contra Jerusal\u00e9n, y derrama palabra sobre los santuarios, y profetiza contra la tierra de Israel.",
   "3": "Dir\u00e1s a la tierra de Israel: As\u00ed ha dicho Jehov\u00e1: He aqu\u00ed que yo estoy contra ti, y sacar\u00e9 mi espada de su vaina, y cortar\u00e9 de ti al justo y al imp\u00edo.",

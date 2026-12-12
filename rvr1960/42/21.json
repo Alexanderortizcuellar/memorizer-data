@@ -1,6 +1,20 @@
 {
   "book": "S. Lucas",
   "chapter": 21,
+  "headings": {
+    "1": [
+      "La ofrenda de la viuda"
+    ],
+    "5": [
+      "Jes\u00fas predice la destrucci\u00f3n del templo"
+    ],
+    "7": [
+      "Se\u00f1ales antes del fin"
+    ],
+    "25": [
+      "La venida del Hijo del Hombre"
+    ]
+  },
   "1": "Levantando los ojos, vio a los ricos que echaban sus ofrendas en el arca de las ofrendas.",
   "2": "Vio tambi\u00e9n a una viuda muy pobre, que echaba all\u00ed dos blancas.",
   "3": "Y dijo: En verdad os digo, que esta viuda pobre ech\u00f3 m\u00e1s que todos.",

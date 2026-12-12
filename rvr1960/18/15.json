@@ -1,6 +1,11 @@
 {
   "book": "Job",
   "chapter": 15,
+  "headings": {
+    "1": [
+      "Elifaz reprende a Job"
+    ]
+  },
   "1": "Respondi\u00f3 Elifaz temanita, y dijo:",
   "2": "\u00bfProferir\u00e1 el sabio vana sabidur\u00eda, /nY llenar\u00e1 su vientre de viento solano?",
   "3": "\u00bfDisputar\u00e1 con palabras in\u00fatiles, /nY con razones sin provecho?",

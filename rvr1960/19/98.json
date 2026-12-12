@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 98,
+  "headings": {
+    "1": [
+      "Alabanza por la justicia de Dios"
+    ]
+  },
   "1": "/nCantad a Jehov\u00e1 c\u00e1ntico nuevo, /nPorque ha hecho maravillas; /nSu diestra lo ha salvado, y su santo brazo.",
   "2": "/nJehov\u00e1 ha hecho notoria su salvaci\u00f3n; /nA vista de las naciones ha descubierto su justicia.",
   "3": "/nSe ha acordado de su misericordia y de su verdad para con la casa de Israel; /nTodos los t\u00e9rminos de la tierra han visto la salvaci\u00f3n de nuestro Dios.",

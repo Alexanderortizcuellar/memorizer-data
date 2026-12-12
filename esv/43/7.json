@@ -1,6 +1,23 @@
 {
   "book": "John",
   "chapter": 7,
+  "headings": {
+    "1": [
+      "Jesus at the Feast of Booths"
+    ],
+    "25": [
+      "Can This Be the Christ?"
+    ],
+    "32": [
+      "Officers Sent to Arrest Jesus"
+    ],
+    "37": [
+      "Rivers of Living Water"
+    ],
+    "40": [
+      "Division Among the People"
+    ]
+  },
   "1": "After this Jesus went about in Galilee. He would not go about in Judea, because the Jews were seeking to kill him.",
   "2": "Now the Jews \u2019 Feast of Booths was at hand.",
   "3": "So his brothers said to him, Leave here and go to Judea, that your disciples also may see the works you are doing.",

@@ -1,6 +1,14 @@
 {
   "book": "Apocalipsis",
   "chapter": 8,
+  "headings": {
+    "1": [
+      "El s\u00e9ptimo sello"
+    ],
+    "6": [
+      "Las trompetas"
+    ]
+  },
   "1": "Cuando abri\u00f3 el s\u00e9ptimo sello, se hizo silencio en el cielo como por media hora.",
   "2": "Y vi a los siete \u00e1ngeles que estaban en pie ante Dios; y se les dieron siete trompetas.",
   "3": "Otro \u00e1ngel vino entonces y se par\u00f3 ante el altar, con un incensario de oro; y se le dio mucho incienso para a\u00f1adirlo a las oraciones de todos los santos, sobre el altar de oro que estaba delante del trono.",

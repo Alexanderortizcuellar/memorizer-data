@@ -1,6 +1,11 @@
 {
   "book": "Rut",
   "chapter": 1,
+  "headings": {
+    "1": [
+      "Rut y Noem\u00ed"
+    ]
+  },
   "1": "Aconteci\u00f3 en los d\u00edas que gobernaban los jueces, que hubo hambre en la tierra. Y un var\u00f3n de Bel\u00e9n de Jud\u00e1 fue a morar en los campos de Moab, \u00e9l y su mujer, y dos hijos suyos.",
   "2": "El nombre de aquel var\u00f3n era Elimelec, y el de su mujer, Noem\u00ed; y los nombres de sus hijos eran Mahl\u00f3n y Queli\u00f3n, efrateos de Bel\u00e9n de Jud\u00e1. Llegaron, pues, a los campos de Moab, y se quedaron all\u00ed.",
   "3": "Y muri\u00f3 Elimelec, marido de Noem\u00ed, y qued\u00f3 ella con sus dos hijos,",

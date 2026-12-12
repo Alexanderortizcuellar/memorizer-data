@@ -1,6 +1,11 @@
 {
   "book": "Apocalipsis",
   "chapter": 13,
+  "headings": {
+    "1": [
+      "Las dos bestias"
+    ]
+  },
   "1": "Me par\u00e9 sobre la arena del mar, y vi subir del mar una bestia que ten\u00eda siete cabezas y diez cuernos; y en sus cuernos diez diademas; y sobre sus cabezas, un nombre blasfemo.",
   "2": "Y la bestia que vi era semejante a un leopardo, y sus pies como de oso, y su boca como boca de le\u00f3n. Y el drag\u00f3n le dio su poder y su trono, y grande autoridad.",
   "3": "Vi una de sus cabezas como herida de muerte, pero su herida mortal fue sanada; y se maravill\u00f3 toda la tierra en pos de la bestia,",

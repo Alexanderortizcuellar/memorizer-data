@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 72,
+  "headings": {
+    "1": [
+      "El reino de un rey justo"
+    ]
+  },
   "1": "/nOh Dios, da tus juicios al rey, /nY tu justicia al hijo del rey.",
   "2": "/nEl juzgar\u00e1 a tu pueblo con justicia, /nY a tus afligidos con juicio.",
   "3": "/nLos montes llevar\u00e1n paz al pueblo, /nY los collados justicia.",

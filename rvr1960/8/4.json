@@ -1,6 +1,11 @@
 {
   "book": "Rut",
   "chapter": 4,
+  "headings": {
+    "1": [
+      "Booz se casa con Rut"
+    ]
+  },
   "1": "Booz subi\u00f3 a la puerta y se sent\u00f3 all\u00ed; y he aqu\u00ed pasaba aquel pariente de quien Booz hab\u00eda hablado, y le dijo: Eh, fulano, ven ac\u00e1 y si\u00e9ntate. Y \u00e9l vino y se sent\u00f3.",
   "2": "Entonces \u00e9l tom\u00f3 a diez varones de los ancianos de la ciudad, y dijo: Sentaos aqu\u00ed. Y ellos se sentaron.",
   "3": "Luego dijo al pariente: Noem\u00ed, que ha vuelto del campo de Moab, vende una parte de las tierras que tuvo nuestro hermano Elimelec.",

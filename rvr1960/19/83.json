@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 83,
+  "headings": {
+    "1": [
+      "Plegaria pidiendo la destrucci\u00f3n de los enemigos de Israel"
+    ]
+  },
   "1": "/nOh Dios, no guardes silencio; /nNo calles, oh Dios, ni te est\u00e9s quieto.",
   "2": "/nPorque he aqu\u00ed que rugen tus enemigos, /nY los que te aborrecen alzan cabeza.",
   "3": "/nContra tu pueblo han consultado astuta y secretamente, /nY han entrado en consejo contra tus protegidos.",

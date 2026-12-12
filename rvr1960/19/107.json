@@ -1,6 +1,12 @@
 {
   "book": "Salmos",
   "chapter": 107,
+  "headings": {
+    "1": [
+      "LIBRO V",
+      "Dios libra de la aflicci\u00f3n"
+    ]
+  },
   "1": "/nAlabad a Jehov\u00e1, porque \u00e9l es bueno; /nPorque para siempre es su misericordia.",
   "2": "/nD\u00edganlo los redimidos de Jehov\u00e1, /nLos que ha redimido del poder del enemigo,",
   "3": "/nY los ha congregado de las tierras, /nDel oriente y del occidente, /nDel norte y del sur.",

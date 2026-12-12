@@ -1,6 +1,26 @@
 {
   "book": "1 Chronicles",
   "chapter": 7,
+  "headings": {
+    "1": [
+      "Descendants of Issachar"
+    ],
+    "6": [
+      "Descendants of Benjamin"
+    ],
+    "13": [
+      "Descendants of Naphtali"
+    ],
+    "14": [
+      "Descendants of Manasseh"
+    ],
+    "20": [
+      "Descendants of Ephraim"
+    ],
+    "30": [
+      "Descendants of Asher"
+    ]
+  },
   "1": "The sons of Issachar : Tola, Puah, Jashub, and Shimron, four.",
   "2": "The sons of Tola : Uzzi, Rephaiah, Jeriel, Jahmai, Ibsam, and Shemuel, heads of their fathers \u2019 houses, namely of Tola, mighty warriors of their generations, their number in the days of David being 22,600.",
   "3": "The son of Uzzi : Izrahiah. And the sons of Izrahiah : Michael, Obadiah, Joel, and Isshiah, all five of them were chief men.",

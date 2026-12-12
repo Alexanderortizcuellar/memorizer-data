@@ -1,6 +1,14 @@
 {
   "book": "Daniel",
   "chapter": 9,
+  "headings": {
+    "1": [
+      "Oraci\u00f3n de Daniel por su pueblo"
+    ],
+    "20": [
+      "Profec\u00eda de las setenta semanas"
+    ]
+  },
   "1": "En el a\u00f1o primero de Dar\u00edo hijo de Asuero, de la naci\u00f3n de los medos, que vino a ser rey sobre el reino de los caldeos,",
   "2": "en el a\u00f1o primero de su reinado, yo Daniel mir\u00e9 atentamente en los libros el n\u00famero de los a\u00f1os de que habl\u00f3 Jehov\u00e1 al profeta Jerem\u00edas, que hab\u00edan de cumplirse las desolaciones de Jerusal\u00e9n en setenta a\u00f1os.",
   "3": "Y volv\u00ed mi rostro a Dios el Se\u00f1or, busc\u00e1ndole en oraci\u00f3n y ruego, en ayuno, cilicio y ceniza.",

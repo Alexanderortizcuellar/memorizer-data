@@ -1,6 +1,23 @@
 {
   "book": "Mark",
   "chapter": 3,
+  "headings": {
+    "1": [
+      "A Man with a Withered Hand"
+    ],
+    "7": [
+      "A Great Crowd Follows Jesus"
+    ],
+    "13": [
+      "The Twelve Apostles"
+    ],
+    "22": [
+      "Blasphemy Against the Holy Spirit"
+    ],
+    "31": [
+      "Jesus' Mother and Brothers"
+    ]
+  },
   "1": "Again he entered the synagogue, and a man was there with a withered hand.",
   "2": "And they watched Jesus, to see whether he would heal him on the Sabbath, so that they might accuse him.",
   "3": "And he said to the man with the withered hand, Come here.",

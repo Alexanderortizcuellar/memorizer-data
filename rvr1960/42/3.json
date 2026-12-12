@@ -1,6 +1,17 @@
 {
   "book": "S. Lucas",
   "chapter": 3,
+  "headings": {
+    "1": [
+      "Predicaci\u00f3n de Juan el Bautista"
+    ],
+    "21": [
+      "El bautismo de Jes\u00fas"
+    ],
+    "23": [
+      "Genealog\u00eda de Jes\u00fas"
+    ]
+  },
   "1": "En el a\u00f1o decimoquinto del imperio de Tiberio C\u00e9sar, siendo gobernador de Judea Poncio Pilato, y Herodes tetrarca de Galilea, y su hermano Felipe tetrarca de Iturea y de la provincia de Traconite, y Lisanias tetrarca de Abilinia,",
   "2": "y siendo sumos sacerdotes An\u00e1s y Caif\u00e1s, vino palabra de Dios a Juan, hijo de Zacar\u00edas, en el desierto.",
   "3": "Y \u00e9l fue por toda la regi\u00f3n contigua al Jord\u00e1n, predicando el bautismo del arrepentimiento para perd\u00f3n de pecados,",

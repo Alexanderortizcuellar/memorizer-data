@@ -1,6 +1,11 @@
 {
   "book": "1 Samuel",
   "chapter": 19,
+  "headings": {
+    "1": [
+      "Sa\u00fal procura matar a David"
+    ]
+  },
   "1": "Habl\u00f3 Sa\u00fal a Jonat\u00e1n su hijo, y a todos sus siervos, para que matasen a David; pero Jonat\u00e1n hijo de Sa\u00fal amaba a David en gran manera,",
   "2": "y dio aviso a David, diciendo: Sa\u00fal mi padre procura matarte; por tanto cu\u00eddate hasta la ma\u00f1ana, y estate en lugar oculto y esc\u00f3ndete.",
   "3": "Y yo saldr\u00e9 y estar\u00e9 junto a mi padre en el campo donde est\u00e9s; y hablar\u00e9 de ti a mi padre, y te har\u00e9 saber lo que haya.",

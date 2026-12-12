@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 38,
+  "headings": {
+    "1": [
+      "Oraci\u00f3n de un penitente"
+    ]
+  },
   "1": "/nJehov\u00e1, no me reprendas en tu furor, /nNi me castigues en tu ira.",
   "2": "/nPorque tus saetas cayeron sobre m\u00ed, /nY sobre m\u00ed ha descendido tu mano.",
   "3": "/nNada hay sano en mi carne, a causa de tu ira; /nNi hay paz en mis huesos, a causa de mi pecado.",

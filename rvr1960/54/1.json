@@ -1,6 +1,17 @@
 {
   "book": "1 Timoteo",
   "chapter": 1,
+  "headings": {
+    "1": [
+      "Salutaci\u00f3n"
+    ],
+    "3": [
+      "Advertencia contra falsas doctrinas"
+    ],
+    "12": [
+      "El ministerio de Pablo"
+    ]
+  },
   "1": "Pablo, ap\u00f3stol de Jesucristo por mandato de Dios nuestro Salvador, y del Se\u00f1or Jesucristo nuestra esperanza,",
   "2": "a Timoteo, verdadero hijo en la fe: Gracia, misericordia y paz, de Dios nuestro Padre y de Cristo Jes\u00fas nuestro Se\u00f1or.",
   "3": "Como te rogu\u00e9 que te quedases en Efeso, cuando fui a Macedonia, para que mandases a algunos que no ense\u00f1en diferente doctrina,",

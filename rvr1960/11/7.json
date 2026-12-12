@@ -1,6 +1,17 @@
 {
   "book": "1 Reyes",
   "chapter": 7,
+  "headings": {
+    "1": [
+      "Otros edificios de Salom\u00f3n"
+    ],
+    "13": [
+      "Salom\u00f3n emplea a Hiram, de Tiro"
+    ],
+    "23": [
+      "Mobiliario del templo"
+    ]
+  },
   "1": "Despu\u00e9s edific\u00f3 Salom\u00f3n su propia casa en trece a\u00f1os, y la termin\u00f3 toda.",
   "2": "Asimismo edific\u00f3 la casa del bosque del L\u00edbano, la cual ten\u00eda cien codos  de longitud, cincuenta codos de anchura y treinta codos de altura, sobre cuatro hileras de columnas de cedro, con vigas de cedro sobre las columnas.",
   "3": "Y estaba cubierta de tablas de cedro arriba sobre las vigas, que se apoyaban en cuarenta y cinco columnas; cada hilera ten\u00eda quince columnas.",

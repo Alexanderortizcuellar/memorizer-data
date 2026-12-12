@@ -1,6 +1,14 @@
 {
   "book": "Lev\u00edtico",
   "chapter": 17,
+  "headings": {
+    "1": [
+      "El santuario \u00fanico"
+    ],
+    "10": [
+      "Prohibici\u00f3n de comer la sangre"
+    ]
+  },
   "1": "Habl\u00f3 Jehov\u00e1 a Mois\u00e9s, diciendo:",
   "2": "Habla a Aar\u00f3n y a sus hijos, y a todos los hijos de Israel, y diles: Esto es lo que ha mandado Jehov\u00e1:",
   "3": "Cualquier var\u00f3n de la casa de Israel que degollare buey o cordero o cabra, en el campamento o fuera de \u00e9l,",

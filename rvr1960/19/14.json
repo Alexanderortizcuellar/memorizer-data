@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 14,
+  "headings": {
+    "1": [
+      "Necedad y corrupci\u00f3n del hombre"
+    ]
+  },
   "1": "/nDice el necio en su coraz\u00f3n: /nNo hay Dios. /nSe han corrompido, hacen obras abominables; /nNo hay quien haga el bien.",
   "2": "/nJehov\u00e1 mir\u00f3 desde los cielos sobre los hijos de los hombres, /nPara ver si hab\u00eda alg\u00fan entendido, /nQue buscara a Dios.",
   "3": "/nTodos se desviaron, a una se han corrompido; /nNo hay quien haga lo bueno, no hay ni siquiera uno.",

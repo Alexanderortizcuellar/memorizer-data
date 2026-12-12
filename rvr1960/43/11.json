@@ -1,6 +1,23 @@
 {
   "book": "S.Juan",
   "chapter": 11,
+  "headings": {
+    "1": [
+      "Muerte de L\u00e1zaro"
+    ],
+    "17": [
+      "Jes\u00fas, la resurrecci\u00f3n y la vida"
+    ],
+    "28": [
+      "Jes\u00fas llora ante la tumba de L\u00e1zaro"
+    ],
+    "38": [
+      "Resurrecci\u00f3n de L\u00e1zaro"
+    ],
+    "45": [
+      "El complot para matar a Jes\u00fas"
+    ]
+  },
   "1": "Estaba entonces enfermo uno llamado L\u00e1zaro, de Betania, la aldea de Mar\u00eda y de Marta su hermana.",
   "2": "(Mar\u00eda, cuyo hermano L\u00e1zaro estaba enfermo, fue la que ungi\u00f3 al Se\u00f1or con perfume, y le enjug\u00f3 los pies con sus cabellos.)",
   "3": "Enviaron, pues, las hermanas para decir a Jes\u00fas: Se\u00f1or, he aqu\u00ed el que amas est\u00e1 enfermo.",

@@ -1,6 +1,11 @@
 {
   "book": "Psalm",
   "chapter": 111,
+  "headings": {
+    "1": [
+      "Great Are the LORD's Works"
+    ]
+  },
   "1": "Great Are the Lord \u2019s Works Praise the Lord! I will give thanks to the Lord with my whole heart, in the company of the upright, in the congregation.",
   "2": "Great are the works of the Lord, studied by all who delight in them.",
   "3": "Full of splendor and majesty is his work, and his righteousness endures forever.",

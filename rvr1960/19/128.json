@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 128,
+  "headings": {
+    "1": [
+      "La bienaventuranza del que teme a Jehov\u00e1"
+    ]
+  },
   "1": "/nBienaventurado todo aquel que teme a Jehov\u00e1, /nQue anda en sus caminos.",
   "2": "/nCuando comieres el trabajo de tus manos, /nBienaventurado ser\u00e1s, y te ir\u00e1 bien.",
   "3": "/nTu mujer ser\u00e1 como vid que lleva fruto a los lados de tu casa; /nTus hijos como plantas de olivo alrededor de tu mesa.",

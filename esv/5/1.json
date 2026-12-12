@@ -1,6 +1,20 @@
 {
   "book": "Deuteronomy",
   "chapter": 1,
+  "headings": {
+    "1": [
+      "The Command to Leave Horeb"
+    ],
+    "9": [
+      "Leaders Appointed"
+    ],
+    "19": [
+      "Israel's Refusal to Enter the Land"
+    ],
+    "34": [
+      "The Penalty for Israel's Rebellion"
+    ]
+  },
   "1": "These are the words that Moses spoke to all Israel beyond the Jordan in the wilderness, in the Arabah opposite Suph, between Paran and Tophel, Laban, Hazeroth, and Dizahab.",
   "2": "It is eleven days \u2019 journey from Horeb by the way of Mount Seir to Kadesh barnea.",
   "3": "In the fortieth year, on the first day of the eleventh month, Moses spoke to the people of Israel according to all that the Lord had given him in commandment to them,",

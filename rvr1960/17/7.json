@@ -1,6 +1,11 @@
 {
   "book": "Ester",
   "chapter": 7,
+  "headings": {
+    "1": [
+      "Am\u00e1n es ahorcado"
+    ]
+  },
   "1": "Fue, pues, el rey con Am\u00e1n al banquete de la reina Ester.",
   "2": "Y en el segundo d\u00eda, mientras beb\u00edan vino, dijo el rey a Ester: \u00bfCu\u00e1l es tu petici\u00f3n, reina Ester, y te ser\u00e1 concedida? \u00bfCu\u00e1l es tu demanda? Aunque sea la mitad del reino, te ser\u00e1 otorgada.",
   "3": "Entonces la reina Ester respondi\u00f3 y dijo: Oh rey, si he hallado gracia en tus ojos, y si al rey place, s\u00e9ame dada mi vida por mi petici\u00f3n, y mi pueblo por mi demanda.",

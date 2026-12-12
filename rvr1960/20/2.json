@@ -1,6 +1,11 @@
 {
   "book": "Proverbios",
   "chapter": 2,
+  "headings": {
+    "1": [
+      "Excelencias de la sabidur\u00eda"
+    ]
+  },
   "1": "/nHijo m\u00edo, si recibieres mis palabras, /nY mis mandamientos guardares dentro de ti,",
   "2": "/nHaciendo estar atento tu o\u00eddo a la sabidur\u00eda; /nSi inclinares tu coraz\u00f3n a la prudencia,",
   "3": "/nSi clamares a la inteligencia, /nY a la prudencia dieres tu voz;",

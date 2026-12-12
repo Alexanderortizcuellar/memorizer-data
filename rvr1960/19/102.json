@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 102,
+  "headings": {
+    "1": [
+      "Oraci\u00f3n de un afligido"
+    ]
+  },
   "1": "/nJehov\u00e1, escucha mi oraci\u00f3n, /nY llegue a ti mi clamor.",
   "2": "/nNo escondas de m\u00ed tu rostro en el d\u00eda de mi angustia; /nInclina a m\u00ed tu o\u00eddo; /nApres\u00farate a responderme el d\u00eda que te invocare.",
   "3": "/nPorque mis d\u00edas se han consumido como humo, /nY mis huesos cual tiz\u00f3n est\u00e1n quemados.",

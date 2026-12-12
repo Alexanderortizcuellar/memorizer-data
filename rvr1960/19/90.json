@@ -1,6 +1,12 @@
 {
   "book": "Salmos",
   "chapter": 90,
+  "headings": {
+    "1": [
+      "LIBRO IV",
+      "La eternidad de Dios y la transitoriedad del hombre"
+    ]
+  },
   "1": "/nSe\u00f1or, t\u00fa nos has sido refugio /nDe generaci\u00f3n en generaci\u00f3n.",
   "2": "/nAntes que naciesen los montes /nY formases la tierra y el mundo, /nDesde el siglo y hasta el siglo, t\u00fa eres Dios.",
   "3": "/nVuelves al hombre hasta ser quebrantado, /nY dices: Convert\u00edos, hijos de los hombres.",

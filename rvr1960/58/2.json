@@ -1,6 +1,14 @@
 {
   "book": "Hebreos",
   "chapter": 2,
+  "headings": {
+    "1": [
+      "Una salvaci\u00f3n tan grande"
+    ],
+    "5": [
+      "El autor de la salvaci\u00f3n"
+    ]
+  },
   "1": "Por tanto, es necesario que con m\u00e1s diligencia atendamos a las cosas que hemos o\u00eddo, no sea que nos deslicemos.",
   "2": "Porque si la palabra dicha por medio de los \u00e1ngeles fue firme, y toda transgresi\u00f3n y desobediencia recibi\u00f3 justa retribuci\u00f3n,",
   "3": "\u00bfc\u00f3mo escaparemos nosotros, si descuidamos una salvaci\u00f3n tan grande? La cual, habiendo sido anunciada primeramente por el Se\u00f1or, nos fue confirmada por los que oyeron,",

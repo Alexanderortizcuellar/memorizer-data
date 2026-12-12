@@ -1,6 +1,29 @@
 {
   "book": "Luke",
   "chapter": 21,
+  "headings": {
+    "1": [
+      "The Widow's Offering"
+    ],
+    "5": [
+      "Jesus Foretells Destruction of the Temple"
+    ],
+    "10": [
+      "Jesus Foretells Wars and Persecution"
+    ],
+    "20": [
+      "Jesus Foretells Destruction of Jerusalem"
+    ],
+    "25": [
+      "The Coming of the Son of Man"
+    ],
+    "29": [
+      "The Lesson of the Fig Tree"
+    ],
+    "34": [
+      "Watch Yourselves"
+    ]
+  },
   "1": "Jesus looked up and saw the rich putting their gifts into the offering box,",
   "2": "and he saw a poor widow put in two small copper coins.",
   "3": "And he said, Truly, I tell you, this poor widow has put in more than all of them.",

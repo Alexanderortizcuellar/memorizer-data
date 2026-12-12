@@ -1,6 +1,14 @@
 {
   "book": "2 Timoteo",
   "chapter": 2,
+  "headings": {
+    "1": [
+      "Un buen soldado de Jesucristo"
+    ],
+    "14": [
+      "Un obrero aprobado"
+    ]
+  },
   "1": "T\u00fa, pues, hijo m\u00edo, esfu\u00e9rzate en la gracia que es en Cristo Jes\u00fas.",
   "2": "Lo que has o\u00eddo de m\u00ed ante muchos testigos, esto encarga a hombres fieles que sean id\u00f3neos para ense\u00f1ar tambi\u00e9n a otros.",
   "3": "T\u00fa, pues, sufre penalidades como buen soldado de Jesucristo.",

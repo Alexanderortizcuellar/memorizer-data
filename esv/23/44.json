@@ -1,6 +1,20 @@
 {
   "book": "Isaiah",
   "chapter": 44,
+  "headings": {
+    "1": [
+      "Israel the LORD's Chosen"
+    ],
+    "6": [
+      "Besides Me There Is No God"
+    ],
+    "9": [
+      "The Folly of Idolatry"
+    ],
+    "21": [
+      "The LORD Redeems Israel"
+    ]
+  },
   "1": "But now hear, O Jacob my servant, Israel whom I have chosen!",
   "2": "Thus says the Lord who made you, who formed you from the womb and will help you: Fear not, O Jacob my servant, Jeshurun whom I have chosen.",
   "3": "For I will pour water on the thirsty land, and streams on the dry ground; I will pour my Spirit upon your offspring, and my blessing on your descendants.",

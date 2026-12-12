@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 61,
+  "headings": {
+    "1": [
+      "Confianza en la protecci\u00f3n de Dios"
+    ]
+  },
   "1": "/nOye, oh Dios, mi clamor; /nA mi oraci\u00f3n atiende.",
   "2": "/nDesde el cabo de la tierra clamar\u00e9 a ti, cuando mi coraz\u00f3n desmayare. /nLl\u00e9vame a la roca que es m\u00e1s alta que yo,",
   "3": "/nPorque t\u00fa has sido mi refugio, /nY torre fuerte delante del enemigo.",

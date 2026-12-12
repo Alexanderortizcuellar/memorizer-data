@@ -1,6 +1,20 @@
 {
   "book": "Santiago",
   "chapter": 1,
+  "headings": {
+    "1": [
+      "Salutaci\u00f3n"
+    ],
+    "2": [
+      "La sabidur\u00eda que viene de Dios"
+    ],
+    "12": [
+      "Soportando las pruebas"
+    ],
+    "19": [
+      "Hacedores de la palabra"
+    ]
+  },
   "1": "Santiago, siervo de Dios y del Se\u00f1or Jesucristo, a las doce tribus que est\u00e1n en la dispersi\u00f3n: Salud.",
   "2": "Hermanos m\u00edos, tened por sumo gozo cuando os hall\u00e9is en diversas pruebas,",
   "3": "sabiendo que la prueba de vuestra fe produce paciencia.",

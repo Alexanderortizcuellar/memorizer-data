@@ -1,6 +1,17 @@
 {
   "book": "Hechos",
   "chapter": 27,
+  "headings": {
+    "1": [
+      "Pablo es enviado a Roma"
+    ],
+    "13": [
+      "La tempestad en el mar"
+    ],
+    "39": [
+      "El naufragio"
+    ]
+  },
   "1": "Cuando se decidi\u00f3 que hab\u00edamos de navegar para Italia, entregaron a Pablo y a algunos otros presos a un centuri\u00f3n llamado Julio, de la compa\u00f1\u00eda Augusta.",
   "2": "Y embarc\u00e1ndonos en una nave adramitena que iba a tocar los puertos de Asia, zarpamos, estando con nosotros Aristarco, macedonio de Tesal\u00f3nica.",
   "3": "Al otro d\u00eda llegamos a Sid\u00f3n; y Julio, tratando humanamente a Pablo, le permiti\u00f3 que fuese a los amigos, para ser atendido por ellos.",

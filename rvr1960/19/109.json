@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 109,
+  "headings": {
+    "1": [
+      "Clamor de venganza"
+    ]
+  },
   "1": "/nOh Dios de mi alabanza, no calles;",
   "2": "/nPorque boca de imp\u00edo y boca de enga\u00f1ador se han abierto contra m\u00ed; /nHan hablado de m\u00ed con lengua mentirosa;",
   "3": "/nCon palabras de odio me han rodeado, /nY pelearon contra m\u00ed sin causa.",

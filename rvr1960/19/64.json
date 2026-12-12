@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 64,
+  "headings": {
+    "1": [
+      "Plegaria pidiendo protecci\u00f3n contra enemigos ocultos"
+    ]
+  },
   "1": "/nEscucha, oh Dios, la voz de mi queja; /nGuarda mi vida del temor del enemigo.",
   "2": "/nEsc\u00f3ndeme del consejo secreto de los malignos, /nDe la conspiraci\u00f3n de los que hacen iniquidad,",
   "3": "/nQue afilan como espada su lengua; /nLanzan cual saeta suya, palabra amarga,",

@@ -1,6 +1,14 @@
 {
   "book": "Cantares",
   "chapter": 3,
+  "headings": {
+    "1": [
+      "El ensue\u00f1o de la esposa"
+    ],
+    "6": [
+      "El cortejo de bodas"
+    ]
+  },
   "1": "/nPor las noches busqu\u00e9 en mi lecho al que ama mi alma; /nLo busqu\u00e9, y no lo hall\u00e9.",
   "2": "/nY dije: Me levantar\u00e9 ahora, y rodear\u00e9 por la ciudad; /nPor las calles y por las plazas /nBuscar\u00e9 al que ama mi alma; /nLo busqu\u00e9, y no lo hall\u00e9.",
   "3": "/nMe hallaron los guardas que rondan la ciudad, /nY les dije: \u00bfHab\u00e9is visto al que ama mi alma?",

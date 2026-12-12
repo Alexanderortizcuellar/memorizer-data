@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 50,
+  "headings": {
+    "1": [
+      "Dios juzgar\u00e1 al mundo"
+    ]
+  },
   "1": "/nEl Dios de dioses, Jehov\u00e1, ha hablado, y convocado la tierra, /nDesde el nacimiento del sol hasta donde se pone.",
   "2": "/nDe Sion, perfecci\u00f3n de hermosura, /nDios ha resplandecido.",
   "3": "/nVendr\u00e1 nuestro Dios, y no callar\u00e1; /nFuego consumir\u00e1 delante de \u00e9l, /nY tempestad poderosa le rodear\u00e1.",

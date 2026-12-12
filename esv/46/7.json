@@ -1,6 +1,17 @@
 {
   "book": "1 Corinthians",
   "chapter": 7,
+  "headings": {
+    "1": [
+      "Principles for Marriage"
+    ],
+    "17": [
+      "Live as You Are Called"
+    ],
+    "25": [
+      "The Unmarried and the Widowed"
+    ]
+  },
   "1": "Now concerning the matters about which you wrote : It is good for a man not to have sexual relations with a woman.",
   "2": "But because of the temptation to sexual immorality, each man should have his own wife and each woman her own husband.",
   "3": "The husband should give to his wife her conjugal rights, and likewise the wife to her husband.",

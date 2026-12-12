@@ -1,6 +1,12 @@
 {
   "book": "Psalm",
   "chapter": 63,
+  "headings": {
+    "1": [
+      "My Soul Thirsts for You",
+      "A Psalm of David, when he was in the wilderness of Judah."
+    ]
+  },
   "1": "My Soul Thirsts for You A Psalm of David, when he was in the wilderness of Judah. O God, you are my God; earnestly I seek you; my soul thirsts for you; my flesh faints for you, as in a dry and weary land where there is no water.",
   "2": "So I have looked upon you in the sanctuary, beholding your power and glory.",
   "3": "Because your steadfast love is better than life, my lips will praise you.",

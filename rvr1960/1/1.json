@@ -1,6 +1,11 @@
 {
   "book": "G\u00e9nesis",
   "chapter": 1,
+  "headings": {
+    "1": [
+      "La creaci\u00f3n"
+    ]
+  },
   "1": "En el principio cre\u00f3 Dios los cielos y la tierra.",
   "2": "Y la tierra estaba desordenada y vac\u00eda, y las tinieblas estaban sobre la faz del abismo, y el Esp\u00edritu de Dios se mov\u00eda sobre la faz de las aguas.",
   "3": "Y dijo Dios: Sea la luz; y fue la luz.",

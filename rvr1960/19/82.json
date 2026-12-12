@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 82,
+  "headings": {
+    "1": [
+      "Amonestaci\u00f3n contra los juicios injustos"
+    ]
+  },
   "1": "/nDios est\u00e1 en la reuni\u00f3n de los dioses; /nEn medio de los dioses juzga.",
   "2": "/n\u00bfHasta cu\u00e1ndo juzgar\u00e9is injustamente, /nY aceptar\u00e9is las personas de los imp\u00edos? Selah",
   "3": "/nDefended al d\u00e9bil y al hu\u00e9rfano; /nHaced justicia al afligido y al menesteroso.",

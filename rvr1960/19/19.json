@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 19,
+  "headings": {
+    "1": [
+      "Las obras y la palabra de Dios"
+    ]
+  },
   "1": "/nLos cielos cuentan la gloria de Dios, /nY el firmamento anuncia la obra de sus manos.",
   "2": "/nUn d\u00eda emite palabra a otro d\u00eda, /nY una noche a otra noche declara sabidur\u00eda.",
   "3": "/nNo hay lenguaje, ni palabras, /nNi es o\u00edda su voz.",

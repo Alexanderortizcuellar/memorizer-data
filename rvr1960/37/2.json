@@ -1,6 +1,17 @@
 {
   "book": "Hageo",
   "chapter": 2,
+  "headings": {
+    "1": [
+      "La gloria del nuevo templo"
+    ],
+    "10": [
+      "La infidelidad del pueblo es reprendida"
+    ],
+    "20": [
+      "Promesa de Jehov\u00e1 a Zorobabel"
+    ]
+  },
   "1": "En el mes s\u00e9ptimo, a los veinti\u00fan d\u00edas del mes, vino palabra de Jehov\u00e1 por medio del profeta Hageo, diciendo:",
   "2": "Habla ahora a Zorobabel hijo de Salatiel, gobernador de Jud\u00e1, y a Josu\u00e9 hijo de Josadac, sumo sacerdote, y al resto del pueblo, diciendo:",
   "3": "\u00bfQui\u00e9n ha quedado entre vosotros que haya visto esta casa en su gloria primera, y c\u00f3mo la veis ahora?  \u00bfNo es ella como nada delante de vuestros ojos?",

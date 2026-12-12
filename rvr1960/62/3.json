@@ -1,6 +1,11 @@
 {
   "book": "1 Juan",
   "chapter": 3,
+  "headings": {
+    "1": [
+      "Hijos de Dios"
+    ]
+  },
   "1": "Mirad cu\u00e1l amor nos ha dado el Padre, para que seamos llamados hijos de Dios; por esto el mundo no nos conoce, porque no le conoci\u00f3 a \u00e9l.",
   "2": "Amados, ahora somos hijos de Dios, y a\u00fan no se ha manifestado lo que hemos de ser; pero sabemos que cuando \u00e9l se manifieste, seremos semejantes a \u00e9l, porque le veremos tal como \u00e9l es.",
   "3": "Y todo aquel que tiene esta esperanza en \u00e9l, se purifica a s\u00ed mismo, as\u00ed como \u00e9l es puro.",

@@ -1,6 +1,26 @@
 {
   "book": "Mark",
   "chapter": 8,
+  "headings": {
+    "1": [
+      "Jesus Feeds the Four Thousand"
+    ],
+    "11": [
+      "The Pharisees Demand a Sign"
+    ],
+    "14": [
+      "The Leaven of the Pharisees and Herod"
+    ],
+    "22": [
+      "Jesus Heals a Blind Man at Bethsaida"
+    ],
+    "27": [
+      "Peter Confesses Jesus as the Christ"
+    ],
+    "31": [
+      "Jesus Foretells His Death and Resurrection"
+    ]
+  },
   "1": "In those days, when again a great crowd had gathered, and they had nothing to eat, he called his disciples to him and said to them,",
   "2": "I have compassion on the crowd, because they have been with me now three days and have nothing to eat.",
   "3": "And if I send them away hungry to their homes, they will faint on the way. And some of them have come from far away.",

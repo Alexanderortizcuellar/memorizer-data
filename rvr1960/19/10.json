@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 10,
+  "headings": {
+    "1": [
+      "Plegaria pidiendo la destrucci\u00f3n de los malvados"
+    ]
+  },
   "1": "/n\u00bfPor qu\u00e9 est\u00e1s lejos, oh Jehov\u00e1, /nY te escondes en el tiempo de la tribulaci\u00f3n?",
   "2": "/nCon arrogancia el malo persigue al pobre; /nSer\u00e1 atrapado en los artificios que ha ideado.",
   "3": "/nPorque el malo se jacta del deseo de su alma, /nBendice al codicioso, y desprecia a Jehov\u00e1.",

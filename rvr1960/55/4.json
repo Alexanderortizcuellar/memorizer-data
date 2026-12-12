@@ -1,6 +1,17 @@
 {
   "book": "2 Timoteo",
   "chapter": 4,
+  "headings": {
+    "1": [
+      "Predica la palabra"
+    ],
+    "9": [
+      "Instrucciones personales"
+    ],
+    "19": [
+      "Saludos y bendici\u00f3n final"
+    ]
+  },
   "1": "Te encarezco delante de Dios y del Se\u00f1or Jesucristo, que juzgar\u00e1 a los vivos y a los muertos en su manifestaci\u00f3n y en su reino,",
   "2": "que prediques la palabra; que instes a tiempo y fuera de tiempo; redarguye, reprende, exhorta con toda paciencia y doctrina.",
   "3": "Porque vendr\u00e1 tiempo cuando no sufrir\u00e1n la sana doctrina, sino que teniendo comez\u00f3n de o\u00edr, se amontonar\u00e1n maestros conforme a sus propias concupiscencias,",

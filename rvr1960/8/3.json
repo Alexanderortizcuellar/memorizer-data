@@ -1,6 +1,11 @@
 {
   "book": "Rut",
   "chapter": 3,
+  "headings": {
+    "1": [
+      "Rut y Booz en la era"
+    ]
+  },
   "1": "Despu\u00e9s le dijo su suegra Noem\u00ed: Hija m\u00eda, \u00bfno he de buscar hogar para ti, para que te vaya bien?",
   "2": "\u00bfNo es Booz nuestro pariente, con cuyas criadas t\u00fa has estado? He aqu\u00ed que \u00e9l avienta esta noche la parva de las cebadas.",
   "3": "Te lavar\u00e1s, pues, y te ungir\u00e1s, y visti\u00e9ndote tus vestidos, ir\u00e1s a la era; mas no te dar\u00e1s a conocer al var\u00f3n hasta que \u00e9l haya acabado de comer y de beber.",

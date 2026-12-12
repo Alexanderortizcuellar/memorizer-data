@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 39,
+  "headings": {
+    "1": [
+      "El car\u00e1cter transitorio de la vida"
+    ]
+  },
   "1": "/nYo dije: Atender\u00e9 a mis caminos, /nPara no pecar con mi lengua; /nGuardar\u00e9 mi boca con freno, /nEn tanto que el imp\u00edo est\u00e9 delante de m\u00ed.",
   "2": "/nEnmudec\u00ed con silencio, me call\u00e9 aun respecto de lo bueno; /nY se agrav\u00f3 mi dolor.",
   "3": "/nSe enardeci\u00f3 mi coraz\u00f3n dentro de m\u00ed; /nEn mi meditaci\u00f3n se encendi\u00f3 fuego, /nY as\u00ed profer\u00ed con mi lengua:",

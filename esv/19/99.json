@@ -1,6 +1,11 @@
 {
   "book": "Psalm",
   "chapter": 99,
+  "headings": {
+    "1": [
+      "The LORD Our God Is Holy"
+    ]
+  },
   "1": "The Lord Our God Is Holy The Lord reigns; let the peoples tremble! He sits enthroned upon the cherubim; let the earth quake!",
   "2": "The Lord is great in Zion; he is exalted over all the peoples.",
   "3": "Let them praise your great and awesome name! Holy is he!",

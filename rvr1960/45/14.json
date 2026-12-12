@@ -1,6 +1,11 @@
 {
   "book": "Romanos",
   "chapter": 14,
+  "headings": {
+    "1": [
+      "Los d\u00e9biles en la fe"
+    ]
+  },
   "1": "Recibid al d\u00e9bil en la fe, pero no para contender sobre opiniones.",
   "2": "Porque uno cree que se ha de comer de todo; otro, que es d\u00e9bil, come legumbres.",
   "3": "El que come, no menosprecie al que no come, y el que no come, no juzgue al que come; porque Dios le ha recibido.",

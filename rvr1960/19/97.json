@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 97,
+  "headings": {
+    "1": [
+      "El dominio y el poder de Jehov\u00e1"
+    ]
+  },
   "1": "/nJehov\u00e1 reina; regoc\u00edjese la tierra, /nAl\u00e9grense las muchas costas.",
   "2": "/nNubes y oscuridad alrededor de \u00e9l; /nJusticia y juicio son el cimiento de su trono.",
   "3": "/nFuego ir\u00e1 delante de \u00e9l, /nY abrasar\u00e1 a sus enemigos alrededor.",

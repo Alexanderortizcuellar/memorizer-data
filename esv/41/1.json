@@ -1,6 +1,35 @@
 {
   "book": "Mark",
   "chapter": 1,
+  "headings": {
+    "1": [
+      "John the Baptist Prepares the Way"
+    ],
+    "9": [
+      "The Baptism of Jesus"
+    ],
+    "12": [
+      "The Temptation of Jesus"
+    ],
+    "14": [
+      "Jesus Begins His Ministry"
+    ],
+    "16": [
+      "Jesus Calls the First Disciples"
+    ],
+    "21": [
+      "Jesus Heals a Man with an Unclean Spirit"
+    ],
+    "29": [
+      "Jesus Heals Many"
+    ],
+    "35": [
+      "Jesus Preaches in Galilee"
+    ],
+    "40": [
+      "Jesus Cleanses a Leper"
+    ]
+  },
   "1": "The beginning of the gospel of Jesus Christ, the Son of God.",
   "2": "As it is written in Isaiah the prophet, Behold, I send my messenger before your face, who will prepare your way,",
   "3": "the voice of one crying in the wilderness : Prepare the way of the Lord, make his paths straight,",

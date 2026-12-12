@@ -1,6 +1,12 @@
 {
   "book": "Salmos",
   "chapter": 1,
+  "headings": {
+    "1": [
+      "LIBRO I",
+      "El justo y los pecadores"
+    ]
+  },
   "1": "/nBienaventurado el var\u00f3n que no anduvo en consejo de malos, /nNi estuvo en camino de pecadores, /nNi en silla de escarnecedores se ha sentado;",
   "2": "/nSino que en la ley de Jehov\u00e1 est\u00e1 su delicia, /nY en su ley medita de d\u00eda y de noche.",
   "3": "/nSer\u00e1 como \u00e1rbol plantado junto a corrientes de aguas, /nQue da su fruto en su tiempo, /nY su hoja no cae; /nY todo lo que hace, prosperar\u00e1.",

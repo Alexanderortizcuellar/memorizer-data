@@ -1,6 +1,14 @@
 {
   "book": "1 Pedro",
   "chapter": 3,
+  "headings": {
+    "1": [
+      "Deberes conyugales"
+    ],
+    "8": [
+      "Una buena conciencia"
+    ]
+  },
   "1": "Asimismo vosotras, mujeres, estad sujetas a vuestros maridos; para que tambi\u00e9n los que no creen a la palabra, sean ganados sin palabra por la conducta de sus esposas,",
   "2": "considerando vuestra conducta casta y respetuosa.",
   "3": "Vuestro atav\u00edo no sea el externo de peinados ostentosos, de adornos de oro o de vestidos lujosos,",

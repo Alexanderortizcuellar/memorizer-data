@@ -1,6 +1,17 @@
 {
   "book": "Job",
   "chapter": 42,
+  "headings": {
+    "1": [
+      "Job's Confession and Repentance"
+    ],
+    "7": [
+      "The LORD Rebukes Job's Friends"
+    ],
+    "10": [
+      "The LORD Restores Job's Fortunes"
+    ]
+  },
   "1": "Then Job answered the Lord and said :",
   "2": "I know that you can do all things, and that no purpose of yours can be thwarted.",
   "3": "Who is this that hides counsel without knowledge? Therefore I have uttered what I did not understand, things too wonderful for me, which I did not know.",

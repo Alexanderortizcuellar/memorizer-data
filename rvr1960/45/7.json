@@ -1,6 +1,14 @@
 {
   "book": "Romanos",
   "chapter": 7,
+  "headings": {
+    "1": [
+      "Analog\u00eda tomada del matrimonio"
+    ],
+    "7": [
+      "El pecado que mora en m\u00ed"
+    ]
+  },
   "1": "\u00bfAcaso ignor\u00e1is, hermanos (pues hablo con los que conocen la ley), que la ley se ense\u00f1orea del hombre entre tanto que \u00e9ste vive?",
   "2": "Porque la mujer casada est\u00e1 sujeta por la ley al marido mientras \u00e9ste vive; pero si el marido muere, ella queda libre de la ley del marido.",
   "3": "As\u00ed que, si en vida del marido se uniere a otro var\u00f3n, ser\u00e1 llamada ad\u00faltera; pero si su marido muriere, es libre de esa ley, de tal manera que si se uniere a otro marido, no ser\u00e1 ad\u00faltera.",

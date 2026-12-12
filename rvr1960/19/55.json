@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 55,
+  "headings": {
+    "1": [
+      "Plegaria pidiendo la destrucci\u00f3n de enemigos traicioneros"
+    ]
+  },
   "1": "/nEscucha, oh Dios, mi oraci\u00f3n, /nY no te escondas de mi s\u00faplica.",
   "2": "/nEst\u00e1 atento, y resp\u00f3ndeme; /nClamo en mi oraci\u00f3n, y me conmuevo,",
   "3": "/nA causa de la voz del enemigo, /nPor la opresi\u00f3n del imp\u00edo; /nPorque sobre m\u00ed echaron iniquidad, /nY con furor me persiguen.",

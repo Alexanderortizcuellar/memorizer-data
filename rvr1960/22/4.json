@@ -1,6 +1,11 @@
 {
   "book": "Cantares",
   "chapter": 4,
+  "headings": {
+    "1": [
+      "El esposo alaba a la esposa"
+    ]
+  },
   "1": "/nHe aqu\u00ed que t\u00fa eres hermosa, amiga m\u00eda; he aqu\u00ed que t\u00fa eres hermosa; /nTus ojos entre tus guedejas como de paloma; /nTus cabellos como manada de cabras /nQue se recuestan en las laderas de Galaad.",
   "2": "/nTus dientes como manadas de ovejas trasquiladas, /nQue suben del lavadero, /nTodas con cr\u00edas gemelas, /nY ninguna entre ellas est\u00e9ril.",
   "3": "/nTus labios como hilo de grana, /nY tu habla hermosa; /nTus mejillas, como cachos de granada detr\u00e1s de tu velo.",

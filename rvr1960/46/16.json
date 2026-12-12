@@ -1,6 +1,17 @@
 {
   "book": "1 Corintios",
   "chapter": 16,
+  "headings": {
+    "1": [
+      "La ofrenda para los santos"
+    ],
+    "5": [
+      "Planes de Pablo"
+    ],
+    "13": [
+      "Salutaciones finales"
+    ]
+  },
   "1": "En cuanto a la ofrenda para los santos, haced vosotros tambi\u00e9n de la manera que orden\u00e9 en las iglesias de Galacia.",
   "2": "Cada primer d\u00eda de la semana cada uno de vosotros ponga aparte algo, seg\u00fan haya prosperado, guard\u00e1ndolo, para que cuando yo llegue no se recojan entonces ofrendas.",
   "3": "Y cuando haya llegado, a quienes hubiereis designado por carta, a \u00e9stos enviar\u00e9 para que lleven vuestro donativo a Jerusal\u00e9n.",

@@ -1,6 +1,12 @@
 {
   "book": "Psalm",
   "chapter": 120,
+  "headings": {
+    "1": [
+      "Deliver Me, O LORD",
+      "A Song of Ascents."
+    ]
+  },
   "1": "Deliver Me, O Lord A Song of Ascents. In my distress I called to the Lord, and he answered me.",
   "2": "Deliver me, O Lord, from lying lips, from a deceitful tongue.",
   "3": "What shall be given to you, and what more shall be done to you, you deceitful tongue?",

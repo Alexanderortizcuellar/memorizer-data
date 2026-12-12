@@ -1,6 +1,11 @@
 {
   "book": "2 Corintios",
   "chapter": 3,
+  "headings": {
+    "1": [
+      "Ministros del nuevo pacto"
+    ]
+  },
   "1": "\u00bfComenzamos otra vez a recomendarnos a nosotros mismos? \u00bfO tenemos necesidad, como algunos, de cartas de recomendaci\u00f3n para vosotros, o de recomendaci\u00f3n de vosotros?",
   "2": "Nuestras cartas sois vosotros, escritas en nuestros corazones, conocidas y le\u00eddas por todos los hombres;",
   "3": "siendo manifiesto que sois carta de Cristo expedida por nosotros, escrita no con tinta, sino con el Esp\u00edritu del Dios vivo; no en tablas de piedra, sino en tablas de carne del coraz\u00f3n.",

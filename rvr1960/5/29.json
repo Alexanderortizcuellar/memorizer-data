@@ -1,6 +1,11 @@
 {
   "book": "Deuteronomio",
   "chapter": 29,
+  "headings": {
+    "1": [
+      "Pacto de Jehov\u00e1 con Israel en Moab"
+    ]
+  },
   "1": "Estas son las palabras del pacto que Jehov\u00e1 mand\u00f3 a Mois\u00e9s que celebrase con los hijos de Israel en la tierra de Moab, adem\u00e1s del pacto que concert\u00f3 con ellos en Horeb.",
   "2": "Mois\u00e9s, pues, llam\u00f3 a todo Israel, y les dijo: Vosotros hab\u00e9is visto todo lo que Jehov\u00e1 ha hecho delante de vuestros ojos en la tierra de Egipto a Fara\u00f3n y a todos sus siervos, y a toda su tierra,",
   "3": "las grandes pruebas que vieron vuestros ojos, las se\u00f1ales y las grandes maravillas.",

@@ -1,6 +1,20 @@
 {
   "book": "Colosenses",
   "chapter": 1,
+  "headings": {
+    "1": [
+      "Salutaci\u00f3n"
+    ],
+    "3": [
+      "Pablo pide que Dios les conceda sabidur\u00eda espiritual"
+    ],
+    "15": [
+      "Reconciliaci\u00f3n por medio de la muerte de Cristo"
+    ],
+    "24": [
+      "Ministerio de Pablo a los gentiles"
+    ]
+  },
   "1": "Pablo, ap\u00f3stol de Jesucristo por la voluntad de Dios, y el hermano Timoteo,",
   "2": "a los santos y fieles hermanos en Cristo que est\u00e1n en Colosas: Gracia y paz sean a vosotros, de Dios nuestro Padre y del Se\u00f1or Jesucristo.",
   "3": "Siempre orando por vosotros, damos gracias a Dios, Padre de nuestro Se\u00f1or Jesucristo,",

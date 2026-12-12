@@ -1,6 +1,11 @@
 {
   "book": "Proverbios",
   "chapter": 22,
+  "headings": {
+    "17": [
+      "Preceptos y amonestaciones"
+    ]
+  },
   "1": "/nDe m\u00e1s estima es el buen nombre que las muchas riquezas, /nY la buena fama m\u00e1s que la plata y el oro.",
   "2": "/nEl rico y el pobre se encuentran; /nA ambos los hizo Jehov\u00e1.",
   "3": "/nEl avisado ve el mal y se esconde; /nMas los simples pasan y reciben el da\u00f1o.",

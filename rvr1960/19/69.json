@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 69,
+  "headings": {
+    "1": [
+      "Un grito de angustia"
+    ]
+  },
   "1": "/nS\u00e1lvame, oh Dios, /nPorque las aguas han entrado hasta el alma.",
   "2": "/nEstoy hundido en cieno profundo, donde no puedo hacer pie; /nHe venido a abismos de aguas, y la corriente me ha anegado.",
   "3": "/nCansado estoy de llamar; mi garganta se ha enronquecido; /nHan desfallecido mis ojos esperando a mi Dios.",

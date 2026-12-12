@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 143,
+  "headings": {
+    "1": [
+      "S\u00faplica de liberaci\u00f3n y direcci\u00f3n"
+    ]
+  },
   "1": "/nOh Jehov\u00e1, oye mi oraci\u00f3n, escucha mis ruegos; /nResp\u00f3ndeme por tu verdad, por tu justicia.",
   "2": "/nY no entres en juicio con tu siervo; /nPorque no se justificar\u00e1 delante de ti ning\u00fan ser humano.",
   "3": "/nPorque ha perseguido el enemigo mi alma; /nHa postrado en tierra mi vida; /nMe ha hecho habitar en tinieblas como los ya muertos.",

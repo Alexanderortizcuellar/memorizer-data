@@ -1,6 +1,29 @@
 {
   "book": "Luke",
   "chapter": 1,
+  "headings": {
+    "1": [
+      "Dedication to Theophilus"
+    ],
+    "5": [
+      "Birth of John the Baptist Foretold"
+    ],
+    "26": [
+      "Birth of Jesus Foretold"
+    ],
+    "39": [
+      "Mary Visits Elizabeth"
+    ],
+    "46": [
+      "Mary's Song of Praise: The Magnificat"
+    ],
+    "57": [
+      "The Birth of John the Baptist"
+    ],
+    "67": [
+      "Zechariah's Prophecy"
+    ]
+  },
   "1": "Inasmuch as many have undertaken to compile a narrative of the things that have been accomplished among us,",
   "2": "just as those who from the beginning were eyewitnesses and ministers of the word have delivered them to us,",
   "3": "it seemed good to me also, having followed all things closely for some time past, to write an orderly account for you, most excellent Theophilus,",

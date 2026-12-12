@@ -1,6 +1,11 @@
 {
   "book": "1 Samuel",
   "chapter": 8,
+  "headings": {
+    "1": [
+      "Israel pide rey"
+    ]
+  },
   "1": "Aconteci\u00f3 que habiendo Samuel envejecido, puso a sus hijos por jueces sobre Israel.",
   "2": "Y el nombre de su hijo primog\u00e9nito fue Joel, y el nombre del segundo, Ab\u00edas; y eran jueces en Beerseba.",
   "3": "Pero no anduvieron los hijos por los caminos de su padre, antes se volvieron tras la avaricia, dej\u00e1ndose sobornar y pervirtiendo el derecho.",

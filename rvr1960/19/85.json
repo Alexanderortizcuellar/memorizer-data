@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 85,
+  "headings": {
+    "1": [
+      "S\u00faplica por la misericordia de Dios sobre Israel"
+    ]
+  },
   "1": "/nFuiste propicio a tu tierra, oh Jehov\u00e1; /nVolviste la cautividad de Jacob.",
   "2": "/nPerdonaste la iniquidad de tu pueblo; /nTodos los pecados de ellos cubriste. Selah",
   "3": "/nReprimiste todo tu enojo; /nTe apartaste del ardor de tu ira.",

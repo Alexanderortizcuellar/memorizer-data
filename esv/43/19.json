@@ -1,6 +1,20 @@
 {
   "book": "John",
   "chapter": 19,
+  "headings": {
+    "1": [
+      "Jesus Delivered to Be Crucified"
+    ],
+    "28": [
+      "The Death of Jesus"
+    ],
+    "31": [
+      "Jesus' Side Is Pierced"
+    ],
+    "38": [
+      "Jesus Is Buried"
+    ]
+  },
   "1": "Then Pilate took Jesus and flogged him.",
   "2": "And the soldiers twisted together a crown of thorns and put it on his head and arrayed him in a purple robe.",
   "3": "They came up to him, saying, Hail, King of the Jews! and struck him with their hands.",

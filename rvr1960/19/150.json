@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 150,
+  "headings": {
+    "1": [
+      "Exhortaci\u00f3n a alabar a Dios con instrumentos de m\u00fasica"
+    ]
+  },
   "1": "/nAlabad a Dios en su santuario; /nAlabadle en la magnificencia de su firmamento.",
   "2": "/nAlabadle por sus proezas; /nAlabadle conforme a la muchedumbre de su grandeza.",
   "3": "/nAlabadle a son de bocina; /nAlabadle con salterio y arpa.",

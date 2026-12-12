@@ -1,6 +1,11 @@
 {
   "book": "1 Chronicles",
   "chapter": 8,
+  "headings": {
+    "1": [
+      "A Genealogy of Saul"
+    ]
+  },
   "1": "Benjamin fathered Bela his firstborn, Ashbel the second, Aharah the third,",
   "2": "Nohah the fourth, and Rapha the fifth.",
   "3": "And Bela had sons : Addar, Gera, Abihud,",

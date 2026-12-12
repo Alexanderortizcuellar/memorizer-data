@@ -1,6 +1,14 @@
 {
   "book": "Exodus",
   "chapter": 7,
+  "headings": {
+    "1": [
+      "Moses and Aaron Before Pharaoh"
+    ],
+    "14": [
+      "The First Plague: Water Turned to Blood"
+    ]
+  },
   "1": "And the Lord said to Moses, See, I have made you like God to Pharaoh, and your brother Aaron shall be your prophet.",
   "2": "You shall speak all that I command you, and your brother Aaron shall tell Pharaoh to let the people of Israel go out of his land.",
   "3": "But I will harden Pharaoh\u2019s heart, and though I multiply my signs and wonders in the land of Egypt,",

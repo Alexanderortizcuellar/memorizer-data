@@ -1,6 +1,17 @@
 {
   "book": "Nehem\u00edas",
   "chapter": 12,
+  "headings": {
+    "1": [
+      "Sacerdotes y levitas"
+    ],
+    "27": [
+      "Dedicaci\u00f3n del muro"
+    ],
+    "44": [
+      "Porciones para sacerdotes y levitas"
+    ]
+  },
   "1": "Estos son los sacerdotes y levitas que subieron con Zorobabel hijo de Salatiel, y con Jes\u00faa: Sera\u00edas, Jerem\u00edas, Esdras,",
   "2": "Amar\u00edas, Maluc, Hat\u00fas,",
   "3": "Secan\u00edas, Rehum, Meremot,",

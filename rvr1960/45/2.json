@@ -1,6 +1,14 @@
 {
   "book": "Romanos",
   "chapter": 2,
+  "headings": {
+    "1": [
+      "El justo juicio de Dios"
+    ],
+    "17": [
+      "Los jud\u00edos y la ley"
+    ]
+  },
   "1": "Por lo cual eres inexcusable, oh hombre, quienquiera que seas t\u00fa que juzgas; pues en lo que juzgas a otro, te condenas a ti mismo; porque t\u00fa que juzgas haces lo mismo.",
   "2": "Mas sabemos que el juicio de Dios contra los que practican tales cosas es seg\u00fan verdad.",
   "3": "\u00bfY piensas esto, oh hombre, t\u00fa que juzgas a los que tal hacen, y haces lo mismo, que t\u00fa escapar\u00e1s del juicio de Dios?",

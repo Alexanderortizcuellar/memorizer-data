@@ -1,6 +1,14 @@
 {
   "book": "2 Samuel",
   "chapter": 1,
+  "headings": {
+    "1": [
+      "David oye de la muerte de Sa\u00fal"
+    ],
+    "17": [
+      "David endecha a Sa\u00fal y a Jonat\u00e1n"
+    ]
+  },
   "1": "Aconteci\u00f3 despu\u00e9s de la muerte de Sa\u00fal, que vuelto David de la derrota de los amalecitas, estuvo dos d\u00edas en Siclag.",
   "2": "Al tercer d\u00eda, sucedi\u00f3 que vino uno del campamento de Sa\u00fal, rotos sus vestidos, y tierra sobre su cabeza; y llegando a David, se postr\u00f3 en tierra e hizo reverencia.",
   "3": "Y le pregunt\u00f3 David: \u00bfDe d\u00f3nde vienes? Y \u00e9l respondi\u00f3: Me he escapado del campamento de Israel.",

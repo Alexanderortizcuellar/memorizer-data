@@ -1,6 +1,17 @@
 {
   "book": "Genesis",
   "chapter": 25,
+  "headings": {
+    "1": [
+      "Abraham's Death and His Descendants"
+    ],
+    "19": [
+      "The Birth of Esau and Jacob"
+    ],
+    "29": [
+      "Esau Sells His Birthright"
+    ]
+  },
   "1": "Abraham took another wife, whose name was Keturah.",
   "2": "She bore him Zimran, Jokshan, Medan, Midian, Ishbak, and Shuah.",
   "3": "Jokshan fathered Sheba and Dedan. The sons of Dedan were Asshurim, Letushim, and Leummim.",

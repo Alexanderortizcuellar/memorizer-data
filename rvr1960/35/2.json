@@ -1,6 +1,14 @@
 {
   "book": "Habacuc",
   "chapter": 2,
+  "headings": {
+    "1": [
+      "Jehov\u00e1 responde a Habacuc"
+    ],
+    "6": [
+      "Ayes contra los injustos"
+    ]
+  },
   "1": "Sobre mi guarda estar\u00e9, y sobre la fortaleza afirmar\u00e9 el pie, y velar\u00e9 para ver lo que se me dir\u00e1, y qu\u00e9 he de responder tocante a mi queja.",
   "2": "Y Jehov\u00e1 me respondi\u00f3, y dijo: Escribe la visi\u00f3n, y decl\u00e1rala en tablas, para que corra el que leyere en ella.",
   "3": "Aunque la visi\u00f3n tardar\u00e1 a\u00fan por un tiempo, mas se apresura hacia el fin, y no mentir\u00e1; aunque tardare, esp\u00e9ralo, porque sin duda vendr\u00e1, no tardar\u00e1.",

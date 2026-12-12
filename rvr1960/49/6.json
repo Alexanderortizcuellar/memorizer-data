@@ -1,6 +1,14 @@
 {
   "book": "Efesios",
   "chapter": 6,
+  "headings": {
+    "10": [
+      "La armadura de Dios"
+    ],
+    "21": [
+      "Salutaciones finales"
+    ]
+  },
   "1": "Hijos, obedeced en el Se\u00f1or a vuestros padres, porque esto es justo.",
   "2": "Honra a tu padre y a tu madre, que es el primer mandamiento con promesa;",
   "3": "para que te vaya bien, y seas de larga vida sobre la tierra.",

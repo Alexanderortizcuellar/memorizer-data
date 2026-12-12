@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 24,
+  "headings": {
+    "1": [
+      "El rey de gloria"
+    ]
+  },
   "1": "/nDe Jehov\u00e1 es la tierra y su plenitud; /nEl mundo, y los que en \u00e9l habitan.",
   "2": "/nPorque \u00e9l la fund\u00f3 sobre los mares, /nY la afirm\u00f3 sobre los r\u00edos.",
   "3": "/n\u00bfQui\u00e9n subir\u00e1 al monte de Jehov\u00e1? /n\u00bfY qui\u00e9n estar\u00e1 en su lugar santo?",

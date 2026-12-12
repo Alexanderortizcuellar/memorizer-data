@@ -1,6 +1,11 @@
 {
   "book": "Esdras",
   "chapter": 5,
+  "headings": {
+    "1": [
+      "Reedificaci\u00f3n del templo"
+    ]
+  },
   "1": "Profetizaron Hageo y Zacar\u00edas hijo de Iddo, ambos profetas, a los jud\u00edos que estaban en Jud\u00e1 y en Jerusal\u00e9n en el nombre del Dios de Israel quien estaba sobre ellos.",
   "2": "Entonces se levantaron Zorobabel hijo de Salatiel y Jes\u00faa hijo de Josadac, y comenzaron a reedificar la casa de Dios que estaba en Jerusal\u00e9n; y con ellos los profetas de Dios que les ayudaban.",
   "3": "En aquel tiempo vino a ellos Tatnai gobernador del otro lado del r\u00edo, y Setar-boznai y sus compa\u00f1eros, y les dijeron as\u00ed: \u00bfQui\u00e9n os ha dado orden para edificar esta casa y levantar estos muros?",

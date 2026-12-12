@@ -1,6 +1,29 @@
 {
   "book": "S.Juan",
   "chapter": 12,
+  "headings": {
+    "1": [
+      "Jes\u00fas es ungido en Betania"
+    ],
+    "9": [
+      "El complot contra L\u00e1zaro"
+    ],
+    "12": [
+      "La entrada triunfal en Jerusal\u00e9n"
+    ],
+    "20": [
+      "Unos griegos buscan a Jes\u00fas"
+    ],
+    "27": [
+      "Jes\u00fas anuncia su muerte"
+    ],
+    "37": [
+      "Incredulidad de los jud\u00edos"
+    ],
+    "44": [
+      "Las palabras de Jes\u00fas juzgar\u00e1n a los hombres"
+    ]
+  },
   "1": "Seis d\u00edas antes de la pascua, vino Jes\u00fas a Betania, donde estaba L\u00e1zaro, el que hab\u00eda estado muerto, y a quien hab\u00eda resucitado de los muertos.",
   "2": "Y le hicieron all\u00ed una cena; Marta serv\u00eda, y L\u00e1zaro era uno de los que estaban sentados a la mesa con \u00e9l.",
   "3": "Entonces Mar\u00eda tom\u00f3 una libra de perfume de nardo puro, de mucho precio, y ungi\u00f3 los pies de Jes\u00fas, y los enjug\u00f3 con sus cabellos; y la casa se llen\u00f3 del olor del perfume.",

@@ -1,6 +1,26 @@
 {
   "book": "1 Reyes",
   "chapter": 15,
+  "headings": {
+    "1": [
+      "Reinado de Abiam"
+    ],
+    "9": [
+      "Reinado de Asa"
+    ],
+    "16": [
+      "Alianza de Asa con Ben-adad"
+    ],
+    "23": [
+      "Muerte de Asa"
+    ],
+    "25": [
+      "Reinado de Nadab"
+    ],
+    "33": [
+      "Reinado de Baasa"
+    ]
+  },
   "1": "En el a\u00f1o dieciocho del rey Jeroboam hijo de Nabat, Abiam comenz\u00f3 a reinar sobre Jud\u00e1,",
   "2": "y rein\u00f3 tres a\u00f1os en Jerusal\u00e9n. El nombre de su madre fue Maaca, hija de Abisalom.",
   "3": "Y anduvo en todos los pecados que su padre hab\u00eda cometido antes de \u00e9l; y no fue su coraz\u00f3n perfecto con Jehov\u00e1 su Dios, como el coraz\u00f3n de David su padre.",

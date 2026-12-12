@@ -1,6 +1,44 @@
 {
   "book": "Luke",
   "chapter": 9,
+  "headings": {
+    "1": [
+      "Jesus Sends Out the Twelve Apostles"
+    ],
+    "7": [
+      "Herod Is Perplexed by Jesus"
+    ],
+    "10": [
+      "Jesus Feeds the Five Thousand"
+    ],
+    "18": [
+      "Peter Confesses Jesus as the Christ"
+    ],
+    "21": [
+      "Jesus Foretells His Death"
+    ],
+    "23": [
+      "Take Up Your Cross and Follow Jesus"
+    ],
+    "28": [
+      "The Transfiguration"
+    ],
+    "37": [
+      "Jesus Heals a Boy with an Unclean Spirit"
+    ],
+    "46": [
+      "Who Is the Greatest?"
+    ],
+    "49": [
+      "Anyone Not Against Us Is For Us"
+    ],
+    "51": [
+      "A Samaritan Village Rejects Jesus"
+    ],
+    "57": [
+      "The Cost of Following Jesus"
+    ]
+  },
   "1": "And he called the twelve together and gave them power and authority over all demons and to cure diseases,",
   "2": "and he sent them out to proclaim the kingdom of God and to heal.",
   "3": "And he said to them, Take nothing for your journey, no staff, nor bag, nor bread, nor money; and do not have two tunics.",

@@ -1,6 +1,14 @@
 {
   "book": "2 Reyes",
   "chapter": 3,
+  "headings": {
+    "1": [
+      "Reinado de Joram de Israel"
+    ],
+    "4": [
+      "Eliseo predice la victoria sobre Moab"
+    ]
+  },
   "1": "Joram hijo de Acab comenz\u00f3 a reinar en Samaria sobre Israel el a\u00f1o dieciocho de Josafat rey de Jud\u00e1; y rein\u00f3 doce a\u00f1os.",
   "2": "E hizo lo malo ante los ojos de Jehov\u00e1, aunque no como su padre y su madre; porque quit\u00f3 las estatuas de Baal que su padre hab\u00eda hecho.",
   "3": "Pero se entreg\u00f3 a los pecados de Jeroboam hijo de Nabat, que hizo pecar a Israel, y no se apart\u00f3 de ellos.",

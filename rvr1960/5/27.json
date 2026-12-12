@@ -1,6 +1,14 @@
 {
   "book": "Deuteronomio",
   "chapter": 27,
+  "headings": {
+    "1": [
+      "Orden de escribir la ley en piedras sobre el Monte Ebal"
+    ],
+    "11": [
+      "Las maldiciones en el monte Ebal"
+    ]
+  },
   "1": "Orden\u00f3 Mois\u00e9s, con los ancianos de Israel, al pueblo, diciendo: Guardar\u00e9is todos los mandamientos que yo os prescribo hoy.",
   "2": "Y el d\u00eda que pases el Jord\u00e1n a la tierra que Jehov\u00e1 tu Dios te da, levantar\u00e1s piedras grandes, y las revocar\u00e1s con cal;",
   "3": "y escribir\u00e1s en ellas todas las palabras de esta ley, cuando hayas pasado para entrar en la tierra que Jehov\u00e1 tu Dios te da, tierra que fluye leche y miel, como Jehov\u00e1 el Dios de tus padres te ha dicho.",

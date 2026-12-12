@@ -1,6 +1,17 @@
 {
   "book": "\u00c9xodo",
   "chapter": 8,
+  "headings": {
+    "1": [
+      "La plaga de ranas"
+    ],
+    "16": [
+      "La plaga de piojos"
+    ],
+    "20": [
+      "La plaga de moscas"
+    ]
+  },
   "1": "Entonces Jehov\u00e1 dijo a Mois\u00e9s: Entra a la presencia de Fara\u00f3n y dile: Jehov\u00e1 ha dicho as\u00ed: Deja ir a mi pueblo, para que me sirva.",
   "2": "Y si no lo quisieres dejar ir, he aqu\u00ed yo castigar\u00e9 con ranas todos tus territorios.",
   "3": "Y el r\u00edo criar\u00e1 ranas, las cuales subir\u00e1n y entrar\u00e1n en tu casa, en la c\u00e1mara donde duermes, y sobre tu cama, y en las casas de tus siervos, en tu pueblo, en tus hornos y en tus artesas.",

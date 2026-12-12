@@ -1,6 +1,17 @@
 {
   "book": "Filipenses",
   "chapter": 2,
+  "headings": {
+    "1": [
+      "Humillaci\u00f3n y exaltaci\u00f3n de Cristo"
+    ],
+    "12": [
+      "Luminares en el mundo"
+    ],
+    "19": [
+      "Timoteo y Epafrodito"
+    ]
+  },
   "1": "Por tanto, si hay alguna consolaci\u00f3n en Cristo, si alg\u00fan consuelo de amor, si alguna comuni\u00f3n del Esp\u00edritu, si alg\u00fan afecto entra\u00f1able, si alguna misericordia,",
   "2": "completad mi gozo, sintiendo lo mismo, teniendo el mismo amor, un\u00e1nimes, sintiendo una misma cosa.",
   "3": "Nada hag\u00e1is por contienda o por vanagloria; antes bien con humildad, estimando cada uno a los dem\u00e1s como superiores a \u00e9l mismo;",

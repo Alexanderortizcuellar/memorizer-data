@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 114,
+  "headings": {
+    "1": [
+      "Las maravillas del Exodo"
+    ]
+  },
   "1": "/nCuando sali\u00f3 Israel de Egipto, /nLa casa de Jacob del pueblo extranjero,",
   "2": "/nJud\u00e1 vino a ser su santuario, /nE Israel su se\u00f1or\u00edo.",
   "3": "/nEl mar lo vio, y huy\u00f3; /nEl Jord\u00e1n se volvi\u00f3 atr\u00e1s.",

@@ -1,6 +1,14 @@
 {
   "book": "Deuteronomio",
   "chapter": 6,
+  "headings": {
+    "1": [
+      "El gran mandamiento"
+    ],
+    "10": [
+      "Exhortaciones a la obediencia"
+    ]
+  },
   "1": "Estos, pues, son los mandamientos, estatutos y decretos que Jehov\u00e1 vuestro Dios mand\u00f3 que os ense\u00f1ase, para que los pong\u00e1is por obra en la tierra a la cual pas\u00e1is vosotros para tomarla;",
   "2": "para que temas a Jehov\u00e1 tu Dios, guardando todos sus estatutos y sus mandamientos que yo te mando, t\u00fa, tu hijo, y el hijo de tu hijo, todos los d\u00edas de tu vida, para que tus d\u00edas sean prolongados.",
   "3": "Oye, pues, oh Israel, y cuida de ponerlos por obra, para que te vaya bien en la tierra que fluye leche y miel, y os multipliqu\u00e9is, como te ha dicho Jehov\u00e1 el Dios de tus padres.",

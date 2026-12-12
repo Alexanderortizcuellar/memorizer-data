@@ -1,6 +1,23 @@
 {
   "book": "S.Juan",
   "chapter": 1,
+  "headings": {
+    "1": [
+      "El Verbo hecho carne"
+    ],
+    "19": [
+      "Testimonio de Juan el Bautista"
+    ],
+    "29": [
+      "El Cordero de Dios"
+    ],
+    "35": [
+      "Los primeros disc\u00edpulos"
+    ],
+    "43": [
+      "Jes\u00fas llama a Felipe y a Natanael"
+    ]
+  },
   "1": "En el principio era el Verbo, y el Verbo era con Dios, y el Verbo era Dios.",
   "2": "Este era en el principio con Dios.",
   "3": "Todas las cosas por \u00e9l fueron hechas, y sin \u00e9l nada de lo que ha sido hecho, fue hecho.",

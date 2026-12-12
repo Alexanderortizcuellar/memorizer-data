@@ -1,6 +1,14 @@
 {
   "book": "2 Kings",
   "chapter": 14,
+  "headings": {
+    "1": [
+      "Amaziah Reigns in Judah"
+    ],
+    "23": [
+      "Jeroboam II Reigns in Israel"
+    ]
+  },
   "1": "In the second year of Joash the son of Joahaz, king of Israel, Amaziah the son of Joash, king of Judah, began to reign.",
   "2": "He was twenty five years old when he began to reign, and he reigned twenty nine years in Jerusalem. His mother\u2019s name was Jehoaddin of Jerusalem.",
   "3": "And he did what was right in the eyes of the Lord, yet not like David his father. He did in all things as Joash his father had done.",

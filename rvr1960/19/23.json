@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 23,
+  "headings": {
+    "1": [
+      "Jehov\u00e1 es mi pastor"
+    ]
+  },
   "1": "/nJehov\u00e1 es mi pastor; nada me faltar\u00e1.",
   "2": "/nEn lugares de delicados pastos me har\u00e1 descansar; /nJunto a aguas de reposo me pastorear\u00e1.",
   "3": "/nConfortar\u00e1 mi alma; /nMe guiar\u00e1 por sendas de justicia por amor de su nombre.",

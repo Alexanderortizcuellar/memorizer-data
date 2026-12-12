@@ -1,6 +1,14 @@
 {
   "book": "Efesios",
   "chapter": 4,
+  "headings": {
+    "1": [
+      "La unidad del Esp\u00edritu"
+    ],
+    "17": [
+      "La nueva vida en Cristo"
+    ]
+  },
   "1": "Yo pues, preso en el Se\u00f1or, os ruego que and\u00e9is como es digno de la vocaci\u00f3n con que fuisteis llamados,",
   "2": "con toda humildad y mansedumbre, soport\u00e1ndoos con paciencia los unos a los otros en amor,",
   "3": "sol\u00edcitos en guardar la unidad del Esp\u00edritu en el v\u00ednculo de la paz;",

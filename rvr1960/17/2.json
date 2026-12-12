@@ -1,6 +1,14 @@
 {
   "book": "Ester",
   "chapter": 2,
+  "headings": {
+    "1": [
+      "Ester es proclamada reina"
+    ],
+    "19": [
+      "Mardoqueo denuncia una conspiraci\u00f3n contra el rey"
+    ]
+  },
   "1": "Pasadas estas cosas, sosegada ya la ira del rey Asuero, se acord\u00f3 de Vasti y de lo que ella hab\u00eda hecho, y de la sentencia contra ella.",
   "2": "Y dijeron los criados del rey, sus cortesanos: Busquen para el rey j\u00f3venes v\u00edrgenes de buen parecer;",
   "3": "y ponga el rey personas en todas las provincias de su reino, que lleven a todas las j\u00f3venes v\u00edrgenes de buen parecer a Susa, residencia real, a la casa de las mujeres, al cuidado de Hegai eunuco del rey, guarda de las mujeres, y que les den sus atav\u00edos;",

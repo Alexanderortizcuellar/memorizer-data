@@ -1,6 +1,11 @@
 {
   "book": "1 Samuel",
   "chapter": 25,
+  "headings": {
+    "1": [
+      "David y Abigail"
+    ]
+  },
   "1": "Muri\u00f3 Samuel, y se junt\u00f3 todo Israel, y lo lloraron, y lo sepultaron en su casa en Ram\u00e1. Y se levant\u00f3 David y se fue al desierto de Par\u00e1n.",
   "2": "Y en Ma\u00f3n hab\u00eda un hombre que ten\u00eda su hacienda en Carmel, el cual era muy rico, y ten\u00eda tres mil ovejas y mil cabras. Y aconteci\u00f3 que estaba esquilando sus ovejas en Carmel.",
   "3": "Y aquel var\u00f3n se llamaba Nabal, y su mujer, Abigail. Era aquella mujer de buen entendimiento y de hermosa apariencia, pero el hombre era duro y de malas obras; y era del linaje de Caleb.",

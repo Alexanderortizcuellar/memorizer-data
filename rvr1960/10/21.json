@@ -1,6 +1,17 @@
 {
   "book": "2 Samuel",
   "chapter": 21,
+  "headings": {
+    "1": [
+      "Venganza de los gabaonitas"
+    ],
+    "15": [
+      "Abisai libra a David del gigante"
+    ],
+    "18": [
+      "Los hombres de David matan a los gigantes"
+    ]
+  },
   "1": "Hubo hambre en los d\u00edas de David por tres a\u00f1os consecutivos. Y David consult\u00f3 a Jehov\u00e1, y Jehov\u00e1 le dijo: Es por causa de Sa\u00fal, y por aquella casa de sangre, por cuanto mat\u00f3 a los gabaonitas.",
   "2": "Entonces el rey llam\u00f3 a los gabaonitas, y les habl\u00f3. (Los gabaonitas no eran de los hijos de Israel, sino del resto de los amorreos, a los cuales los hijos de Israel hab\u00edan hecho juramento; pero Sa\u00fal hab\u00eda procurado matarlos en su celo por los hijos de Israel y de Jud\u00e1.)",
   "3": "Dijo, pues, David a los gabaonitas: \u00bfQu\u00e9 har\u00e9 por vosotros, o qu\u00e9 satisfacci\u00f3n os dar\u00e9, para que bendig\u00e1is la heredad de Jehov\u00e1?",

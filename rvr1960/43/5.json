@@ -1,6 +1,17 @@
 {
   "book": "S.Juan",
   "chapter": 5,
+  "headings": {
+    "1": [
+      "El paral\u00edtico de Betesda"
+    ],
+    "19": [
+      "La autoridad del Hijo"
+    ],
+    "30": [
+      "Testigos de Cristo"
+    ]
+  },
   "1": "Despu\u00e9s de estas cosas hab\u00eda una fiesta de los jud\u00edos, y subi\u00f3 Jes\u00fas a Jerusal\u00e9n.",
   "2": "Y hay en Jerusal\u00e9n, cerca de la puerta de las ovejas, un estanque, llamado en hebreo Betesda, el cual tiene cinco p\u00f3rticos.",
   "3": "En \u00e9stos yac\u00eda una multitud de enfermos, ciegos, cojos y paral\u00edticos, que esperaban el movimiento del agua.",

@@ -1,6 +1,20 @@
 {
   "book": "1 Corinthians",
   "chapter": 1,
+  "headings": {
+    "1": [
+      "Greeting"
+    ],
+    "4": [
+      "Thanksgiving"
+    ],
+    "10": [
+      "Divisions in the Church"
+    ],
+    "18": [
+      "Christ the Wisdom and Power of God"
+    ]
+  },
   "1": "Paul, called by the will of God to be an apostle of Christ Jesus, and our brother Sosthenes,",
   "2": "To the church of God that is in Corinth, to those sanctified in Christ Jesus, called to be saints together with all those who in every place call upon the name of our Lord Jesus Christ, both their Lord and ours :",
   "3": "Grace to you and peace from God our Father and the Lord Jesus Christ.",

@@ -1,6 +1,11 @@
 {
   "book": "1 Samuel",
   "chapter": 12,
+  "headings": {
+    "1": [
+      "Discurso de Samuel al pueblo"
+    ]
+  },
   "1": "Dijo Samuel a todo Israel: He aqu\u00ed, yo he o\u00eddo vuestra voz en todo cuanto me hab\u00e9is dicho, y os he puesto rey.",
   "2": "Ahora, pues, he aqu\u00ed vuestro rey va delante de vosotros. Yo soy ya viejo y lleno de canas; pero mis hijos est\u00e1n con vosotros, y yo he andado delante de vosotros desde mi juventud hasta este d\u00eda.",
   "3": "Aqu\u00ed estoy; atestiguad contra m\u00ed delante de Jehov\u00e1 y delante de su ungido, si he tomado el buey de alguno, si he tomado el asno de alguno, si he calumniado a alguien, si he agraviado a alguno, o si de alguien he tomado cohecho para cegar mis ojos con \u00e9l; y os lo restituir\u00e9.",

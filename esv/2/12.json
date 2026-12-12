@@ -1,6 +1,20 @@
 {
   "book": "Exodus",
   "chapter": 12,
+  "headings": {
+    "1": [
+      "The Passover"
+    ],
+    "29": [
+      "The Tenth Plague: Death of the Firstborn"
+    ],
+    "33": [
+      "The Exodus"
+    ],
+    "43": [
+      "Institution of the Passover"
+    ]
+  },
   "1": "The Lord said to Moses and Aaron in the land of Egypt,",
   "2": "This month shall be for you the beginning of months. It shall be the first month of the year for you.",
   "3": "Tell all the congregation of Israel that on the tenth day of this month every man shall take a lamb according to their fathers \u2019 houses, a lamb for a household.",

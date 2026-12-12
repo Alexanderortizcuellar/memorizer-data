@@ -1,6 +1,14 @@
 {
   "book": "Ephesians",
   "chapter": 5,
+  "headings": {
+    "1": [
+      "Walk in Love"
+    ],
+    "22": [
+      "Wives and Husbands"
+    ]
+  },
   "1": "Therefore be imitators of God, as beloved children.",
   "2": "And walk in love, as Christ loved us and gave himself up for us, a fragrant offering and sacrifice to God.",
   "3": "But sexual immorality and all impurity or covetousness must not even be named among you, as is proper among saints.",

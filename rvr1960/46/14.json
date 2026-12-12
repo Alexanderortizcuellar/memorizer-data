@@ -1,6 +1,11 @@
 {
   "book": "1 Corintios",
   "chapter": 14,
+  "headings": {
+    "1": [
+      "El hablar en lenguas"
+    ]
+  },
   "1": "Seguid el amor; y procurad los dones espirituales, pero sobre todo que profetic\u00e9is.",
   "2": "Porque el que habla en lenguas no habla a los hombres, sino a Dios; pues nadie le entiende, aunque por el Esp\u00edritu habla misterios.",
   "3": "Pero el que profetiza habla a los hombres para edificaci\u00f3n, exhortaci\u00f3n y consolaci\u00f3n.",

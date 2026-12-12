@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 20,
+  "headings": {
+    "1": [
+      "Oraci\u00f3n pidiendo la victoria"
+    ]
+  },
   "1": "/nJehov\u00e1 te oiga en el d\u00eda de conflicto; /nEl nombre del Dios de Jacob te defienda.",
   "2": "/nTe env\u00ede ayuda desde el santuario, /nY desde Sion te sostenga.",
   "3": "/nHaga memoria de todas tus ofrendas, /nY acepte tu holocausto. Selah",

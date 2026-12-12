@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 52,
+  "headings": {
+    "1": [
+      "Futilidad de la jactancia del malo"
+    ]
+  },
   "1": "/n\u00bfPor qu\u00e9 te jactas de maldad, oh poderoso? /nLa misericordia de Dios es continua.",
   "2": "/nAgravios maquina tu lengua; /nComo navaja afilada hace enga\u00f1o.",
   "3": "/nAmaste el mal m\u00e1s que el bien, /nLa mentira m\u00e1s que la verdad. Selah",

@@ -1,6 +1,14 @@
 {
   "book": "Isa\u00edas",
   "chapter": 32,
+  "headings": {
+    "1": [
+      "El Rey justo"
+    ],
+    "9": [
+      "Advertencia a las mujeres de Jerusal\u00e9n"
+    ]
+  },
   "1": "He aqu\u00ed que para justicia reinar\u00e1 un rey, y pr\u00edncipes presidir\u00e1n en juicio.",
   "2": "Y ser\u00e1 aquel var\u00f3n como escondedero contra el viento, y como refugio contra el turbi\u00f3n; como arroyos de aguas en tierra de sequedad, como sombra de gran pe\u00f1asco en tierra calurosa.",
   "3": "No se ofuscar\u00e1n entonces los ojos de los que ven, y los o\u00eddos de los oyentes oir\u00e1n atentos.",

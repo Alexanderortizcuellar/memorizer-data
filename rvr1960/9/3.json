@@ -1,6 +1,11 @@
 {
   "book": "1 Samuel",
   "chapter": 3,
+  "headings": {
+    "1": [
+      "Jehov\u00e1 llama a Samuel"
+    ]
+  },
   "1": "El joven Samuel ministraba a Jehov\u00e1 en presencia de El\u00ed; y la palabra de Jehov\u00e1 escaseaba en aquellos d\u00edas; no hab\u00eda visi\u00f3n con frecuencia.",
   "2": "Y aconteci\u00f3 un d\u00eda, que estando El\u00ed acostado en su aposento, cuando sus ojos comenzaban a oscurecerse de modo que no pod\u00eda ver,",
   "3": "Samuel estaba durmiendo en el templo de Jehov\u00e1, donde estaba el arca de Dios; y antes que la l\u00e1mpara de Dios fuese apagada,",

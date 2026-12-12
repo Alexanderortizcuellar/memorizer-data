@@ -1,6 +1,23 @@
 {
   "book": "Luke",
   "chapter": 2,
+  "headings": {
+    "1": [
+      "The Birth of Jesus Christ"
+    ],
+    "8": [
+      "The Shepherds and the Angels"
+    ],
+    "22": [
+      "Jesus Presented at the Temple"
+    ],
+    "39": [
+      "The Return to Nazareth"
+    ],
+    "41": [
+      "The Boy Jesus in the Temple"
+    ]
+  },
   "1": "In those days a decree went out from Caesar Augustus that all the world should be registered.",
   "2": "This was the first registration when Quirinius was governor of Syria.",
   "3": "And all went to be registered, each to his own town.",

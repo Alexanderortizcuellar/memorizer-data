@@ -1,6 +1,11 @@
 {
   "book": "Cantares",
   "chapter": 6,
+  "headings": {
+    "1": [
+      "Mutuo encanto del esposo y de la esposa"
+    ]
+  },
   "1": "/n\u00bfA d\u00f3nde se ha ido tu amado, oh la m\u00e1s hermosa de todas las mujeres? /n\u00bfA d\u00f3nde se apart\u00f3 tu amado, /nY lo buscaremos contigo?",
   "2": "/nMi amado descendi\u00f3 a su huerto, a las eras de las especias, /nPara apacentar en los huertos, y para recoger los lirios.",
   "3": "/nYo soy de mi amado, y mi amado es m\u00edo; /nEl apacienta entre los lirios.",

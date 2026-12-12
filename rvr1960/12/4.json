@@ -1,6 +1,17 @@
 {
   "book": "2 Reyes",
   "chapter": 4,
+  "headings": {
+    "1": [
+      "El aceite de la viuda"
+    ],
+    "8": [
+      "Eliseo y la sunamita"
+    ],
+    "38": [
+      "Milagros en beneficio de los profetas"
+    ]
+  },
   "1": "Una mujer, de las mujeres de los hijos de los profetas, clam\u00f3 a Eliseo, diciendo: Tu siervo mi marido ha muerto; y t\u00fa sabes que tu siervo era temeroso de Jehov\u00e1; y ha venido el acreedor para tomarse dos hijos m\u00edos por siervos.",
   "2": "Y Eliseo le dijo: \u00bfQu\u00e9 te har\u00e9 yo? Decl\u00e1rame qu\u00e9 tienes en casa. Y ella dijo: Tu sierva ninguna cosa tiene en casa, sino una vasija de aceite.",
   "3": "El le dijo: Ve y pide para ti vasijas prestadas de todos tus vecinos, vasijas vac\u00edas, no pocas.",

@@ -1,6 +1,14 @@
 {
   "book": "James",
   "chapter": 3,
+  "headings": {
+    "1": [
+      "Taming the Tongue"
+    ],
+    "13": [
+      "Wisdom from Above"
+    ]
+  },
   "1": "Not many of you should become teachers, my brothers, for you know that we who teach will be judged with greater strictness.",
   "2": "For we all stumble in many ways. And if anyone does not stumble in what he says, he is a perfect man, able also to bridle his whole body.",
   "3": "If we put bits into the mouths of horses so that they obey us, we guide their whole bodies as well.",

@@ -1,6 +1,11 @@
 {
   "book": "Daniel",
   "chapter": 1,
+  "headings": {
+    "1": [
+      "Daniel y sus compa\u00f1eros en Babilonia"
+    ]
+  },
   "1": "En el a\u00f1o tercero del reinado de Joacim rey de Jud\u00e1, vino Nabucodonosor rey de Babilonia a Jerusal\u00e9n, y la siti\u00f3.",
   "2": "Y el Se\u00f1or entreg\u00f3 en sus manos a Joacim rey de Jud\u00e1, y parte de los utensilios de la casa de Dios; y los trajo a tierra de Sinar, a la casa de su dios, y coloc\u00f3 los utensilios en la casa del tesoro de su dios.",
   "3": "Y dijo el rey a Aspenaz, jefe de sus eunucos, que trajese de los hijos de Israel, del linaje real de los pr\u00edncipes,",

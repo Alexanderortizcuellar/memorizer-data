@@ -1,6 +1,29 @@
 {
   "book": "S. Lucas",
   "chapter": 4,
+  "headings": {
+    "1": [
+      "Tentaci\u00f3n de Jes\u00fas"
+    ],
+    "14": [
+      "Jes\u00fas principia su ministerio"
+    ],
+    "16": [
+      "Jes\u00fas en Nazaret"
+    ],
+    "31": [
+      "Un hombre que ten\u00eda un esp\u00edritu inmundo"
+    ],
+    "38": [
+      "Jes\u00fas sana a la suegra de Pedro"
+    ],
+    "40": [
+      "Muchos sanados al ponerse el sol"
+    ],
+    "42": [
+      "Jes\u00fas recorre Galilea predicando"
+    ]
+  },
   "1": "Jes\u00fas, lleno del Esp\u00edritu Santo, volvi\u00f3 del Jord\u00e1n, y fue llevado por el Esp\u00edritu al desierto",
   "2": "por cuarenta d\u00edas, y era tentado por el diablo. Y no comi\u00f3 nada en aquellos d\u00edas, pasados los cuales, tuvo hambre.",
   "3": "Entonces el diablo le dijo: Si eres Hijo de Dios, d\u00ed a esta piedra que se convierta en pan.",

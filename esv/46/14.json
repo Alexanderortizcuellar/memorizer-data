@@ -1,6 +1,14 @@
 {
   "book": "1 Corinthians",
   "chapter": 14,
+  "headings": {
+    "1": [
+      "Prophecy and Tongues"
+    ],
+    "26": [
+      "Orderly Worship"
+    ]
+  },
   "1": "Pursue love, and earnestly desire the spiritual gifts, especially that you may prophesy.",
   "2": "For one who speaks in a tongue speaks not to men but to God; for no one understands him, but he utters mysteries in the Spirit.",
   "3": "On the other hand, the one who prophesies speaks to people for their upbuilding and encouragement and consolation.",

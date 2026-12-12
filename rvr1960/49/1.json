@@ -1,6 +1,17 @@
 {
   "book": "Efesios",
   "chapter": 1,
+  "headings": {
+    "1": [
+      "Salutaci\u00f3n"
+    ],
+    "3": [
+      "Bendiciones espirituales en Cristo"
+    ],
+    "15": [
+      "El esp\u00edritu de sabidur\u00eda y de revelaci\u00f3n"
+    ]
+  },
   "1": "Pablo, ap\u00f3stol de Jesucristo por la voluntad de Dios, a los santos y fieles en Cristo Jes\u00fas que est\u00e1n en Efeso:",
   "2": "Gracia y paz a vosotros, de Dios nuestro Padre y del Se\u00f1or Jesucristo.",
   "3": "Bendito sea el Dios y Padre de nuestro Se\u00f1or Jesucristo, que nos bendijo con toda bendici\u00f3n espiritual en los lugares celestiales en Cristo,",

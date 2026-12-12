@@ -1,6 +1,29 @@
 {
   "book": "2 Kings",
   "chapter": 15,
+  "headings": {
+    "1": [
+      "Azariah Reigns in Judah"
+    ],
+    "8": [
+      "Zechariah Reigns in Israel"
+    ],
+    "13": [
+      "Shallum Reigns in Israel"
+    ],
+    "17": [
+      "Menahem Reigns in Israel"
+    ],
+    "23": [
+      "Pekahiah Reigns in Israel"
+    ],
+    "27": [
+      "Pekah Reigns in Israel"
+    ],
+    "32": [
+      "Jotham Reigns in Judah"
+    ]
+  },
   "1": "In the twenty seventh year of Jeroboam king of Israel, Azariah the son of Amaziah, king of Judah, began to reign.",
   "2": "He was sixteen years old when he began to reign, and he reigned fifty two years in Jerusalem. His mother\u2019s name was Jecoliah of Jerusalem.",
   "3": "And he did what was right in the eyes of the Lord, according to all that his father Amaziah had done.",

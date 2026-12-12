@@ -1,6 +1,11 @@
 {
   "book": "1 Samuel",
   "chapter": 23,
+  "headings": {
+    "1": [
+      "David en el desierto"
+    ]
+  },
   "1": "Dieron aviso a David, diciendo: He aqu\u00ed que los filisteos combaten a Keila, y roban las eras.",
   "2": "Y David consult\u00f3 a Jehov\u00e1, diciendo: \u00bfIr\u00e9 a atacar a estos filisteos? Y Jehov\u00e1 respondi\u00f3 a David: Ve, ataca a los filisteos, y libra a Keila.",
   "3": "Pero los que estaban con David le dijeron: He aqu\u00ed que nosotros aqu\u00ed en Jud\u00e1 estamos con miedo; \u00bfcu\u00e1nto m\u00e1s si fu\u00e9remos a Keila contra el ej\u00e9rcito de los filisteos?",

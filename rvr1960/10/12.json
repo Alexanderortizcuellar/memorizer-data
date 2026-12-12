@@ -1,6 +1,14 @@
 {
   "book": "2 Samuel",
   "chapter": 12,
+  "headings": {
+    "1": [
+      "Nat\u00e1n amonesta a David"
+    ],
+    "26": [
+      "David captura Rab\u00e1"
+    ]
+  },
   "1": "Jehov\u00e1 envi\u00f3 a Nat\u00e1n a David; y viniendo a \u00e9l, le dijo: Hab\u00eda dos hombres en una ciudad, el uno rico, y el otro pobre.",
   "2": "El rico ten\u00eda numerosas ovejas y vacas;",
   "3": "pero el pobre no ten\u00eda m\u00e1s que una sola corderita, que \u00e9l hab\u00eda comprado y criado, y que hab\u00eda crecido con \u00e9l y con sus hijos juntamente, comiendo de su bocado y bebiendo de su vaso, y durmiendo en su seno; y la ten\u00eda como a una hija.",

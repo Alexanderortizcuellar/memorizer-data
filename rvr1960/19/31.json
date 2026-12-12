@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 31,
+  "headings": {
+    "1": [
+      "Declaraci\u00f3n de confianza"
+    ]
+  },
   "1": "/nEn ti, oh Jehov\u00e1, he confiado; no sea yo confundido jam\u00e1s; /nL\u00edbrame en tu justicia.",
   "2": "/nInclina a m\u00ed tu o\u00eddo, l\u00edbrame pronto; /nS\u00e9 t\u00fa mi roca fuerte, y fortaleza para salvarme.",
   "3": "/nPorque t\u00fa eres mi roca y mi castillo; /nPor tu nombre me guiar\u00e1s y me encaminar\u00e1s.",

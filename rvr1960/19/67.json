@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 67,
+  "headings": {
+    "1": [
+      "Exhortaci\u00f3n a las naciones, para que alaben a Dios"
+    ]
+  },
   "1": "/nDios tenga misericordia de nosotros, y nos bendiga; /nHaga resplandecer su rostro sobre nosotros; Selah",
   "2": "/nPara que sea conocido en la tierra tu camino, /nEn todas las naciones tu salvaci\u00f3n.",
   "3": "/nTe alaben los pueblos, oh Dios; /nTodos los pueblos te alaben.",

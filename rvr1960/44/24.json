@@ -1,6 +1,11 @@
 {
   "book": "Hechos",
   "chapter": 24,
+  "headings": {
+    "1": [
+      "Defensa de Pablo ante F\u00e9lix"
+    ]
+  },
   "1": "Cinco d\u00edas despu\u00e9s, descendi\u00f3 el sumo sacerdote Anan\u00edas con algunos de los ancianos y un cierto orador llamado T\u00e9rtulo, y comparecieron ante el gobernador contra Pablo.",
   "2": "Y cuando \u00e9ste fue llamado, T\u00e9rtulo comenz\u00f3 a acusarle, diciendo: Como debido a ti gozamos de gran paz, y muchas cosas son bien gobernadas en el pueblo por tu prudencia,",
   "3": "oh excelent\u00edsimo F\u00e9lix, lo recibimos en todo tiempo y en todo lugar con toda gratitud.",

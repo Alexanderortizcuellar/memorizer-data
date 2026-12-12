@@ -1,6 +1,20 @@
 {
   "book": "Colossians",
   "chapter": 1,
+  "headings": {
+    "1": [
+      "Greeting"
+    ],
+    "3": [
+      "Thanksgiving and Prayer"
+    ],
+    "15": [
+      "The Preeminence of Christ"
+    ],
+    "24": [
+      "Paul's Ministry to the Church"
+    ]
+  },
   "1": "Paul, an apostle of Christ Jesus by the will of God, and Timothy our brother,",
   "2": "To the saints and faithful brothers in Christ at Colossae : Grace to you and peace from God our Father.",
   "3": "We always thank God, the Father of our Lord Jesus Christ, when we pray for you,",

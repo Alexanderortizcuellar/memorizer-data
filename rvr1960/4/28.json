@@ -1,6 +1,17 @@
 {
   "book": "N\u00fameros",
   "chapter": 28,
+  "headings": {
+    "1": [
+      "Las ofrendas diarias"
+    ],
+    "9": [
+      "Ofrendas mensuales y del d\u00eda de reposo"
+    ],
+    "16": [
+      "Ofrendas de las fiestas solemnes"
+    ]
+  },
   "1": "Habl\u00f3 Jehov\u00e1 a Mois\u00e9s, diciendo:",
   "2": "Manda a los hijos de Israel, y diles: Mi ofrenda, mi pan con mis ofrendas encendidas en olor grato a m\u00ed, guardar\u00e9is, ofreci\u00e9ndomelo a su tiempo.",
   "3": "Y les dir\u00e1s: Esta es la ofrenda encendida que ofrecer\u00e9is a Jehov\u00e1: dos corderos sin tacha de un a\u00f1o, cada d\u00eda, ser\u00e1 el holocausto continuo.",

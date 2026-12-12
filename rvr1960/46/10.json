@@ -1,6 +1,14 @@
 {
   "book": "1 Corintios",
   "chapter": 10,
+  "headings": {
+    "1": [
+      "Amonestaciones contra la idolatr\u00eda"
+    ],
+    "23": [
+      "Haced todo para la gloria de Dios"
+    ]
+  },
   "1": "Porque no quiero, hermanos, que ignor\u00e9is que nuestros padres todos estuvieron bajo la nube, y todos pasaron el mar;",
   "2": "y todos en Mois\u00e9s fueron bautizados en la nube y en el mar,",
   "3": "y todos comieron el mismo alimento espiritual,",

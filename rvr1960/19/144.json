@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 144,
+  "headings": {
+    "1": [
+      "Oraci\u00f3n pidiendo socorro y prosperidad"
+    ]
+  },
   "1": "/nBendito sea Jehov\u00e1, mi roca, /nQuien adiestra mis manos para la batalla, /nY mis dedos para la guerra;",
   "2": "/nMisericordia m\u00eda y mi castillo, /nFortaleza m\u00eda y mi libertador, /nEscudo m\u00edo, en quien he confiado; /nEl que sujeta a mi pueblo debajo de m\u00ed.",
   "3": "/nOh Jehov\u00e1, \u00bfqu\u00e9 es el hombre, para que en \u00e9l pienses, /nO el hijo de hombre, para que lo estimes?",

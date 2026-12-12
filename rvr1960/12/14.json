@@ -1,6 +1,14 @@
 {
   "book": "2 Reyes",
   "chapter": 14,
+  "headings": {
+    "1": [
+      "Reinado de Amas\u00edas"
+    ],
+    "23": [
+      "Reinado de Jeroboam II"
+    ]
+  },
   "1": "En el a\u00f1o segundo de Jo\u00e1s hijo de Joacaz rey de Israel, comenz\u00f3 a reinar Amas\u00edas hijo de Jo\u00e1s rey de Jud\u00e1.",
   "2": "Cuando comenz\u00f3 a reinar era de veinticinco a\u00f1os, y veintinueve a\u00f1os rein\u00f3 en Jerusal\u00e9n; el nombre de su madre fue Joad\u00e1n, de Jerusal\u00e9n.",
   "3": "Y \u00e9l hizo lo recto ante los ojos de Jehov\u00e1, aunque no como David su padre; hizo conforme a todas las cosas que hab\u00eda hecho Jo\u00e1s su padre.",

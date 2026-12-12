@@ -1,6 +1,14 @@
 {
   "book": "Cantares",
   "chapter": 5,
+  "headings": {
+    "2": [
+      "El tormento de la separaci\u00f3n"
+    ],
+    "9": [
+      "La esposa alaba al esposo"
+    ]
+  },
   "1": "/nYo vine a mi huerto, oh hermana, esposa m\u00eda; /nHe recogido mi mirra y mis aromas; /nHe comido mi panal y mi miel, /nMi vino y mi leche he bebido. /nComed, amigos; bebed en abundancia, oh amados.",
   "2": "/nYo dorm\u00eda, pero mi coraz\u00f3n velaba. /nEs la voz de mi amado que llama: /nAbreme, hermana m\u00eda, amiga m\u00eda, paloma m\u00eda, perfecta m\u00eda, /nPorque mi cabeza est\u00e1 llena de roc\u00edo, /nMis cabellos de las gotas de la noche.",
   "3": "/nMe he desnudado de mi ropa; \u00bfc\u00f3mo me he de vestir? /nHe lavado mis pies; \u00bfc\u00f3mo los he de ensuciar?",

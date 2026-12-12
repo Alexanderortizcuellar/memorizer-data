@@ -1,6 +1,17 @@
 {
   "book": "Apocalipsis",
   "chapter": 19,
+  "headings": {
+    "1": [
+      "Alabanzas en el cielo"
+    ],
+    "9": [
+      "La cena de las bodas del Cordero"
+    ],
+    "11": [
+      "El jinete del caballo blanco"
+    ]
+  },
   "1": "Despu\u00e9s de esto o\u00ed una gran voz de gran multitud en el cielo, que dec\u00eda: \u00a1Aleluya! Salvaci\u00f3n y honra y gloria y poder son del Se\u00f1or Dios nuestro;",
   "2": "porque sus juicios son verdaderos y justos; pues ha juzgado a la gran ramera que ha corrompido a la tierra con su fornicaci\u00f3n, y ha vengado la sangre de sus siervos de la mano de ella.",
   "3": "Otra vez dijeron: \u00a1Aleluya! Y el humo de ella sube por los siglos de los siglos.",

@@ -1,6 +1,23 @@
 {
   "book": "S. Lucas",
   "chapter": 23,
+  "headings": {
+    "1": [
+      "Jes\u00fas ante Pilato"
+    ],
+    "6": [
+      "Jes\u00fas ante Herodes"
+    ],
+    "13": [
+      "Jes\u00fas sentenciado a muerte"
+    ],
+    "26": [
+      "Crucifixi\u00f3n y muerte de Jes\u00fas"
+    ],
+    "50": [
+      "Jes\u00fas es sepultado"
+    ]
+  },
   "1": "Levant\u00e1ndose entonces toda la muchedumbre de ellos, llevaron a Jes\u00fas a Pilato.",
   "2": "Y comenzaron a acusarle, diciendo: A \u00e9ste hemos hallado que pervierte a la naci\u00f3n, y que prohibe dar tributo a C\u00e9sar, diciendo que \u00e9l mismo es el Cristo, un rey.",
   "3": "Entonces Pilato le pregunt\u00f3, diciendo: \u00bfEres t\u00fa el Rey de los jud\u00edos? Y respondi\u00e9ndole \u00e9l, dijo: T\u00fa lo dices.",

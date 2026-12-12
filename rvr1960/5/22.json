@@ -1,6 +1,11 @@
 {
   "book": "Deuteronomio",
   "chapter": 22,
+  "headings": {
+    "13": [
+      "Leyes sobre la castidad"
+    ]
+  },
   "1": "Si vieres extraviado el buey de tu hermano, o su cordero, no le negar\u00e1s tu ayuda; lo volver\u00e1s a tu hermano.",
   "2": "Y si tu hermano no fuere tu vecino, o no lo conocieres, lo recoger\u00e1s en tu casa, y estar\u00e1 contigo hasta que tu hermano lo busque, y se lo devolver\u00e1s.",
   "3": "As\u00ed har\u00e1s con su asno, as\u00ed har\u00e1s tambi\u00e9n con su vestido, y lo mismo har\u00e1s con toda cosa de tu hermano que se le perdiere y t\u00fa la hallares; no podr\u00e1s negarle tu ayuda.",

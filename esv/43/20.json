@@ -1,6 +1,23 @@
 {
   "book": "John",
   "chapter": 20,
+  "headings": {
+    "1": [
+      "The Resurrection"
+    ],
+    "11": [
+      "Jesus Appears to Mary Magdalene"
+    ],
+    "19": [
+      "Jesus Appears to the Disciples"
+    ],
+    "24": [
+      "Jesus and Thomas"
+    ],
+    "30": [
+      "The Purpose of This Book"
+    ]
+  },
   "1": "Now on the first day of the week Mary Magdalene came to the tomb early, while it was still dark, and saw that the stone had been taken away from the tomb.",
   "2": "So she ran and went to Simon Peter and the other disciple, the one whom Jesus loved, and said to them, They have taken the Lord out of the tomb, and we do not know where they have laid him.",
   "3": "So Peter went out with the other disciple, and they were going toward the tomb.",

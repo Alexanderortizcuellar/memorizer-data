@@ -1,6 +1,14 @@
 {
   "book": "Genesis",
   "chapter": 29,
+  "headings": {
+    "1": [
+      "Jacob Marries Leah and Rachel"
+    ],
+    "31": [
+      "Jacob's Children"
+    ]
+  },
   "1": "Then Jacob went on his journey and came to the land of the people of the east.",
   "2": "As he looked, he saw a well in the field, and behold, three flocks of sheep lying beside it, for out of that well the flocks were watered. The stone on the well\u2019s mouth was large,",
   "3": "and when all the flocks were gathered there, the shepherds would roll the stone from the mouth of the well and water the sheep, and put the stone back in its place over the mouth of the well.",

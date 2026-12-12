@@ -1,6 +1,11 @@
 {
   "book": "2 Reyes",
   "chapter": 12,
+  "headings": {
+    "1": [
+      "Reinado de Jo\u00e1s de Jud\u00e1"
+    ]
+  },
   "1": "En el s\u00e9ptimo a\u00f1o de Jeh\u00fa comenz\u00f3 a reinar Jo\u00e1s, y rein\u00f3 cuarenta a\u00f1os en Jerusal\u00e9n. El nombre de su madre fue Sibia, de Beerseba.",
   "2": "Y Jo\u00e1s hizo lo recto ante los ojos de Jehov\u00e1 todo el tiempo que le dirigi\u00f3 el sacerdote Joiada.",
   "3": "Con todo eso, los lugares altos no se quitaron, porque el pueblo a\u00fan sacrificaba y quemaba incienso en los lugares altos.",

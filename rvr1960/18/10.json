@@ -1,6 +1,11 @@
 {
   "book": "Job",
   "chapter": 10,
+  "headings": {
+    "1": [
+      "Job lamenta su condici\u00f3n"
+    ]
+  },
   "1": "Est\u00e1 mi alma hastiada de mi vida; /nDar\u00e9 libre curso a mi queja, /nHablar\u00e9 con amargura de mi alma.",
   "2": "Dir\u00e9 a Dios: No me condenes; /nHazme entender por qu\u00e9 contiendes conmigo.",
   "3": "\u00bfTe parece bien que oprimas, /nQue deseches la obra de tus manos, /nY que favorezcas los designios de los imp\u00edos?",

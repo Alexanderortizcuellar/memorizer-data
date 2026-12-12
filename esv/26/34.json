@@ -1,6 +1,17 @@
 {
   "book": "Ezekiel",
   "chapter": 34,
+  "headings": {
+    "1": [
+      "Prophecy Against the Shepherds of Israel"
+    ],
+    "11": [
+      "The Lord GOD Will Seek Them Out"
+    ],
+    "25": [
+      "The LORD's Covenant of Peace"
+    ]
+  },
   "1": "The word of the Lord came to me:",
   "2": "Son of man, prophesy against the shepherds of Israel; prophesy, and say to them, even to the shepherds, Thus says the Lord God : Ah, shepherds of Israel who have been feeding yourselves! Should not shepherds feed the sheep?",
   "3": "You eat the fat, you clothe yourselves with the wool, you slaughter the fat ones, but you do not feed the sheep.",

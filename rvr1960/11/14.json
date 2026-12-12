@@ -1,6 +1,14 @@
 {
   "book": "1 Reyes",
   "chapter": 14,
+  "headings": {
+    "1": [
+      "Profec\u00eda de Ah\u00edas contra Jeroboam"
+    ],
+    "21": [
+      "Reinado de Roboam"
+    ]
+  },
   "1": "En aquel tiempo Ab\u00edas hijo de Jeroboam cay\u00f3 enfermo.",
   "2": "Y dijo Jeroboam a su mujer: Lev\u00e1ntate ahora y disfr\u00e1zate, para que no te conozcan que eres la mujer de Jeroboam, y ve a Silo; porque all\u00e1 est\u00e1 el profeta Ah\u00edas, el que me dijo que yo hab\u00eda de ser rey sobre este pueblo.",
   "3": "Y toma en tu mano diez panes, y tortas, y una vasija de miel, y ve a \u00e9l, para que te declare lo que ha de ser de este ni\u00f1o.",

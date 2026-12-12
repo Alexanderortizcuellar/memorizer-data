@@ -1,6 +1,20 @@
 {
   "book": "S. Marcos",
   "chapter": 15,
+  "headings": {
+    "1": [
+      "Jes\u00fas ante Pilato"
+    ],
+    "6": [
+      "Jes\u00fas sentenciado a muerte"
+    ],
+    "21": [
+      "Crucifixi\u00f3n y muerte de Jes\u00fas"
+    ],
+    "42": [
+      "Jes\u00fas es sepultado"
+    ]
+  },
   "1": "Muy de ma\u00f1ana, habiendo tenido consejo los principales sacerdotes con los ancianos, con los escribas y con todo el concilio, llevaron a Jes\u00fas atado, y le entregaron a Pilato.",
   "2": "Pilato le pregunt\u00f3: \u00bfEres t\u00fa el Rey de los jud\u00edos? Respondiendo \u00e9l, le dijo: T\u00fa lo dices.",
   "3": "Y los principales sacerdotes le acusaban mucho.",

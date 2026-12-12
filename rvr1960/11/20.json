@@ -1,6 +1,11 @@
 {
   "book": "1 Reyes",
   "chapter": 20,
+  "headings": {
+    "1": [
+      "Acab derrota a los sirios"
+    ]
+  },
   "1": "Entonces Ben-adad rey de Siria junt\u00f3 a todo su ej\u00e9rcito, y con \u00e9l a treinta y dos reyes, con caballos y carros; y subi\u00f3 y siti\u00f3 a Samaria, y la combati\u00f3.",
   "2": "Y envi\u00f3 mensajeros a la ciudad a Acab rey de Israel, diciendo:",
   "3": "As\u00ed ha dicho Ben-adad: Tu plata y tu oro son m\u00edos, y tus mujeres y tus hijos hermosos son m\u00edos.",

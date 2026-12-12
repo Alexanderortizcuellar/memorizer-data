@@ -1,6 +1,11 @@
 {
   "book": "1 Corintios",
   "chapter": 5,
+  "headings": {
+    "1": [
+      "Un caso de inmoralidad juzgado"
+    ]
+  },
   "1": "De cierto se oye que hay entre vosotros fornicaci\u00f3n, y tal fornicaci\u00f3n cual ni aun se nombra entre los gentiles; tanto que alguno tiene la mujer de su padre.",
   "2": "Y vosotros est\u00e1is envanecidos. \u00bfNo debierais m\u00e1s bien haberos lamentado, para que fuese quitado de en medio de vosotros el que cometi\u00f3 tal acci\u00f3n?",
   "3": "Ciertamente yo, como ausente en cuerpo, pero presente en esp\u00edritu, ya como presente he juzgado al que tal cosa ha hecho.",

@@ -1,6 +1,11 @@
 {
   "book": "2 Corinthians",
   "chapter": 6,
+  "headings": {
+    "14": [
+      "The Temple of the Living God"
+    ]
+  },
   "1": "Working together with him, then, we appeal to you not to receive the grace of God in vain.",
   "2": "For he says, In a favorable time I listened to you, and in a day of salvation I have helped you. Behold, now is the favorable time; behold, now is the day of salvation.",
   "3": "We put no obstacle in anyone\u2019s way, so that no fault may be found with our ministry,",

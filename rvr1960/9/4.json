@@ -1,6 +1,11 @@
 {
   "book": "1 Samuel",
   "chapter": 4,
+  "headings": {
+    "1": [
+      "Los filisteos capturan el arca"
+    ]
+  },
   "1": "Y Samuel habl\u00f3 a todo Israel. Por aquel tiempo sali\u00f3 Israel a encontrar en batalla a los filisteos, y acamp\u00f3 junto a Eben- ezer, y los filisteos acamparon en Afec.",
   "2": "Y los filisteos presentaron la batalla a Israel; y trab\u00e1ndose el combate, Israel fue vencido delante de los filisteos, los cuales hirieron en la batalla en el campo como a cuatro mil hombres.",
   "3": "Cuando volvi\u00f3 el pueblo al campamento, los ancianos de Israel dijeron: \u00bfPor qu\u00e9 nos ha herido hoy Jehov\u00e1 delante de los filisteos? Traigamos a nosotros de Silo el arca del pacto de Jehov\u00e1, para que viniendo entre nosotros nos salve de la mano de nuestros enemigos.",

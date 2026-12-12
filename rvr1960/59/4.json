@@ -1,6 +1,17 @@
 {
   "book": "Santiago",
   "chapter": 4,
+  "headings": {
+    "1": [
+      "La amistad con el mundo"
+    ],
+    "11": [
+      "Juzgando al hermano"
+    ],
+    "13": [
+      "No os glori\u00e9is del d\u00eda de ma\u00f1ana"
+    ]
+  },
   "1": "\u00bfDe d\u00f3nde vienen las guerras y los pleitos entre vosotros? \u00bfNo es de vuestras pasiones, las cuales combaten en vuestros miembros?",
   "2": "Codici\u00e1is, y no ten\u00e9is; mat\u00e1is y ard\u00e9is de envidia, y no pod\u00e9is alcanzar; combat\u00eds y luch\u00e1is, pero no ten\u00e9is lo que dese\u00e1is, porque no ped\u00eds.",
   "3": "Ped\u00eds, y no recib\u00eds, porque ped\u00eds mal, para gastar en vuestros deleites.",

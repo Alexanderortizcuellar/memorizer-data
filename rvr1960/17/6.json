@@ -1,6 +1,11 @@
 {
   "book": "Ester",
   "chapter": 6,
+  "headings": {
+    "1": [
+      "Am\u00e1n se ve obligado a honrar a Mardoqueo"
+    ]
+  },
   "1": "Aquella misma noche se le fue el sue\u00f1o al rey, y dijo que le trajesen el libro de las memorias y cr\u00f3nicas, y que las leyeran en su presencia.",
   "2": "Entonces hallaron escrito que Mardoqueo hab\u00eda denunciado el complot de Bigt\u00e1n y de Teres, dos eunucos del rey, de la guardia de la puerta, que hab\u00edan procurado poner mano en el rey Asuero.",
   "3": "Y dijo el rey: \u00bfQu\u00e9 honra o qu\u00e9 distinci\u00f3n se hizo a Mardoqueo por esto? Y respondieron los servidores del rey, sus oficiales: Nada se ha hecho con \u00e9l.",

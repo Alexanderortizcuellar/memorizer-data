@@ -1,6 +1,17 @@
 {
   "book": "1 Reyes",
   "chapter": 10,
+  "headings": {
+    "1": [
+      "La reina de Sab\u00e1 visita a Salom\u00f3n"
+    ],
+    "14": [
+      "Riquezas y fama de Salom\u00f3n"
+    ],
+    "26": [
+      "Salom\u00f3n comercia en caballos y en carros"
+    ]
+  },
   "1": "Oyendo la reina de Sab\u00e1 la fama que Salom\u00f3n hab\u00eda alcanzado por el nombre de Jehov\u00e1, vino a probarle con preguntas dif\u00edciles.",
   "2": "Y vino a Jerusal\u00e9n con un s\u00e9quito muy grande, con camellos cargados de especias, y oro en gran abundancia, y piedras preciosas; y cuando vino a Salom\u00f3n, le expuso todo lo que en su coraz\u00f3n ten\u00eda.",
   "3": "Y Salom\u00f3n le contest\u00f3 todas sus preguntas, y nada hubo que el rey no le contestase.",

@@ -1,6 +1,14 @@
 {
   "book": "Eclesiast\u00e9s",
   "chapter": 3,
+  "headings": {
+    "1": [
+      "Todo tiene su tiempo"
+    ],
+    "16": [
+      "Injusticias de la vida"
+    ]
+  },
   "1": "Todo tiene su tiempo, y todo lo que se quiere debajo del cielo tiene su hora.",
   "2": "Tiempo de nacer, y tiempo de morir; tiempo de plantar, y tiempo de arrancar lo plantado;",
   "3": "tiempo de matar, y tiempo de curar; tiempo de destruir, y tiempo de edificar;",

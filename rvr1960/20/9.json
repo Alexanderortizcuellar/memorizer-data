@@ -1,6 +1,11 @@
 {
   "book": "Proverbios",
   "chapter": 9,
+  "headings": {
+    "1": [
+      "La Sabidur\u00eda y la mujer insensata"
+    ]
+  },
   "1": "/nLa sabidur\u00eda edific\u00f3 su casa, /nLabr\u00f3 sus siete columnas.",
   "2": "/nMat\u00f3 sus v\u00edctimas, mezcl\u00f3 su vino, /nY puso su mesa.",
   "3": "/nEnvi\u00f3 sus criadas; /nSobre lo m\u00e1s alto de la ciudad clam\u00f3.",

@@ -1,6 +1,11 @@
 {
   "book": "Daniel",
   "chapter": 5,
+  "headings": {
+    "1": [
+      "La escritura en la pared"
+    ]
+  },
   "1": "El rey Belsasar hizo un gran banquete a mil de sus pr\u00edncipes, y en presencia de los mil beb\u00eda vino.",
   "2": "Belsasar, con el gusto del vino, mand\u00f3 que trajesen los vasos de oro y de plata que Nabucodonosor su padre hab\u00eda tra\u00eddo del templo de Jerusal\u00e9n, para que bebiesen en ellos el rey y sus grandes, sus mujeres y sus concubinas.",
   "3": "Entonces fueron tra\u00eddos los vasos de oro que hab\u00edan tra\u00eddo del templo de la casa de Dios que estaba en Jerusal\u00e9n, y bebieron en ellos el rey y sus pr\u00edncipes, sus mujeres y sus concubinas.",

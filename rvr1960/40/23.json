@@ -1,6 +1,14 @@
 {
   "book": "S. Mateo",
   "chapter": 23,
+  "headings": {
+    "1": [
+      "Jes\u00fas acusa a escribas y fariseos"
+    ],
+    "37": [
+      "Lamento de Jes\u00fas sobre Jerusal\u00e9n"
+    ]
+  },
   "1": "Entonces habl\u00f3 Jes\u00fas a la gente y a sus disc\u00edpulos, diciendo:",
   "2": "En la c\u00e1tedra de Mois\u00e9s se sientan los escribas y los fariseos.",
   "3": "As\u00ed que, todo lo que os digan que guard\u00e9is, guardadlo y hacedlo; mas no hag\u00e1is conforme a sus obras, porque dicen, y no hacen.",

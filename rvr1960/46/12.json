@@ -1,6 +1,11 @@
 {
   "book": "1 Corintios",
   "chapter": 12,
+  "headings": {
+    "1": [
+      "Dones espirituales"
+    ]
+  },
   "1": "No quiero, hermanos, que ignor\u00e9is acerca de los dones espirituales.",
   "2": "Sab\u00e9is que cuando erais gentiles, se os extraviaba llev\u00e1ndoos, como se os llevaba, a los \u00eddolos mudos.",
   "3": "Por tanto, os hago saber que nadie que hable por el Esp\u00edritu de Dios llama anatema a Jes\u00fas; y nadie puede llamar a Jes\u00fas Se\u00f1or, sino por el Esp\u00edritu Santo.",

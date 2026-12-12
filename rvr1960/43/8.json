@@ -1,6 +1,23 @@
 {
   "book": "S.Juan",
   "chapter": 8,
+  "headings": {
+    "12": [
+      "Jes\u00fas, la luz del mundo"
+    ],
+    "21": [
+      "A donde yo voy, vosotros no pod\u00e9is venir"
+    ],
+    "31": [
+      "La verdad os har\u00e1 libres"
+    ],
+    "39": [
+      "Sois de vuestro padre el diablo"
+    ],
+    "48": [
+      "La preexistencia de Cristo"
+    ]
+  },
   "1": "y Jes\u00fas se fue al monte de los Olivos.",
   "2": "Y por la ma\u00f1ana volvi\u00f3 al templo, y todo el pueblo vino a \u00e9l; y sentado \u00e9l, les ense\u00f1aba.",
   "3": "Entonces los escribas y los fariseos le trajeron una mujer sorprendida en adulterio; y poni\u00e9ndola en medio,",

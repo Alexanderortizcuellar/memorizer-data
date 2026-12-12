@@ -1,6 +1,26 @@
 {
   "book": "S.Juan",
   "chapter": 18,
+  "headings": {
+    "1": [
+      "Arresto de Jes\u00fas"
+    ],
+    "12": [
+      "Jes\u00fas ante el sumo sacerdote"
+    ],
+    "15": [
+      "Pedro en el patio de An\u00e1s"
+    ],
+    "19": [
+      "An\u00e1s interroga a Jes\u00fas"
+    ],
+    "25": [
+      "Pedro niega a Jes\u00fas"
+    ],
+    "28": [
+      "Jes\u00fas ante Pilato"
+    ]
+  },
   "1": "Habiendo dicho Jes\u00fas estas cosas, sali\u00f3 con sus disc\u00edpulos al otro lado del torrente de Cedr\u00f3n, donde hab\u00eda un huerto, en el cual entr\u00f3 con sus disc\u00edpulos.",
   "2": "Y tambi\u00e9n Judas, el que le entregaba, conoc\u00eda aquel lugar, porque muchas veces Jes\u00fas se hab\u00eda reunido all\u00ed con sus disc\u00edpulos.",
   "3": "Judas, pues, tomando una compa\u00f1\u00eda de soldados, y alguaciles de los principales sacerdotes y de los fariseos, fue all\u00ed con linternas y antorchas, y con armas.",

@@ -1,6 +1,29 @@
 {
   "book": "John",
   "chapter": 18,
+  "headings": {
+    "1": [
+      "Betrayal and Arrest of Jesus"
+    ],
+    "12": [
+      "Jesus Faces Annas and Caiaphas"
+    ],
+    "15": [
+      "Peter Denies Jesus"
+    ],
+    "19": [
+      "The High Priest Questions Jesus"
+    ],
+    "25": [
+      "Peter Denies Jesus Again"
+    ],
+    "28": [
+      "Jesus Before Pilate"
+    ],
+    "33": [
+      "My Kingdom Is Not of This World"
+    ]
+  },
   "1": "When Jesus had spoken these words, he went out with his disciples across the brook Kidron, where there was a garden, which he and his disciples entered.",
   "2": "Now Judas, who betrayed him, also knew the place, for Jesus often met there with his disciples.",
   "3": "So Judas, having procured a band of soldiers and some officers from the chief priests and the Pharisees, went there with lanterns and torches and weapons.",

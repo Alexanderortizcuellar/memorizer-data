@@ -1,6 +1,17 @@
 {
   "book": "\u00c9xodo",
   "chapter": 9,
+  "headings": {
+    "1": [
+      "La plaga en el ganado"
+    ],
+    "8": [
+      "La plaga de \u00falceras"
+    ],
+    "13": [
+      "La plaga de granizo"
+    ]
+  },
   "1": "Entonces Jehov\u00e1 dijo a Mois\u00e9s: Entra a la presencia de Fara\u00f3n, y dile: Jehov\u00e1, el Dios de los hebreos, dice as\u00ed: Deja ir a mi pueblo, para que me sirva.",
   "2": "Porque si no lo quieres dejar ir, y lo detienes a\u00fan,",
   "3": "he aqu\u00ed la mano de Jehov\u00e1 estar\u00e1 sobre tus ganados que est\u00e1n en el campo, caballos, asnos, camellos, vacas y ovejas, con plaga grav\u00edsima.",

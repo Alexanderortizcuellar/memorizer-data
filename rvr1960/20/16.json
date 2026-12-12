@@ -1,6 +1,11 @@
 {
   "book": "Proverbios",
   "chapter": 16,
+  "headings": {
+    "1": [
+      "Proverbios sobre la vida y la conducta"
+    ]
+  },
   "1": "/nDel hombre son las disposiciones del coraz\u00f3n; /nMas de Jehov\u00e1 es la respuesta de la lengua.",
   "2": "/nTodos los caminos del hombre son limpios en su propia opini\u00f3n; /nPero Jehov\u00e1 pesa los esp\u00edritus.",
   "3": "/nEncomienda a Jehov\u00e1 tus obras, /nY tus pensamientos ser\u00e1n afirmados.",

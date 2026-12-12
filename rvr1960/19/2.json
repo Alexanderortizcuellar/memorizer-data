@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 2,
+  "headings": {
+    "1": [
+      "El reino del ungido de Jehov\u00e1"
+    ]
+  },
   "1": "/n\u00bfPor qu\u00e9 se amotinan las gentes, /nY los pueblos piensan cosas vanas?",
   "2": "/nSe levantar\u00e1n los reyes de la tierra, /nY pr\u00edncipes consultar\u00e1n unidos /nContra Jehov\u00e1 y contra su ungido, diciendo:",
   "3": "/nRompamos sus ligaduras, /nY echemos de nosotros sus cuerdas.",

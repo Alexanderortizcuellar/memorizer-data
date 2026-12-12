@@ -1,6 +1,17 @@
 {
   "book": "Apocalipsis",
   "chapter": 1,
+  "headings": {
+    "1": [
+      "La revelaci\u00f3n de Jesucristo"
+    ],
+    "4": [
+      "Salutaciones a las siete iglesias"
+    ],
+    "9": [
+      "Una visi\u00f3n del Hijo del Hombre"
+    ]
+  },
   "1": "La revelaci\u00f3n de Jesucristo, que Dios le dio, para manifestar a sus siervos las cosas que deben suceder pronto; y la declar\u00f3 envi\u00e1ndola por medio de su \u00e1ngel a su siervo Juan,",
   "2": "que ha dado testimonio de la palabra de Dios, y del testimonio de Jesucristo, y de todas las cosas que ha visto.",
   "3": "Bienaventurado el que lee, y los que oyen las palabras de esta profec\u00eda, y guardan las cosas en ella escritas; porque el tiempo est\u00e1 cerca.",

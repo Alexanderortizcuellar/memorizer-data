@@ -1,6 +1,75 @@
 {
   "book": "Psalm",
   "chapter": 119,
+  "headings": {
+    "1": [
+      "Your Word Is a Lamp to My Feet",
+      "Aleph"
+    ],
+    "9": [
+      "Beth"
+    ],
+    "17": [
+      "Gimel"
+    ],
+    "25": [
+      "Daleth"
+    ],
+    "33": [
+      "He"
+    ],
+    "41": [
+      "Waw"
+    ],
+    "49": [
+      "Zayin"
+    ],
+    "57": [
+      "Heth"
+    ],
+    "65": [
+      "Teth"
+    ],
+    "73": [
+      "Yodh"
+    ],
+    "81": [
+      "Kaph"
+    ],
+    "89": [
+      "Lamedh"
+    ],
+    "97": [
+      "Mem"
+    ],
+    "105": [
+      "Nun"
+    ],
+    "113": [
+      "Samekh"
+    ],
+    "121": [
+      "Ayin"
+    ],
+    "129": [
+      "Pe"
+    ],
+    "137": [
+      "Tsadhe"
+    ],
+    "145": [
+      "Qoph"
+    ],
+    "153": [
+      "Resh"
+    ],
+    "161": [
+      "Sin and Shin"
+    ],
+    "169": [
+      "Taw"
+    ]
+  },
   "1": "Your Word Is a Lamp to My Feet Aleph Blessed are those whose way is blameless, who walk in the law of the Lord!",
   "2": "Blessed are those who keep his testimonies, who seek him with their whole heart,",
   "3": "who also do no wrong, but walk in his ways!",

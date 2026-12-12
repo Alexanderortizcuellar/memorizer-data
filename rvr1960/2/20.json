@@ -1,6 +1,14 @@
 {
   "book": "\u00c9xodo",
   "chapter": 20,
+  "headings": {
+    "1": [
+      "Los Diez Mandamientos"
+    ],
+    "18": [
+      "El terror del pueblo"
+    ]
+  },
   "1": "Y habl\u00f3 Dios todas estas palabras, diciendo:",
   "2": "Yo soy Jehov\u00e1 tu Dios, que te saqu\u00e9 de la tierra de Egipto, de casa de servidumbre.",
   "3": "No tendr\u00e1s dioses ajenos delante de m\u00ed.",

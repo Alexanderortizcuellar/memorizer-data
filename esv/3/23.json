@@ -1,6 +1,32 @@
 {
   "book": "Leviticus",
   "chapter": 23,
+  "headings": {
+    "1": [
+      "Feasts of the LORD"
+    ],
+    "3": [
+      "The Sabbath"
+    ],
+    "4": [
+      "The Passover"
+    ],
+    "9": [
+      "The Feast of Firstfruits"
+    ],
+    "15": [
+      "The Feast of Weeks"
+    ],
+    "23": [
+      "The Feast of Trumpets"
+    ],
+    "26": [
+      "The Day of Atonement"
+    ],
+    "33": [
+      "The Feast of Booths"
+    ]
+  },
   "1": "The Lord spoke to Moses, saying,",
   "2": "Speak to the people of Israel and say to them, These are the appointed feasts of the Lord that you shall proclaim as holy convocations; they are my appointed feasts.",
   "3": "Six days shall work be done, but on the seventh day is a Sabbath of solemn rest, a holy convocation. You shall do no work. It is a Sabbath to the Lord in all your dwelling places.",

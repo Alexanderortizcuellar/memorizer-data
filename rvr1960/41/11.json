@@ -1,6 +1,23 @@
 {
   "book": "S. Marcos",
   "chapter": 11,
+  "headings": {
+    "1": [
+      "La entrada triunfal en Jerusal\u00e9n"
+    ],
+    "12": [
+      "Maldici\u00f3n de la higuera est\u00e9ril"
+    ],
+    "15": [
+      "Purificaci\u00f3n del templo"
+    ],
+    "20": [
+      "La higuera maldecida se seca"
+    ],
+    "27": [
+      "La autoridad de Jes\u00fas"
+    ]
+  },
   "1": "Cuando se acercaban a Jerusal\u00e9n, junto a Betfag\u00e9 y a Betania, frente al monte de los Olivos, Jes\u00fas envi\u00f3 dos de sus disc\u00edpulos,",
   "2": "y les dijo: Id a la aldea que est\u00e1 enfrente de vosotros, y luego que entr\u00e9is en ella, hallar\u00e9is un pollino atado, en el cual ning\u00fan hombre ha montado; desatadlo y traedlo.",
   "3": "Y si alguien os dijere: \u00bfPor qu\u00e9 hac\u00e9is eso? decid que el Se\u00f1or lo necesita, y que luego lo devolver\u00e1.",

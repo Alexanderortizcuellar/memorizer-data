@@ -1,6 +1,14 @@
 {
   "book": "1 Reyes",
   "chapter": 12,
+  "headings": {
+    "1": [
+      "Rebeli\u00f3n de Israel"
+    ],
+    "25": [
+      "El pecado de Jeroboam"
+    ]
+  },
   "1": "Roboam fue a Siquem, porque todo Israel hab\u00eda venido a Siquem para hacerle rey.",
   "2": "Y aconteci\u00f3 que cuando lo oy\u00f3 Jeroboam hijo de Nabat, que a\u00fan estaba en Egipto, adonde hab\u00eda huido de delante del rey Salom\u00f3n, y habitaba en Egipto,",
   "3": "enviaron a llamarle. Vino, pues, Jeroboam, y toda la congregaci\u00f3n de Israel, y hablaron a Roboam, diciendo:",

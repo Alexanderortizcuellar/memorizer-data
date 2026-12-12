@@ -1,6 +1,11 @@
 {
   "book": "2 Corintios",
   "chapter": 13,
+  "headings": {
+    "11": [
+      "Saludos y doxolog\u00eda final"
+    ]
+  },
   "1": "Esta es la tercera vez que voy a vosotros. Por boca de dos o de tres testigos se decidir\u00e1 todo asunto.",
   "2": "He dicho antes, y ahora digo otra vez como si estuviera presente, y ahora ausente lo escribo a los que antes pecaron, y a todos los dem\u00e1s, que si voy otra vez, no ser\u00e9 indulgente;",
   "3": "pues busc\u00e1is una prueba de que habla Cristo en m\u00ed, el cual no es d\u00e9bil para con vosotros, sino que es poderoso en vosotros.",

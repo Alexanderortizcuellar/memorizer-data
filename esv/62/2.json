@@ -1,6 +1,23 @@
 {
   "book": "1 John",
   "chapter": 2,
+  "headings": {
+    "1": [
+      "Christ Our Advocate"
+    ],
+    "7": [
+      "The New Commandment"
+    ],
+    "15": [
+      "Do Not Love the World"
+    ],
+    "18": [
+      "Warning Concerning Antichrists"
+    ],
+    "28": [
+      "Children of God"
+    ]
+  },
   "1": "My little children, I am writing these things to you so that you may not sin. But if anyone does sin, we have an advocate with the Father, Jesus Christ the righteous.",
   "2": "He is the propitiation for our sins, and not for ours only but also for the sins of the whole world.",
   "3": "And by this we know that we have come to know him, if we keep his commandments.",

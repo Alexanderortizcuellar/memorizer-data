@@ -1,6 +1,14 @@
 {
   "book": "1 Thessalonians",
   "chapter": 2,
+  "headings": {
+    "1": [
+      "Paul's Ministry to the Thessalonians"
+    ],
+    "17": [
+      "Paul's Longing to See Them Again"
+    ]
+  },
   "1": "For you yourselves know, brothers, that our coming to you was not in vain.",
   "2": "But though we had already suffered and been shamefully treated at Philippi, as you know, we had boldness in our God to declare to you the gospel of God in the midst of much conflict.",
   "3": "For our appeal does not spring from error or impurity or any attempt to deceive,",

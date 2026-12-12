@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 133,
+  "headings": {
+    "1": [
+      "La bienaventuranza del amor fraternal"
+    ]
+  },
   "1": "/n\u00a1Mirad cu\u00e1n bueno y cu\u00e1n delicioso es /nHabitar los hermanos juntos en armon\u00eda!",
   "2": "/nEs como el buen \u00f3leo sobre la cabeza, /nEl cual desciende sobre la barba, /nLa barba de Aar\u00f3n, /nY baja hasta el borde de sus vestiduras;",
   "3": "/nComo el roc\u00edo de Herm\u00f3n, /nQue desciende sobre los montes de Sion; /nPorque all\u00ed env\u00eda Jehov\u00e1 bendici\u00f3n, /nY vida eterna."

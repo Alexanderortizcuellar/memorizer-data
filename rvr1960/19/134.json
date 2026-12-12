@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 134,
+  "headings": {
+    "1": [
+      "Exhortaci\u00f3n a los guardas del templo"
+    ]
+  },
   "1": "/nMirad, bendecid a Jehov\u00e1, /nVosotros todos los siervos de Jehov\u00e1, /nLos que en la casa de Jehov\u00e1 est\u00e1is por las noches.",
   "2": "/nAlzad vuestras manos al santuario, /nY bendecid a Jehov\u00e1.",
   "3": "/nDesde Sion te bendiga Jehov\u00e1, /nEl cual ha hecho los cielos y la tierra."

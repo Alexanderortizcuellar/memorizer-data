@@ -1,6 +1,29 @@
 {
   "book": "Matthew",
   "chapter": 9,
+  "headings": {
+    "1": [
+      "Jesus Heals a Paralytic"
+    ],
+    "9": [
+      "Jesus Calls Matthew"
+    ],
+    "14": [
+      "A Question About Fasting"
+    ],
+    "18": [
+      "A Girl Restored to Life and a Woman Healed"
+    ],
+    "27": [
+      "Jesus Heals Two Blind Men"
+    ],
+    "32": [
+      "Jesus Heals a Man Unable to Speak"
+    ],
+    "35": [
+      "The Harvest Is Plentiful, the Laborers Few"
+    ]
+  },
   "1": "And getting into a boat he crossed over and came to his own city.",
   "2": "And behold, some people brought to him a paralytic, lying on a bed. And when Jesus saw their faith, he said to the paralytic, Take heart, my son; your sins are forgiven.",
   "3": "And behold, some of the scribes said to themselves, This man is blaspheming.",

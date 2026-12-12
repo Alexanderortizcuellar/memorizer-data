@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 11,
+  "headings": {
+    "1": [
+      "El refugio del justo"
+    ]
+  },
   "1": "/nEn Jehov\u00e1 he confiado; /n\u00bfC\u00f3mo dec\u00eds a mi alma, /nQue escape al monte cual ave?",
   "2": "/nPorque he aqu\u00ed, los malos tienden el arco, /nDisponen sus saetas sobre la cuerda, /nPara asaetear en oculto a los rectos de coraz\u00f3n.",
   "3": "/nSi fueren destruidos los fundamentos, /n\u00bfQu\u00e9 ha de hacer el justo?",

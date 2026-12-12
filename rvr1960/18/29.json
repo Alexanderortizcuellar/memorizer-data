@@ -1,6 +1,11 @@
 {
   "book": "Job",
   "chapter": 29,
+  "headings": {
+    "1": [
+      "Job recuerda su felicidad anterior"
+    ]
+  },
   "1": "Volvi\u00f3 Job a reanudar su discurso, y dijo:",
   "2": "\u00a1Qui\u00e9n me volviese como en los meses pasados, /nComo en los d\u00edas en que Dios me guardaba,",
   "3": "Cuando hac\u00eda resplandecer sobre mi cabeza su l\u00e1mpara, /nA cuya luz yo caminaba en la oscuridad;",

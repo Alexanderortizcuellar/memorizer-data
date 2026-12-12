@@ -1,6 +1,14 @@
 {
   "book": "1 Cr\u00f3nicas",
   "chapter": 3,
+  "headings": {
+    "1": [
+      "Los hijos de David"
+    ],
+    "10": [
+      "Descendientes de Salom\u00f3n"
+    ]
+  },
   "1": "Estos son los hijos de David que le nacieron en Hebr\u00f3n: Amn\u00f3n el primog\u00e9nito, de Ahinoam jezreelita; el segundo, Daniel, de Abigail la de Carmel;",
   "2": "el tercero, Absal\u00f3n hijo de Maaca, hija de Talmai rey de Gesur; el cuarto, Adon\u00edas hijo de Haguit;",
   "3": "el quinto, Sefat\u00edas, de Abital; el sexto, Itream, de Egla su mujer.",

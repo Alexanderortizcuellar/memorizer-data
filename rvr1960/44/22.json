@@ -1,6 +1,20 @@
 {
   "book": "Hechos",
   "chapter": 22,
+  "headings": {
+    "6": [
+      "Pablo relata su conversi\u00f3n"
+    ],
+    "17": [
+      "Pablo es enviado a los gentiles"
+    ],
+    "22": [
+      "Pablo en manos del tribuno"
+    ],
+    "30": [
+      "Pablo ante el concilio"
+    ]
+  },
   "1": "Varones hermanos y padres, o\u00edd ahora mi defensa ante vosotros.",
   "2": "Y al o\u00edr que les hablaba en lengua hebrea, guardaron m\u00e1s silencio. Y \u00e9l les dijo:",
   "3": "Yo de cierto soy jud\u00edo, nacido en Tarso de Cilicia, pero criado en esta ciudad, instruido a los pies de Gamaliel, estrictamente conforme a la ley de nuestros padres, celoso de Dios, como hoy lo sois todos vosotros.",

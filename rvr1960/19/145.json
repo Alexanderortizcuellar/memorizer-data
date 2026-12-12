@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 145,
+  "headings": {
+    "1": [
+      "Alabanza por la bondad y el poder de Dios"
+    ]
+  },
   "1": "/nTe exaltar\u00e9, mi Dios, mi Rey, /nY bendecir\u00e9 tu nombre eternamente y para siempre.",
   "2": "/nCada d\u00eda te bendecir\u00e9, /nY alabar\u00e9 tu nombre eternamente y para siempre.",
   "3": "/nGrande es Jehov\u00e1, y digno de suprema alabanza; /nY su grandeza es inescrutable.",

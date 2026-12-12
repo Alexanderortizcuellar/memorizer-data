@@ -1,6 +1,14 @@
 {
   "book": "Proverbios",
   "chapter": 31,
+  "headings": {
+    "1": [
+      "Exhortaci\u00f3n a un rey"
+    ],
+    "10": [
+      "Elogio de la mujer virtuosa"
+    ]
+  },
   "1": "Palabras del rey Lemuel; la profec\u00eda con que le ense\u00f1\u00f3 su madre.",
   "2": "/n\u00bfQu\u00e9, hijo m\u00edo? \u00bfy qu\u00e9, hijo de mi vientre? /n\u00bfY qu\u00e9, hijo de mis deseos?",
   "3": "/nNo des a las mujeres tu fuerza, /nNi tus caminos a lo que destruye a los reyes.",

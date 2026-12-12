@@ -1,6 +1,11 @@
 {
   "book": "1 Samuel",
   "chapter": 20,
+  "headings": {
+    "1": [
+      "Amistad de David y Jonat\u00e1n"
+    ]
+  },
   "1": "Despu\u00e9s David huy\u00f3 de Naiot en Ram\u00e1, y vino delante de Jonat\u00e1n, y dijo: \u00bfQu\u00e9 he hecho yo? \u00bfCu\u00e1l es mi maldad, o cu\u00e1l mi pecado contra tu padre, para que busque mi vida?",
   "2": "El le dijo: En ninguna manera; no morir\u00e1s. He aqu\u00ed que mi padre ninguna cosa har\u00e1, grande ni peque\u00f1a, que no me la descubra; \u00bfpor qu\u00e9, pues, me ha de encubrir mi padre este asunto? No ser\u00e1 as\u00ed.",
   "3": "Y David volvi\u00f3 a jurar diciendo: Tu padre sabe claramente que yo he hallado gracia delante de tus ojos, y dir\u00e1: No sepa esto Jonat\u00e1n, para que no se entristezca; y ciertamente, vive Jehov\u00e1 y vive tu alma, que apenas hay un paso entre m\u00ed y la muerte.",

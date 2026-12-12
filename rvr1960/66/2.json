@@ -1,6 +1,20 @@
 {
   "book": "Apocalipsis",
   "chapter": 2,
+  "headings": {
+    "1": [
+      "Mensajes a las siete iglesias: El mensaje a \u00c9feso"
+    ],
+    "8": [
+      "El mensaje a Esmirna"
+    ],
+    "12": [
+      "El mensaje a P\u00e9rgamo"
+    ],
+    "18": [
+      "El mensaje a Tiatira"
+    ]
+  },
   "1": "Escribe al \u00e1ngel de la iglesia en Efeso: El que tiene las siete estrellas en su diestra, el que anda en medio de los siete candeleros de oro, dice esto:",
   "2": "Yo conozco tus obras, y tu arduo trabajo y paciencia; y que no puedes soportar a los malos, y has probado a los que se dicen ser ap\u00f3stoles, y no lo son, y los has hallado mentirosos;",
   "3": "y has sufrido, y has tenido paciencia, y has trabajado arduamente por amor de mi nombre, y no has desmayado.",

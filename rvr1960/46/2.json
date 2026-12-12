@@ -1,6 +1,14 @@
 {
   "book": "1 Corintios",
   "chapter": 2,
+  "headings": {
+    "1": [
+      "Proclamando a Cristo crucificado"
+    ],
+    "6": [
+      "La revelaci\u00f3n por el Esp\u00edritu de Dios"
+    ]
+  },
   "1": "As\u00ed que, hermanos, cuando fui a vosotros para anunciaros el testimonio de Dios, no fui con excelencia de palabras o de sabidur\u00eda.",
   "2": "Pues me propuse no saber entre vosotros cosa alguna sino a Jesucristo, y a \u00e9ste crucificado.",
   "3": "Y estuve entre vosotros con debilidad, y mucho temor y temblor;",

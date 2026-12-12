@@ -1,6 +1,14 @@
 {
   "book": "1 Kings",
   "chapter": 4,
+  "headings": {
+    "1": [
+      "Solomon's Officials"
+    ],
+    "20": [
+      "Solomon's Wealth and Wisdom"
+    ]
+  },
   "1": "King Solomon was king over all Israel,",
   "2": "and these were his high officials : Azariah the son of Zadok was the priest;",
   "3": "Elihoreph and Ahijah the sons of Shisha were secretaries; Jehoshaphat the son of Ahilud was recorder;",

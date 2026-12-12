@@ -1,6 +1,14 @@
 {
   "book": "2 Chronicles",
   "chapter": 22,
+  "headings": {
+    "1": [
+      "Ahaziah Reigns in Judah"
+    ],
+    "10": [
+      "Athaliah Reigns in Judah"
+    ]
+  },
   "1": "And the inhabitants of Jerusalem made Ahaziah, his youngest son, king in his place, for the band of men that came with the Arabians to the camp had killed all the older sons. So Ahaziah the son of Jehoram king of Judah reigned.",
   "2": "Ahaziah was twenty two years old when he began to reign, and he reigned one year in Jerusalem. His mother\u2019s name was Athaliah, the granddaughter of Omri.",
   "3": "He also walked in the ways of the house of Ahab, for his mother was his counselor in doing wickedly.",

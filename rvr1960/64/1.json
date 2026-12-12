@@ -1,6 +1,23 @@
 {
   "book": "3 Juan",
   "chapter": 1,
+  "headings": {
+    "1": [
+      "Salutaci\u00f3n"
+    ],
+    "5": [
+      "Elogio de la hospitalidad de Gayo"
+    ],
+    "9": [
+      "La oposici\u00f3n de Di\u00f3trefes"
+    ],
+    "11": [
+      "Buen testimonio acerca de Demetrio"
+    ],
+    "13": [
+      "Salutaciones finales"
+    ]
+  },
   "1": "El anciano a Gayo, el amado, a quien amo en la verdad.",
   "2": "Amado, yo deseo que t\u00fa seas prosperado en todas las cosas, y que tengas salud, as\u00ed como prospera tu alma.",
   "3": "Pues mucho me regocij\u00e9 cuando vinieron los hermanos y dieron testimonio de tu verdad, de c\u00f3mo andas en la verdad.",

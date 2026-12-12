@@ -1,6 +1,44 @@
 {
   "book": "S. Lucas",
   "chapter": 9,
+  "headings": {
+    "1": [
+      "Misi\u00f3n de los doce disc\u00edpulos"
+    ],
+    "7": [
+      "Muerte de Juan el Bautista"
+    ],
+    "10": [
+      "Alimentaci\u00f3n de los cinco mil"
+    ],
+    "18": [
+      "La confesi\u00f3n de Pedro"
+    ],
+    "21": [
+      "Jes\u00fas anuncia su muerte"
+    ],
+    "28": [
+      "La transfiguraci\u00f3n"
+    ],
+    "37": [
+      "Jes\u00fas sana a un muchacho endemoniado"
+    ],
+    "44": [
+      "Jes\u00fas anuncia otra vez su muerte"
+    ],
+    "46": [
+      "\u00bfQui\u00e9n es el mayor?"
+    ],
+    "49": [
+      "El que no es contra nosotros, por nosotros es"
+    ],
+    "51": [
+      "Jes\u00fas reprende a Jacobo y a Juan"
+    ],
+    "57": [
+      "Los que quer\u00edan seguir a Jes\u00fas"
+    ]
+  },
   "1": "Habiendo reunido a sus doce disc\u00edpulos, les dio poder y autoridad sobre todos los demonios, y para sanar enfermedades.",
   "2": "Y los envi\u00f3 a predicar el reino de Dios, y a sanar a los enfermos.",
   "3": "Y les dijo: No tom\u00e9is nada para el camino, ni bord\u00f3n, ni alforja, ni pan, ni dinero; ni llev\u00e9is dos t\u00fanicas.",

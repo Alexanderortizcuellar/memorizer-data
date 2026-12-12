@@ -1,6 +1,20 @@
 {
   "book": "Matthew",
   "chapter": 4,
+  "headings": {
+    "1": [
+      "The Temptation of Jesus"
+    ],
+    "12": [
+      "Jesus Begins His Ministry"
+    ],
+    "18": [
+      "Jesus Calls the First Disciples"
+    ],
+    "23": [
+      "Jesus Ministers to Great Crowds"
+    ]
+  },
   "1": "Then Jesus was led up by the Spirit into the wilderness to be tempted by the devil.",
   "2": "And after fasting forty days and forty nights, he was hungry.",
   "3": "And the tempter came and said to him, If you are the Son of God, command these stones to become loaves of bread.",

@@ -1,6 +1,11 @@
 {
   "book": "N\u00fameros",
   "chapter": 4,
+  "headings": {
+    "1": [
+      "Tareas de los levitas"
+    ]
+  },
   "1": "Habl\u00f3 Jehov\u00e1 a Mois\u00e9s y a Aar\u00f3n, diciendo:",
   "2": "Toma la cuenta de los hijos de Coat de entre los hijos de Lev\u00ed, por sus familias, seg\u00fan las casas de sus padres,",
   "3": "de edad de treinta a\u00f1os arriba hasta cincuenta a\u00f1os, todos los que entran en compa\u00f1\u00eda para servir en el tabern\u00e1culo de reuni\u00f3n.",

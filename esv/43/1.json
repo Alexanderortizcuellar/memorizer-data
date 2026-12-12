@@ -1,6 +1,23 @@
 {
   "book": "John",
   "chapter": 1,
+  "headings": {
+    "1": [
+      "The Word Became Flesh"
+    ],
+    "19": [
+      "The Testimony of John the Baptist"
+    ],
+    "29": [
+      "Behold, the Lamb of God"
+    ],
+    "35": [
+      "Jesus Calls the First Disciples"
+    ],
+    "43": [
+      "Jesus Calls Philip and Nathanael"
+    ]
+  },
   "1": "In the beginning was the Word, and the Word was with God, and the Word was God.",
   "2": "He was in the beginning with God.",
   "3": "All things were made through him, and without him was not any thing made that was made.",

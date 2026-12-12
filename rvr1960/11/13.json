@@ -1,6 +1,11 @@
 {
   "book": "1 Reyes",
   "chapter": 13,
+  "headings": {
+    "1": [
+      "Un profeta de Jud\u00e1 amonesta a Jeroboam"
+    ]
+  },
   "1": "He aqu\u00ed que un var\u00f3n de Dios por palabra de Jehov\u00e1 vino de Jud\u00e1 a Bet-el; y estando Jeroboam junto al altar para quemar incienso,",
   "2": "aqu\u00e9l clam\u00f3 contra el altar por palabra de Jehov\u00e1 y dijo: Altar, altar, as\u00ed ha dicho Jehov\u00e1: He aqu\u00ed que a la casa de David nacer\u00e1 un hijo llamado Jos\u00edas, el cual sacrificar\u00e1 sobre ti a los sacerdotes de los lugares altos que queman sobre ti incienso, y sobre ti quemar\u00e1n huesos de hombres.",
   "3": "Y aquel mismo d\u00eda dio una se\u00f1al, diciendo: Esta es la se\u00f1al de que Jehov\u00e1 ha hablado: he aqu\u00ed que el altar se quebrar\u00e1, y la ceniza que sobre \u00e9l est\u00e1 se derramar\u00e1.",

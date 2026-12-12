@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 28,
+  "headings": {
+    "1": [
+      "Plegaria pidiendo ayuda, y alabanza por la respuesta"
+    ]
+  },
   "1": "/nA ti clamar\u00e9, oh Jehov\u00e1. /nRoca m\u00eda, no te desentiendas de m\u00ed, /nPara que no sea yo, dej\u00e1ndome t\u00fa, /nSemejante a los que descienden al sepulcro.",
   "2": "/nOye la voz de mis ruegos cuando clamo a ti, /nCuando alzo mis manos hacia tu santo templo.",
   "3": "/nNo me arrebates juntamente con los malos, /nY con los que hacen iniquidad, /nLos cuales hablan paz con sus pr\u00f3jimos, /nPero la maldad est\u00e1 en su coraz\u00f3n.",

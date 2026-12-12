@@ -1,6 +1,14 @@
 {
   "book": "Isa\u00edas",
   "chapter": 3,
+  "headings": {
+    "1": [
+      "Juicio de Jehov\u00e1 contra Jud\u00e1 y Jerusal\u00e9n"
+    ],
+    "16": [
+      "Juicio contra las hijas de Sion"
+    ]
+  },
   "1": "Porque he aqu\u00ed que el Se\u00f1or Jehov\u00e1 de los ej\u00e9rcitos quita de Jerusal\u00e9n y de Jud\u00e1 al sustentador y al fuerte, todo sustento de pan y todo socorro de agua;",
   "2": "el valiente y el hombre de guerra, el juez y el profeta, el adivino y el anciano;",
   "3": "el capit\u00e1n de cincuenta y el hombre de respeto, el consejero, el art\u00edfice excelente y el h\u00e1bil orador.",

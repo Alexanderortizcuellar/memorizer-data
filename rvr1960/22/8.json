@@ -1,6 +1,11 @@
 {
   "book": "Cantares",
   "chapter": 8,
+  "headings": {
+    "5": [
+      "El poder del amor"
+    ]
+  },
   "1": "/n\u00a1Oh, si t\u00fa fueras como un hermano m\u00edo /nQue mam\u00f3 los pechos de mi madre! /nEntonces, hall\u00e1ndote fuera, te besar\u00eda, /nY no me menospreciar\u00edan.",
   "2": "/nYo te llevar\u00eda, te meter\u00eda en casa de mi madre; /nT\u00fa me ense\u00f1ar\u00edas, /nY yo te har\u00eda beber vino /nAdobado del mosto de mis granadas.",
   "3": "/nSu izquierda est\u00e9 debajo de mi cabeza, /nY su derecha me abrace.",

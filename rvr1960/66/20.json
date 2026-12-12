@@ -1,6 +1,14 @@
 {
   "book": "Apocalipsis",
   "chapter": 20,
+  "headings": {
+    "1": [
+      "Los mil a\u00f1os"
+    ],
+    "11": [
+      "El juicio ante el gran trono blanco"
+    ]
+  },
   "1": "Vi a un \u00e1ngel que descend\u00eda del cielo, con la llave del abismo, y una gran cadena en la mano.",
   "2": "Y prendi\u00f3 al drag\u00f3n, la serpiente antigua, que es el diablo y Satan\u00e1s, y lo at\u00f3 por mil a\u00f1os;",
   "3": "y lo arroj\u00f3 al abismo, y lo encerr\u00f3, y puso su sello sobre \u00e9l, para que no enga\u00f1ase m\u00e1s a las naciones, hasta que fuesen cumplidos mil a\u00f1os; y despu\u00e9s de esto debe ser desatado por un poco de tiempo.",

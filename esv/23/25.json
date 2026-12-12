@@ -1,6 +1,11 @@
 {
   "book": "Isaiah",
   "chapter": 25,
+  "headings": {
+    "1": [
+      "God Will Swallow Up Death Forever"
+    ]
+  },
   "1": "O Lord, you are my God; I will exalt you; I will praise your name, for you have done wonderful things, plans formed of old, faithful and sure.",
   "2": "For you have made the city a heap, the fortified city a ruin; the foreigners \u2019 palace is a city no more; it will never be rebuilt.",
   "3": "Therefore strong peoples will glorify you; cities of ruthless nations will fear you.",

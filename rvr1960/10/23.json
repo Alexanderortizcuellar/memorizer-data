@@ -1,6 +1,14 @@
 {
   "book": "2 Samuel",
   "chapter": 23,
+  "headings": {
+    "1": [
+      "\u00daltimas palabras de David"
+    ],
+    "8": [
+      "Los valientes de David"
+    ]
+  },
   "1": "Estas son las palabras postreras de David. Dijo David hijo de Isa\u00ed, Dijo aquel var\u00f3n que fue levantado en alto, El ungido del Dios de Jacob, El dulce cantor de Israel:",
   "2": "El Esp\u00edritu de Jehov\u00e1 ha hablado por m\u00ed, Y su palabra ha estado en mi lengua.",
   "3": "El Dios de Israel ha dicho, Me habl\u00f3 la Roca de Israel: Habr\u00e1 un justo que gobierne entre los hombres, Que gobierne en el temor de Dios.",

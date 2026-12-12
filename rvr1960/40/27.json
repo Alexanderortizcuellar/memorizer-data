@@ -1,6 +1,29 @@
 {
   "book": "S. Mateo",
   "chapter": 27,
+  "headings": {
+    "1": [
+      "Jes\u00fas ante Pilato"
+    ],
+    "3": [
+      "Muerte de Judas"
+    ],
+    "11": [
+      "Pilato interroga a Jes\u00fas"
+    ],
+    "15": [
+      "Jes\u00fas sentenciado a muerte"
+    ],
+    "32": [
+      "Crucifixi\u00f3n y muerte de Jes\u00fas"
+    ],
+    "57": [
+      "Jes\u00fas es sepultado"
+    ],
+    "62": [
+      "La guardia ante la tumba"
+    ]
+  },
   "1": "Venida la ma\u00f1ana, todos los principales sacerdotes y los ancianos del pueblo entraron en consejo contra Jes\u00fas, para entregarle a muerte.",
   "2": "Y le llevaron atado, y le entregaron a Poncio Pilato, el gobernador.",
   "3": "Entonces Judas, el que le hab\u00eda entregado, viendo que era condenado, devolvi\u00f3 arrepentido las treinta piezas de plata a los principales sacerdotes y a los ancianos,",

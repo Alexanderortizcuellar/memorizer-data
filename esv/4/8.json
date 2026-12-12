@@ -1,6 +1,17 @@
 {
   "book": "Numbers",
   "chapter": 8,
+  "headings": {
+    "1": [
+      "The Seven Lamps"
+    ],
+    "5": [
+      "Cleansing of the Levites"
+    ],
+    "23": [
+      "Retirement of the Levites"
+    ]
+  },
   "1": "Now the Lord spoke to Moses, saying,",
   "2": "Speak to Aaron and say to him, When you set up the lamps, the seven lamps shall give light in front of the lampstand.",
   "3": "And Aaron did so : he set up its lamps in front of the lampstand, as the Lord commanded Moses.",

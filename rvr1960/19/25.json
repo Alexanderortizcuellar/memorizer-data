@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 25,
+  "headings": {
+    "1": [
+      "David implora direcci\u00f3n, perd\u00f3n y protecci\u00f3n"
+    ]
+  },
   "1": "/nA ti, oh Jehov\u00e1, levantar\u00e9 mi alma.",
   "2": "/nDios m\u00edo, en ti conf\u00edo; /nNo sea yo avergonzado, /nNo se alegren de m\u00ed mis enemigos.",
   "3": "/nCiertamente ninguno de cuantos esperan en ti ser\u00e1 confundido; /nSer\u00e1n avergonzados los que se rebelan sin causa.",

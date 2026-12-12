@@ -1,6 +1,11 @@
 {
   "book": "2 Pedro",
   "chapter": 2,
+  "headings": {
+    "1": [
+      "Falsos profetas y falsos maestros"
+    ]
+  },
   "1": "Pero hubo tambi\u00e9n falsos profetas entre el pueblo, como habr\u00e1 entre vosotros falsos maestros, que introducir\u00e1n encubiertamente herej\u00edas destructoras, y aun negar\u00e1n al Se\u00f1or que los rescat\u00f3, atrayendo sobre s\u00ed mismos destrucci\u00f3n repentina.",
   "2": "Y muchos seguir\u00e1n sus disoluciones, por causa de los cuales el camino de la verdad ser\u00e1 blasfemado,",
   "3": "y por avaricia har\u00e1n mercader\u00eda de vosotros con palabras fingidas. Sobre los tales ya de largo tiempo la condenaci\u00f3n no se tarda, y su perdici\u00f3n no se duerme.",

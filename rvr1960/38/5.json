@@ -1,6 +1,14 @@
 {
   "book": "Zacar\u00edas",
   "chapter": 5,
+  "headings": {
+    "1": [
+      "El rollo volante"
+    ],
+    "5": [
+      "La mujer en el efa"
+    ]
+  },
   "1": "De nuevo alc\u00e9 mis ojos y mir\u00e9, y he aqu\u00ed un rollo que volaba.",
   "2": "Y me dijo:  \u00bfQu\u00e9 ves? Y respond\u00ed: Veo un rollo que vuela, de veinte codos  de largo, y diez codos de ancho.",
   "3": "Entonces me dijo: Esta es la maldici\u00f3n que sale sobre la faz de toda la tierra; porque todo aquel que hurta (como est\u00e1 de un lado del rollo) ser\u00e1 destruido; y todo aquel que jura falsamente (como est\u00e1 del otro lado del rollo) ser\u00e1 destruido.",

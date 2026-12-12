@@ -1,6 +1,17 @@
 {
   "book": "S. Lucas",
   "chapter": 15,
+  "headings": {
+    "1": [
+      "Par\u00e1bola de la oveja perdida"
+    ],
+    "8": [
+      "Par\u00e1bola de la moneda perdida"
+    ],
+    "11": [
+      "Par\u00e1bola del hijo pr\u00f3digo"
+    ]
+  },
   "1": "Se acercaban a Jes\u00fas todos los publicanos y pecadores para o\u00edrle,",
   "2": "y los fariseos y los escribas murmuraban, diciendo: Este a los pecadores recibe, y con ellos come.",
   "3": "Entonces \u00e9l les refiri\u00f3 esta par\u00e1bola, diciendo:",

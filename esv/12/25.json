@@ -1,6 +1,17 @@
 {
   "book": "2 Kings",
   "chapter": 25,
+  "headings": {
+    "1": [
+      "Fall and Captivity of Judah"
+    ],
+    "22": [
+      "Gedaliah Made Governor of Judah"
+    ],
+    "27": [
+      "Jehoiachin Released from Prison"
+    ]
+  },
   "1": "And in the ninth year of his reign, in the tenth month, on the tenth day of the month, Nebuchadnezzar king of Babylon came with all his army against Jerusalem and laid siege to it. And they built siegeworks all around it.",
   "2": "So the city was besieged till the eleventh year of King Zedekiah.",
   "3": "On the ninth day of the fourth month the famine was so severe in the city that there was no food for the people of the land.",

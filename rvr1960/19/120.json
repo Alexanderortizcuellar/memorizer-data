@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 120,
+  "headings": {
+    "1": [
+      "Plegaria ante el peligro de la lengua enga\u00f1osa"
+    ]
+  },
   "1": "/nA Jehov\u00e1 clam\u00e9 estando en angustia, /nY \u00e9l me respondi\u00f3.",
   "2": "/nLibra mi alma, oh Jehov\u00e1, del labio mentiroso, /nY de la lengua fraudulenta.",
   "3": "/n\u00bfQu\u00e9 te dar\u00e1, o qu\u00e9 te aprovechar\u00e1, /nOh lengua enga\u00f1osa?",

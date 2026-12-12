@@ -1,6 +1,11 @@
 {
   "book": "1 Samuel",
   "chapter": 27,
+  "headings": {
+    "1": [
+      "David entre los filisteos"
+    ]
+  },
   "1": "Dijo luego David en su coraz\u00f3n: Al fin ser\u00e9 muerto alg\u00fan d\u00eda por la mano de Sa\u00fal; nada, por tanto, me ser\u00e1 mejor que fugarme a la tierra de los filisteos, para que Sa\u00fal no se ocupe de m\u00ed, y no me ande buscando m\u00e1s por todo el territorio de Israel; y as\u00ed escapar\u00e9 de su mano.",
   "2": "Se levant\u00f3, pues, David, y con los seiscientos hombres que ten\u00eda consigo se pas\u00f3 a Aquis hijo de Maoc, rey de Gat.",
   "3": "Y mor\u00f3 David con Aquis en Gat, \u00e9l y sus hombres, cada uno con su familia; David con sus dos mujeres, Ahinoam jezreelita y Abigail la que fue mujer de Nabal el de Carmel.",

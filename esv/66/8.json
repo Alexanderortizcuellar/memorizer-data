@@ -1,6 +1,14 @@
 {
   "book": "Revelation",
   "chapter": 8,
+  "headings": {
+    "1": [
+      "The Seventh Seal and the Golden Censer"
+    ],
+    "6": [
+      "The Seven Trumpets"
+    ]
+  },
   "1": "When the Lamb opened the seventh seal, there was silence in heaven for about half an hour.",
   "2": "Then I saw the seven angels who stand before God, and seven trumpets were given to them.",
   "3": "And another angel came and stood at the altar with a golden censer, and he was given much incense to offer with the prayers of all the saints on the golden altar before the throne,",

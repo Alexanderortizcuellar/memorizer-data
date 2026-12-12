@@ -1,6 +1,11 @@
 {
   "book": "Hebreos",
   "chapter": 8,
+  "headings": {
+    "1": [
+      "El mediador de un nuevo pacto"
+    ]
+  },
   "1": "Ahora bien, el punto principal de lo que venimos diciendo es que tenemos tal sumo sacerdote, el cual se sent\u00f3 a la diestra del trono de la Majestad en los cielos,",
   "2": "ministro del santuario, y de aquel verdadero tabern\u00e1culo que levant\u00f3 el Se\u00f1or, y no el hombre.",
   "3": "Porque todo sumo sacerdote est\u00e1 constituido para presentar ofrendas y sacrificios; por lo cual es necesario que tambi\u00e9n \u00e9ste tenga algo que ofrecer.",

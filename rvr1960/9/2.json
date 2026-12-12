@@ -1,6 +1,14 @@
 {
   "book": "1 Samuel",
   "chapter": 2,
+  "headings": {
+    "1": [
+      "C\u00e1ntico de Ana"
+    ],
+    "12": [
+      "El pecado de los hijos de El\u00ed"
+    ]
+  },
   "1": "Y Ana or\u00f3 y dijo: Mi coraz\u00f3n se regocija en Jehov\u00e1, Mi poder se exalta en Jehov\u00e1; Mi boca se ensanch\u00f3 sobre mis enemigos, Por cuanto me alegr\u00e9 en tu salvaci\u00f3n.",
   "2": "No hay santo como Jehov\u00e1; Porque no hay ninguno fuera de ti, Y no hay refugio como el Dios nuestro.",
   "3": "No multipliqu\u00e9is palabras de grandeza y altaner\u00eda; Cesen las palabras arrogantes de vuestra boca; Porque el Dios de todo saber es Jehov\u00e1, Y a \u00e9l toca el pesar las acciones.",

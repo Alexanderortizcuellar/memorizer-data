@@ -1,6 +1,23 @@
 {
   "book": "S. Marcos",
   "chapter": 3,
+  "headings": {
+    "1": [
+      "El hombre de la mano seca"
+    ],
+    "7": [
+      "La multitud a la orilla del mar"
+    ],
+    "13": [
+      "Elecci\u00f3n de los doce ap\u00f3stoles"
+    ],
+    "20": [
+      "La blasfemia contra el Esp\u00edritu Santo"
+    ],
+    "31": [
+      "La madre y los hermanos de Jes\u00fas"
+    ]
+  },
   "1": "Otra vez entr\u00f3 Jes\u00fas en la sinagoga; y hab\u00eda all\u00ed un hombre que ten\u00eda seca una mano.",
   "2": "Y le acechaban para ver si en el d\u00eda de reposo le sanar\u00eda, a fin de poder acusarle.",
   "3": "Entonces dijo al hombre que ten\u00eda la mano seca: Lev\u00e1ntate y ponte en medio.",

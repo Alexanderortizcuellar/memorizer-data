@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 60,
+  "headings": {
+    "1": [
+      "Plegaria pidiendo ayuda contra el enemigo"
+    ]
+  },
   "1": "/nOh Dios, t\u00fa nos has desechado, nos quebrantaste; /nTe has airado; \u00a1vu\u00e9lvete a nosotros!",
   "2": "/nHiciste temblar la tierra, la has hendido; /nSana sus roturas, porque titubea.",
   "3": "/nHas hecho ver a tu pueblo cosas duras; /nNos hiciste beber vino de aturdimiento.",

@@ -1,6 +1,20 @@
 {
   "book": "2 Kings",
   "chapter": 17,
+  "headings": {
+    "1": [
+      "Hoshea Reigns in Israel"
+    ],
+    "6": [
+      "The Fall of Israel"
+    ],
+    "7": [
+      "Exile Because of Idolatry"
+    ],
+    "24": [
+      "Assyria Resettles Samaria"
+    ]
+  },
   "1": "In the twelfth year of Ahaz king of Judah, Hoshea the son of Elah began to reign in Samaria over Israel, and he reigned nine years.",
   "2": "And he did what was evil in the sight of the Lord, yet not as the kings of Israel who were before him.",
   "3": "Against him came up Shalmaneser king of Assyria. And Hoshea became his vassal and paid him tribute.",

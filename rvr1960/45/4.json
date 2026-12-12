@@ -1,6 +1,14 @@
 {
   "book": "Romanos",
   "chapter": 4,
+  "headings": {
+    "1": [
+      "El ejemplo de Abraham"
+    ],
+    "13": [
+      "La promesa realizada mediante la fe"
+    ]
+  },
   "1": "\u00bfQu\u00e9, pues, diremos que hall\u00f3 Abraham, nuestro padre seg\u00fan la carne?",
   "2": "Porque si Abraham fue justificado por las obras, tiene de qu\u00e9 gloriarse, pero no para con Dios.",
   "3": "Porque \u00bfqu\u00e9 dice la Escritura? Crey\u00f3 Abraham a Dios, y le fue contado por justicia.",

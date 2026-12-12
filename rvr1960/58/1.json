@@ -1,6 +1,14 @@
 {
   "book": "Hebreos",
   "chapter": 1,
+  "headings": {
+    "1": [
+      "Dios ha hablado por su Hijo"
+    ],
+    "5": [
+      "El Hijo, superior a los \u00e1ngeles"
+    ]
+  },
   "1": "Dios, habiendo hablado muchas veces y de muchas maneras en otro tiempo a los padres por los profetas,",
   "2": "en estos postreros d\u00edas nos ha hablado por el Hijo, a quien constituy\u00f3 heredero de todo, y por quien asimismo hizo el universo;",
   "3": "el cual, siendo el resplandor de su gloria, y la imagen misma de su sustancia, y quien sustenta todas las cosas con la palabra de su poder, habiendo efectuado la purificaci\u00f3n de nuestros pecados por medio de s\u00ed mismo, se sent\u00f3 a la diestra de la Majestad en las alturas,",

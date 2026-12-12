@@ -1,6 +1,23 @@
 {
   "book": "Matthew",
   "chapter": 18,
+  "headings": {
+    "1": [
+      "Who Is the Greatest?"
+    ],
+    "7": [
+      "Temptations to Sin"
+    ],
+    "10": [
+      "The Parable of the Lost Sheep"
+    ],
+    "15": [
+      "If Your Brother Sins Against You"
+    ],
+    "21": [
+      "The Parable of the Unforgiving Servant"
+    ]
+  },
   "1": "At that time the disciples came to Jesus, saying, Who is the greatest in the kingdom of heaven?",
   "2": "And calling to him a child, he put him in the midst of them",
   "3": "and said, Truly, I say to you, unless you turn and become like children, you will never enter the kingdom of heaven.",

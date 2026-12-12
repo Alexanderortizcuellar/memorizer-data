@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 17,
+  "headings": {
+    "1": [
+      "Plegaria pidiendo protecci\u00f3n contra los opresores"
+    ]
+  },
   "1": "/nOye, oh Jehov\u00e1, una causa justa; est\u00e1 atento a mi clamor. /nEscucha mi oraci\u00f3n hecha de labios sin enga\u00f1o.",
   "2": "/nDe tu presencia proceda mi vindicaci\u00f3n; /nVean tus ojos la rectitud.",
   "3": "/nT\u00fa has probado mi coraz\u00f3n, me has visitado de noche; /nMe has puesto a prueba, y nada inicuo hallaste; /nHe resuelto que mi boca no haga transgresi\u00f3n.",

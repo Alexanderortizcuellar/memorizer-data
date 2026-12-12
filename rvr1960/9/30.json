@@ -1,6 +1,11 @@
 {
   "book": "1 Samuel",
   "chapter": 30,
+  "headings": {
+    "1": [
+      "David derrota a los amalecitas"
+    ]
+  },
   "1": "Cuando David y sus hombres vinieron a Siclag al tercer d\u00eda, los de Amalec hab\u00edan invadido el Neguev y a Siclag, y hab\u00edan asolado a Siclag y le hab\u00edan prendido fuego.",
   "2": "Y se hab\u00edan llevado cautivas a las mujeres y a todos los que estaban all\u00ed, desde el menor hasta el mayor; pero a nadie hab\u00edan dado muerte, sino se los hab\u00edan llevado al seguir su camino.",
   "3": "Vino, pues, David con los suyos a la ciudad, y he aqu\u00ed que estaba quemada, y sus mujeres y sus hijos e hijas hab\u00edan sido llevados cautivos.",

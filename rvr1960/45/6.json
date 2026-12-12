@@ -1,6 +1,14 @@
 {
   "book": "Romanos",
   "chapter": 6,
+  "headings": {
+    "1": [
+      "Muertos al pecado"
+    ],
+    "15": [
+      "Siervos de la justicia"
+    ]
+  },
   "1": "\u00bfQu\u00e9, pues, diremos? \u00bfPerseveraremos en el pecado para que la gracia abunde?",
   "2": "En ninguna manera. Porque los que hemos muerto al pecado, \u00bfc\u00f3mo viviremos a\u00fan en \u00e9l?",
   "3": "\u00bfO no sab\u00e9is que todos los que hemos sido bautizados en Cristo Jes\u00fas, hemos sido bautizados en su muerte?",

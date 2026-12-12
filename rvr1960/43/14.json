@@ -1,6 +1,14 @@
 {
   "book": "S.Juan",
   "chapter": 14,
+  "headings": {
+    "1": [
+      "Jes\u00fas, el camino al Padre"
+    ],
+    "15": [
+      "La promesa del Esp\u00edritu Santo"
+    ]
+  },
   "1": "No se turbe vuestro coraz\u00f3n; cre\u00e9is en Dios, creed tambi\u00e9n en m\u00ed.",
   "2": "En la casa de mi Padre muchas moradas hay; si as\u00ed no fuera, yo os lo hubiera dicho; voy, pues, a preparar lugar para vosotros.",
   "3": "Y si me fuere y os preparare lugar, vendr\u00e9 otra vez, y os tomar\u00e9 a m\u00ed mismo, para que donde yo estoy, vosotros tambi\u00e9n est\u00e9is.",

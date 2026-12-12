@@ -1,6 +1,14 @@
 {
   "book": "Hechos",
   "chapter": 3,
+  "headings": {
+    "1": [
+      "Curaci\u00f3n de un cojo"
+    ],
+    "11": [
+      "Discurso de Pedro en el p\u00f3rtico de Salom\u00f3n"
+    ]
+  },
   "1": "Pedro y Juan sub\u00edan juntos al templo a la hora novena, la de la oraci\u00f3n.",
   "2": "Y era tra\u00eddo un hombre cojo de nacimiento, a quien pon\u00edan cada d\u00eda a la puerta del templo que se llama la Hermosa, para que pidiese limosna de los que entraban en el templo.",
   "3": "Este, cuando vio a Pedro y a Juan que iban a entrar en el templo, les rogaba que le diesen limosna.",

@@ -1,6 +1,17 @@
 {
   "book": "Isa\u00edas",
   "chapter": 1,
+  "headings": {
+    "1": [
+      "Una naci\u00f3n pecadora"
+    ],
+    "10": [
+      "Llamamiento al arrepentimiento verdadero"
+    ],
+    "21": [
+      "Juicio y redenci\u00f3n de Jerusal\u00e9n"
+    ]
+  },
   "1": "Visi\u00f3n de Isa\u00edas hijo de Amoz, la cual vio acerca de Jud\u00e1 y Jerusal\u00e9n en d\u00edas de Uz\u00edas, Jotam, Acaz y Ezequ\u00edas, reyes de Jud\u00e1.",
   "2": "O\u00edd, cielos, y escucha t\u00fa, tierra; porque habla Jehov\u00e1: Cri\u00e9 hijos, y los engrandec\u00ed, y ellos se rebelaron contra m\u00ed.",
   "3": "El buey conoce a su due\u00f1o, y el asno el pesebre de su se\u00f1or; Israel no entiende, mi pueblo no tiene conocimiento.",

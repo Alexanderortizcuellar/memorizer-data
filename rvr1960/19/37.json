@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 37,
+  "headings": {
+    "1": [
+      "El camino de los malos"
+    ]
+  },
   "1": "/nNo te impacientes a causa de los malignos, /nNi tengas envidia de los que hacen iniquidad.",
   "2": "/nPorque como hierba ser\u00e1n pronto cortados, /nY como la hierba verde se secar\u00e1n.",
   "3": "/nConf\u00eda en Jehov\u00e1, y haz el bien; /nY habitar\u00e1s en la tierra, y te apacentar\u00e1s de la verdad.",

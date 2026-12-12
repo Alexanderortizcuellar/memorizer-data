@@ -1,6 +1,26 @@
 {
   "book": "Matthew",
   "chapter": 21,
+  "headings": {
+    "1": [
+      "The Triumphal Entry"
+    ],
+    "12": [
+      "Jesus Cleanses the Temple"
+    ],
+    "18": [
+      "Jesus Curses the Fig Tree"
+    ],
+    "23": [
+      "The Authority of Jesus Challenged"
+    ],
+    "28": [
+      "The Parable of the Two Sons"
+    ],
+    "33": [
+      "The Parable of the Tenants"
+    ]
+  },
   "1": "Now when they drew near to Jerusalem and came to Bethphage, to the Mount of Olives, then Jesus sent two disciples,",
   "2": "saying to them, Go into the village in front of you, and immediately you will find a donkey tied, and a colt with her. Untie them and bring them to me.",
   "3": "If anyone says anything to you, you shall say, The Lord needs them, and he will send them at once.",

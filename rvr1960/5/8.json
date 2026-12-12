@@ -1,6 +1,14 @@
 {
   "book": "Deuteronomio",
   "chapter": 8,
+  "headings": {
+    "1": [
+      "La buena tierra que han de poseer"
+    ],
+    "11": [
+      "Amonestaci\u00f3n de no olvidar a Dios"
+    ]
+  },
   "1": "Cuidar\u00e9is de poner por obra todo mandamiento que yo os ordeno hoy, para que viv\u00e1is, y se\u00e1is multiplicados, y entr\u00e9is y pose\u00e1is la tierra que Jehov\u00e1 prometi\u00f3 con juramento a vuestros padres.",
   "2": "Y te acordar\u00e1s de todo el camino por donde te ha tra\u00eddo Jehov\u00e1 tu Dios estos cuarenta a\u00f1os en el desierto, para afligirte, para probarte, para saber lo que hab\u00eda en tu coraz\u00f3n, si hab\u00edas de guardar o no sus mandamientos.",
   "3": "Y te afligi\u00f3, y te hizo tener hambre, y te sustent\u00f3 con man\u00e1, comida que no conoc\u00edas t\u00fa, ni tus padres la hab\u00edan conocido, para hacerte saber que no s\u00f3lo de pan vivir\u00e1 el hombre, mas de todo lo que sale de la boca de Jehov\u00e1 vivir\u00e1 el hombre.",

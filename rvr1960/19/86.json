@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 86,
+  "headings": {
+    "1": [
+      "Oraci\u00f3n pidiendo la continuada misericordia de Dios"
+    ]
+  },
   "1": "/nInclina, oh Jehov\u00e1, tu o\u00eddo, y esc\u00fachame, /nPorque estoy afligido y menesteroso.",
   "2": "/nGuarda mi alma, porque soy piadoso; /nSalva t\u00fa, oh Dios m\u00edo, a tu siervo que en ti conf\u00eda.",
   "3": "/nTen misericordia de m\u00ed, oh Jehov\u00e1; /nPorque a ti clamo todo el d\u00eda.",

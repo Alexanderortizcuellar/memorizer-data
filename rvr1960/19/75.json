@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 75,
+  "headings": {
+    "1": [
+      "Dios abate al malo y exalta al justo"
+    ]
+  },
   "1": "/nGracias te damos, oh Dios, gracias te damos, /nPues cercano est\u00e1 tu nombre; /nLos hombres cuentan tus maravillas.",
   "2": "/nAl tiempo que se\u00f1alar\u00e9 /nYo juzgar\u00e9 rectamente.",
   "3": "/nSe arruinaban la tierra y sus moradores; /nYo sostengo sus columnas. Selah",

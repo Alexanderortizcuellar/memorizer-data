@@ -1,6 +1,11 @@
 {
   "book": "Ezequiel",
   "chapter": 1,
+  "headings": {
+    "1": [
+      "La visi\u00f3n de la gloria divina"
+    ]
+  },
   "1": "Aconteci\u00f3 en el a\u00f1o treinta, en el mes cuarto, a los cinco d\u00edas del mes, que estando yo en medio de los cautivos junto al r\u00edo Quebar, los cielos se abrieron, y vi visiones de Dios.",
   "2": "En el quinto a\u00f1o de la deportaci\u00f3n del rey Joaqu\u00edn, a los cinco d\u00edas del mes,",
   "3": "vino palabra de Jehov\u00e1 al sacerdote Ezequiel hijo de Buzi, en la tierra de los caldeos, junto al r\u00edo Quebar; vino all\u00ed sobre \u00e9l la mano de Jehov\u00e1.",

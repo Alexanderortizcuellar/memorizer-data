@@ -1,6 +1,20 @@
 {
   "book": "S. Mateo",
   "chapter": 17,
+  "headings": {
+    "1": [
+      "La transfiguraci\u00f3n"
+    ],
+    "14": [
+      "Jes\u00fas sana a un muchacho lun\u00e1tico"
+    ],
+    "22": [
+      "Jes\u00fas anuncia otra vez su muerte"
+    ],
+    "24": [
+      "Pago del impuesto del templo"
+    ]
+  },
   "1": "Seis d\u00edas despu\u00e9s, Jes\u00fas tom\u00f3 a Pedro, a Jacobo y a Juan su hermano, y los llev\u00f3 aparte a un monte alto;",
   "2": "y se transfigur\u00f3 delante de ellos, y resplandeci\u00f3 su rostro como el sol, y sus vestidos se hicieron blancos como la luz.",
   "3": "Y he aqu\u00ed les aparecieron Mois\u00e9s y El\u00edas, hablando con \u00e9l.",

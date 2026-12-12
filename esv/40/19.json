@@ -1,6 +1,17 @@
 {
   "book": "Matthew",
   "chapter": 19,
+  "headings": {
+    "1": [
+      "Teaching About Divorce"
+    ],
+    "13": [
+      "Let the Children Come to Me"
+    ],
+    "16": [
+      "The Rich Young Man"
+    ]
+  },
   "1": "Now when Jesus had finished these sayings, he went away from Galilee and entered the region of Judea beyond the Jordan.",
   "2": "And large crowds followed him, and he healed them there.",
   "3": "And Pharisees came up to him and tested him by asking, Is it lawful to divorce one\u2019s wife for any cause?",

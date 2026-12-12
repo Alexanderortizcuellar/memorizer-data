@@ -1,6 +1,17 @@
 {
   "book": "1 Kings",
   "chapter": 2,
+  "headings": {
+    "1": [
+      "David's Instructions to Solomon"
+    ],
+    "10": [
+      "The Death of David"
+    ],
+    "13": [
+      "Solomon's Reign Established"
+    ]
+  },
   "1": "When David\u2019s time to die drew near, he commanded Solomon his son, saying,",
   "2": "I am about to go the way of all the earth. Be strong, and show yourself a man,",
   "3": "and keep the charge of the Lord your God, walking in his ways and keeping his statutes, his commandments, his rules, and his testimonies, as it is written in the Law of Moses, that you may prosper in all that you do and wherever you turn,",

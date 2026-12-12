@@ -1,6 +1,14 @@
 {
   "book": "S. Mateo",
   "chapter": 2,
+  "headings": {
+    "1": [
+      "La visita de los magos"
+    ],
+    "13": [
+      "Matanza de los ni\u00f1os"
+    ]
+  },
   "1": "Cuando Jes\u00fas naci\u00f3 en Bel\u00e9n de Judea en d\u00edas del rey Herodes, vinieron del oriente a Jerusal\u00e9n unos magos,",
   "2": "diciendo: \u00bfD\u00f3nde est\u00e1 el rey de los jud\u00edos, que ha nacido? Porque su estrella hemos visto en el oriente, y venimos a adorarle.",
   "3": "Oyendo esto, el rey Herodes se turb\u00f3, y toda Jerusal\u00e9n con \u00e9l.",

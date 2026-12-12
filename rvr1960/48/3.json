@@ -1,6 +1,17 @@
 {
   "book": "G\u00e1latas",
   "chapter": 3,
+  "headings": {
+    "1": [
+      "El Esp\u00edritu se recibe por la fe"
+    ],
+    "6": [
+      "El pacto de Dios con Abraham"
+    ],
+    "19": [
+      "El prop\u00f3sito de la ley"
+    ]
+  },
   "1": "\u00a1Oh g\u00e1latas insensatos! \u00bfqui\u00e9n os fascin\u00f3 para no obedecer a la verdad, a vosotros ante cuyos ojos Jesucristo fue ya presentado claramente entre vosotros como crucificado?",
   "2": "Esto solo quiero saber de vosotros: \u00bfRecibisteis el Esp\u00edritu por las obras de la ley, o por el o\u00edr con fe?",
   "3": "\u00bfTan necios sois? \u00bfHabiendo comenzado por el Esp\u00edritu, ahora vais a acabar por la carne?",

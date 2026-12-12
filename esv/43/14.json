@@ -1,6 +1,14 @@
 {
   "book": "John",
   "chapter": 14,
+  "headings": {
+    "1": [
+      "I Am the Way, and the Truth, and the Life"
+    ],
+    "15": [
+      "Jesus Promises the Holy Spirit"
+    ]
+  },
   "1": "Let not your hearts be troubled. Believe in God; believe also in me.",
   "2": "In my Father\u2019s house are many rooms. If it were not so, would I have told you that I go to prepare a place for you?",
   "3": "And if I go and prepare a place for you, I will come again and will take you to myself, that where I am you may be also.",

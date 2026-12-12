@@ -1,6 +1,32 @@
 {
   "book": "Matthew",
   "chapter": 12,
+  "headings": {
+    "1": [
+      "Jesus Is Lord of the Sabbath"
+    ],
+    "9": [
+      "A Man with a Withered Hand"
+    ],
+    "15": [
+      "God's Chosen Servant"
+    ],
+    "22": [
+      "Blasphemy Against the Holy Spirit"
+    ],
+    "33": [
+      "A Tree Is Known by Its Fruit"
+    ],
+    "38": [
+      "The Sign of Jonah"
+    ],
+    "43": [
+      "Return of an Unclean Spirit"
+    ],
+    "46": [
+      "Jesus' Mother and Brothers"
+    ]
+  },
   "1": "At that time Jesus went through the grainfields on the Sabbath. His disciples were hungry, and they began to pluck heads of grain and to eat.",
   "2": "But when the Pharisees saw it, they said to him, Look, your disciples are doing what is not lawful to do on the Sabbath.",
   "3": "He said to them, Have you not read what David did when he was hungry, and those who were with him :",

@@ -1,6 +1,11 @@
 {
   "book": "1 Corinthians",
   "chapter": 8,
+  "headings": {
+    "1": [
+      "Food Offered to Idols"
+    ]
+  },
   "1": "Now concerning food offered to idols : we know that all of us possess knowledge. This knowledge puffs up, but love builds up.",
   "2": "If anyone imagines that he knows something, he does not yet know as he ought to know.",
   "3": "But if anyone loves God, he is known by God.",

@@ -1,6 +1,17 @@
 {
   "book": "G\u00e1latas",
   "chapter": 1,
+  "headings": {
+    "1": [
+      "Salutaci\u00f3n"
+    ],
+    "6": [
+      "No hay otro evangelio"
+    ],
+    "11": [
+      "El ministerio de Pablo"
+    ]
+  },
   "1": "Pablo, ap\u00f3stol (no de hombres ni por hombre, sino por Jesucristo y por Dios el Padre que lo resucit\u00f3 de los muertos),",
   "2": "y todos los hermanos que est\u00e1n conmigo, a las iglesias de Galacia:",
   "3": "Gracia y paz sean a vosotros, de Dios el Padre y de nuestro Se\u00f1or Jesucristo,",

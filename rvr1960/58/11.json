@@ -1,6 +1,11 @@
 {
   "book": "Hebreos",
   "chapter": 11,
+  "headings": {
+    "1": [
+      "La fe"
+    ]
+  },
   "1": "Es, pues, la fe la certeza de lo que se espera, la convicci\u00f3n de lo que no se ve.",
   "2": "Porque por ella alcanzaron buen testimonio los antiguos.",
   "3": "Por la fe entendemos haber sido constituido el universo por la palabra de Dios, de modo que lo que se ve fue hecho de lo que no se ve\u00eda.",

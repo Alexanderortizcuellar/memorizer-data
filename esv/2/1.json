@@ -1,6 +1,14 @@
 {
   "book": "Exodus",
   "chapter": 1,
+  "headings": {
+    "1": [
+      "Israel Increases Greatly in Egypt"
+    ],
+    "8": [
+      "Pharaoh Oppresses Israel"
+    ]
+  },
   "1": "These are the names of the sons of Israel who came to Egypt with Jacob, each with his household :",
   "2": "Reuben, Simeon, Levi, and Judah,",
   "3": "Issachar, Zebulun, and Benjamin,",

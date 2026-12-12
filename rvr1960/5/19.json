@@ -1,6 +1,14 @@
 {
   "book": "Deuteronomio",
   "chapter": 19,
+  "headings": {
+    "1": [
+      "Las ciudades de refugio"
+    ],
+    "15": [
+      "Leyes sobre el testimonio"
+    ]
+  },
   "1": "Cuando Jehov\u00e1 tu Dios destruya a las naciones cuya tierra Jehov\u00e1 tu Dios te da a ti, y t\u00fa las heredes, y habites en sus ciudades, y en sus casas;",
   "2": "te apartar\u00e1s tres ciudades en medio de la tierra que Jehov\u00e1 tu Dios te da para que la poseas.",
   "3": "Arreglar\u00e1s los caminos, y dividir\u00e1s en tres partes la tierra que Jehov\u00e1 tu Dios te dar\u00e1 en heredad, y ser\u00e1 para que todo homicida huya all\u00ed.",

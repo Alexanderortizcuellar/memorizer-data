@@ -1,6 +1,20 @@
 {
   "book": "Jeremiah",
   "chapter": 52,
+  "headings": {
+    "1": [
+      "The Fall of Jerusalem Recounted"
+    ],
+    "12": [
+      "The Temple Burned"
+    ],
+    "24": [
+      "The People Exiled to Babylon"
+    ],
+    "31": [
+      "Jehoiachin Released from Prison"
+    ]
+  },
   "1": "Zedekiah was twenty one years old when he became king, and he reigned eleven years in Jerusalem. His mother\u2019s name was Hamutal the daughter of Jeremiah of Libnah.",
   "2": "And he did what was evil in the sight of the Lord, according to all that Jehoiakim had done.",
   "3": "For because of the anger of the Lord it came to the point in Jerusalem and Judah that he cast them out from his presence. And Zedekiah rebelled against the king of Babylon.",

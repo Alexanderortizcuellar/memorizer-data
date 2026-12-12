@@ -1,6 +1,17 @@
 {
   "book": "2 Chronicles",
   "chapter": 1,
+  "headings": {
+    "1": [
+      "Solomon Worships at Gibeon"
+    ],
+    "7": [
+      "Solomon Prays for Wisdom"
+    ],
+    "14": [
+      "Solomon Given Wealth"
+    ]
+  },
   "1": "Solomon the son of David established himself in his kingdom, and the Lord his God was with him and made him exceedingly great.",
   "2": "Solomon spoke to all Israel, to the commanders of thousands and of hundreds, to the judges, and to all the leaders in all Israel, the heads of fathers \u2019 houses.",
   "3": "And Solomon, and all the assembly with him, went to the high place that was at Gibeon, for the tent of meeting of God, which Moses the servant of the Lord had made in the wilderness, was there.",

@@ -1,6 +1,17 @@
 {
   "book": "1 Timothy",
   "chapter": 3,
+  "headings": {
+    "1": [
+      "Qualifications for Overseers"
+    ],
+    "8": [
+      "Qualifications for Deacons"
+    ],
+    "14": [
+      "The Mystery of Godliness"
+    ]
+  },
   "1": "The saying is trustworthy : If anyone aspires to the office of overseer, he desires a noble task.",
   "2": "Therefore an overseer must be above reproach, the husband of one wife, sober minded, self controlled, respectable, hospitable, able to teach,",
   "3": "not a drunkard, not violent but gentle, not quarrelsome, not a lover of money.",

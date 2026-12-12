@@ -1,6 +1,14 @@
 {
   "book": "Efesios",
   "chapter": 2,
+  "headings": {
+    "1": [
+      "Salvos por gracia"
+    ],
+    "11": [
+      "Reconciliaci\u00f3n por medio de la cruz"
+    ]
+  },
   "1": "Y \u00e9l os dio vida a vosotros, cuando estabais muertos en vuestros delitos y pecados,",
   "2": "en los cuales anduvisteis en otro tiempo, siguiendo la corriente de este mundo, conforme al pr\u00edncipe de la potestad del aire, el esp\u00edritu que ahora opera en los hijos de desobediencia,",
   "3": "entre los cuales tambi\u00e9n todos nosotros vivimos en otro tiempo en los deseos de nuestra carne, haciendo la voluntad de la carne y de los pensamientos, y \u00e9ramos por naturaleza hijos de ira, lo mismo que los dem\u00e1s.",

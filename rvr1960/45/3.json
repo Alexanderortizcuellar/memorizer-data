@@ -1,6 +1,14 @@
 {
   "book": "Romanos",
   "chapter": 3,
+  "headings": {
+    "9": [
+      "No hay justo"
+    ],
+    "21": [
+      "La justicia es por medio de la fe"
+    ]
+  },
   "1": "\u00bfQu\u00e9 ventaja tiene, pues, el jud\u00edo? \u00bfo de qu\u00e9 aprovecha la circuncisi\u00f3n?",
   "2": "Mucho, en todas maneras. Primero, ciertamente, que les ha sido confiada la palabra de Dios.",
   "3": "\u00bfPues qu\u00e9, si algunos de ellos han sido incr\u00e9dulos? \u00bfSu incredulidad habr\u00e1 hecho nula la fidelidad de Dios?",

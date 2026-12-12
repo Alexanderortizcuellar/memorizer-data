@@ -1,6 +1,17 @@
 {
   "book": "Isa\u00edas",
   "chapter": 42,
+  "headings": {
+    "1": [
+      "El Siervo de Jehov\u00e1"
+    ],
+    "10": [
+      "Alabanza por la liberaci\u00f3n poderosa de Jehov\u00e1"
+    ],
+    "18": [
+      "Israel no aprende de la disciplina"
+    ]
+  },
   "1": "He aqu\u00ed mi siervo, yo le sostendr\u00e9; mi escogido, en quien mi alma tiene contentamiento; he puesto sobre \u00e9l mi Esp\u00edritu; \u00e9l traer\u00e1 justicia a las naciones.",
   "2": "No gritar\u00e1, ni alzar\u00e1 su voz, ni la har\u00e1 o\u00edr en las calles.",
   "3": "No quebrar\u00e1 la ca\u00f1a cascada, ni apagar\u00e1 el p\u00e1bilo que humeare; por medio de la verdad traer\u00e1 justicia.",

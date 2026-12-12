@@ -1,6 +1,14 @@
 {
   "book": "Numbers",
   "chapter": 34,
+  "headings": {
+    "1": [
+      "Boundaries of the Land"
+    ],
+    "16": [
+      "List of Tribal Chiefs"
+    ]
+  },
   "1": "The Lord spoke to Moses, saying,",
   "2": "Command the people of Israel, and say to them, When you enter the land of Canaan ( this is the land that shall fall to you for an inheritance, the land of Canaan as defined by its borders ),",
   "3": "your south side shall be from the wilderness of Zin alongside Edom, and your southern border shall run from the end of the Salt Sea on the east.",

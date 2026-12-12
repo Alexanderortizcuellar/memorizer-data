@@ -1,6 +1,26 @@
 {
   "book": "Luke",
   "chapter": 4,
+  "headings": {
+    "1": [
+      "The Temptation of Jesus"
+    ],
+    "14": [
+      "Jesus Begins His Ministry"
+    ],
+    "16": [
+      "Jesus Rejected at Nazareth"
+    ],
+    "31": [
+      "Jesus Heals a Man with an Unclean Demon"
+    ],
+    "38": [
+      "Jesus Heals Many"
+    ],
+    "42": [
+      "Jesus Preaches in Synagogues"
+    ]
+  },
   "1": "And Jesus, full of the Holy Spirit, returned from the Jordan and was led by the Spirit in the wilderness",
   "2": "for forty days, being tempted by the devil. And he ate nothing during those days. And when they were ended, he was hungry.",
   "3": "The devil said to him, If you are the Son of God, command this stone to become bread.",

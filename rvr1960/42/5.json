@@ -1,6 +1,23 @@
 {
   "book": "S. Lucas",
   "chapter": 5,
+  "headings": {
+    "1": [
+      "La pesca milagrosa"
+    ],
+    "12": [
+      "Jes\u00fas sana a un leproso"
+    ],
+    "17": [
+      "Jes\u00fas sana a un paral\u00edtico"
+    ],
+    "27": [
+      "Llamamiento de Lev\u00ed"
+    ],
+    "33": [
+      "La pregunta sobre el ayuno"
+    ]
+  },
   "1": "Aconteci\u00f3 que estando Jes\u00fas junto al lago de Genesaret, el gent\u00edo se agolpaba sobre \u00e9l para o\u00edr la palabra de Dios.",
   "2": "Y vio dos barcas que estaban cerca de la orilla del lago; y los pescadores, habiendo descendido de ellas, lavaban sus redes.",
   "3": "Y entrando en una de aquellas barcas, la cual era de Sim\u00f3n, le rog\u00f3 que la apartase de tierra un poco; y sent\u00e1ndose, ense\u00f1aba desde la barca a la multitud.",

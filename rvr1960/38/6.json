@@ -1,6 +1,14 @@
 {
   "book": "Zacar\u00edas",
   "chapter": 6,
+  "headings": {
+    "1": [
+      "Los cuatro carros"
+    ],
+    "9": [
+      "Coronaci\u00f3n simb\u00f3lica de Josu\u00e9"
+    ]
+  },
   "1": "De nuevo alc\u00e9 mis ojos y mir\u00e9, y he aqu\u00ed cuatro carros que sal\u00edan de entre dos montes; y aquellos montes eran de bronce.",
   "2": "En el primer carro hab\u00eda caballos alazanes, en el segundo carro caballos negros,",
   "3": "en el tercer carro caballos blancos, y en el cuarto carro caballos overos rucios rodados.",

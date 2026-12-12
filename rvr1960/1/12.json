@@ -1,6 +1,14 @@
 {
   "book": "G\u00e9nesis",
   "chapter": 12,
+  "headings": {
+    "1": [
+      "Dios llama a Abram"
+    ],
+    "10": [
+      "Abram en Egipto"
+    ]
+  },
   "1": "Pero Jehov\u00e1 hab\u00eda dicho a Abram: Vete de tu tierra y de tu parentela, y de la casa de tu padre, a la tierra que te mostrar\u00e9.",
   "2": "Y har\u00e9 de ti una naci\u00f3n grande, y te bendecir\u00e9, y engrandecer\u00e9 tu nombre, y ser\u00e1s bendici\u00f3n.",
   "3": "Bendecir\u00e9 a los que te bendijeren, y a los que te maldijeren maldecir\u00e9; y ser\u00e1n benditas en ti todas las familias de la tierra.",

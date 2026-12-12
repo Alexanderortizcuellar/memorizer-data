@@ -1,6 +1,26 @@
 {
   "book": "Luke",
   "chapter": 18,
+  "headings": {
+    "1": [
+      "The Parable of the Persistent Widow"
+    ],
+    "9": [
+      "The Pharisee and the Tax Collector"
+    ],
+    "15": [
+      "Let the Children Come to Me"
+    ],
+    "18": [
+      "The Rich Ruler"
+    ],
+    "31": [
+      "Jesus Foretells His Death a Third Time"
+    ],
+    "35": [
+      "Jesus Heals a Blind Beggar"
+    ]
+  },
   "1": "And he told them a parable to the effect that they ought always to pray and not lose heart.",
   "2": "He said, In a certain city there was a judge who neither feared God nor respected man.",
   "3": "And there was a widow in that city who kept coming to him and saying, Give me justice against my adversary.",

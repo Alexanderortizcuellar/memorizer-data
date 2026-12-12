@@ -1,6 +1,17 @@
 {
   "book": "Romans",
   "chapter": 16,
+  "headings": {
+    "1": [
+      "Personal Greetings"
+    ],
+    "17": [
+      "Final Instructions and Greetings"
+    ],
+    "24": [
+      "Doxology"
+    ]
+  },
   "1": "I commend to you our sister Phoebe, a servant of the church at Cenchreae,",
   "2": "that you may welcome her in the Lord in a way worthy of the saints, and help her in whatever she may need from you, for she has been a patron of many and of myself as well.",
   "3": "Greet Prisca and Aquila, my fellow workers in Christ Jesus,",

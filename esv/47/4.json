@@ -1,6 +1,14 @@
 {
   "book": "2 Corinthians",
   "chapter": 4,
+  "headings": {
+    "1": [
+      "The Light of the Gospel"
+    ],
+    "7": [
+      "Treasure in Jars of Clay"
+    ]
+  },
   "1": "Therefore, having this ministry by the mercy of God, we do not lose heart.",
   "2": "But we have renounced disgraceful, underhanded ways. We refuse to practice cunning or to tamper with God\u2019s word, but by the open statement of the truth we would commend ourselves to everyone\u2019s conscience in the sight of God.",
   "3": "And even if our gospel is veiled, it is veiled to those who are perishing.",

@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 40,
+  "headings": {
+    "1": [
+      "Alabanza por la liberaci\u00f3n divina"
+    ]
+  },
   "1": "/nPacientemente esper\u00e9 a Jehov\u00e1, /nY se inclin\u00f3 a m\u00ed, y oy\u00f3 mi clamor.",
   "2": "/nY me hizo sacar del pozo de la desesperaci\u00f3n, del lodo cenagoso; /nPuso mis pies sobre pe\u00f1a, y enderez\u00f3 mis pasos.",
   "3": "/nPuso luego en mi boca c\u00e1ntico nuevo, alabanza a nuestro Dios. /nVer\u00e1n esto muchos, y temer\u00e1n, /nY confiar\u00e1n en Jehov\u00e1.",

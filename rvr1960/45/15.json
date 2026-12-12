@@ -1,6 +1,14 @@
 {
   "book": "Romanos",
   "chapter": 15,
+  "headings": {
+    "7": [
+      "El evangelio a los gentiles"
+    ],
+    "22": [
+      "Pablo se propone ir a Roma"
+    ]
+  },
   "1": "As\u00ed que, los que somos fuertes debemos soportar las flaquezas de los d\u00e9biles, y no agradarnos a nosotros mismos.",
   "2": "Cada uno de nosotros agrade a su pr\u00f3jimo en lo que es bueno, para edificaci\u00f3n.",
   "3": "Porque ni aun Cristo se agrad\u00f3 a s\u00ed mismo; antes bien, como est\u00e1 escrito: Los vituperios de los que te vituperaban, cayeron sobre m\u00ed.",

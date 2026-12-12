@@ -1,6 +1,14 @@
 {
   "book": "Titus",
   "chapter": 1,
+  "headings": {
+    "1": [
+      "Greeting"
+    ],
+    "5": [
+      "Qualifications for Elders"
+    ]
+  },
   "1": "Paul, a servant of God and an apostle of Jesus Christ, for the sake of the faith of God\u2019s elect and their knowledge of the truth, which accords with godliness,",
   "2": "in hope of eternal life, which God, who never lies, promised before the ages began",
   "3": "and at the proper time manifested in his word through the preaching with which I have been entrusted by the command of God our Savior;",

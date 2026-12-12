@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 6,
+  "headings": {
+    "1": [
+      "Oraci\u00f3n pidiendo misericordia en tiempo de prueba"
+    ]
+  },
   "1": "/nJehov\u00e1, no me reprendas en tu enojo, /nNi me castigues con tu ira.",
   "2": "/nTen misericordia de m\u00ed, oh Jehov\u00e1, porque estoy enfermo; /nS\u00e1name, oh Jehov\u00e1, porque mis huesos se estremecen.",
   "3": "/nMi alma tambi\u00e9n est\u00e1 muy turbada; /nY t\u00fa, Jehov\u00e1, \u00bfhasta cu\u00e1ndo?",

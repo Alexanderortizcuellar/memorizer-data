@@ -1,6 +1,17 @@
 {
   "book": "Hechos",
   "chapter": 17,
+  "headings": {
+    "1": [
+      "El alboroto en Tesal\u00f3nica"
+    ],
+    "10": [
+      "Pablo y Silas en Berea"
+    ],
+    "16": [
+      "Pablo en Atenas"
+    ]
+  },
   "1": "Pasando por Anf\u00edpolis y Apolonia, llegaron a Tesal\u00f3nica, donde hab\u00eda una sinagoga de los jud\u00edos.",
   "2": "Y Pablo, como acostumbraba, fue a ellos, y por tres d\u00edas de reposo discuti\u00f3 con ellos,",
   "3": "declarando y exponiendo por medio de las Escrituras, que era necesario que el Cristo padeciese, y resucitase de los muertos; y que Jes\u00fas, a quien yo os anuncio, dec\u00eda \u00e9l, es el Cristo.",

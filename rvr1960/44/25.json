@@ -1,6 +1,14 @@
 {
   "book": "Hechos",
   "chapter": 25,
+  "headings": {
+    "1": [
+      "Pablo apela a C\u00e9sar"
+    ],
+    "13": [
+      "Pablo ante Agripa y Berenice"
+    ]
+  },
   "1": "Llegado, pues, Festo a la provincia, subi\u00f3 de Cesarea a Jerusal\u00e9n tres d\u00edas despu\u00e9s.",
   "2": "Y los principales sacerdotes y los m\u00e1s influyentes de los jud\u00edos se presentaron ante \u00e9l contra Pablo, y le rogaron,",
   "3": "pidiendo contra \u00e9l, como gracia, que le hiciese traer a Jerusal\u00e9n; preparando ellos una celada para matarle en el camino.",

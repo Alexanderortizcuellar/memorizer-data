@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 95,
+  "headings": {
+    "1": [
+      "C\u00e1ntico de alabanza y de adoraci\u00f3n"
+    ]
+  },
   "1": "/nVenid, aclamemos alegremente a Jehov\u00e1; /nCantemos con j\u00fabilo a la roca de nuestra salvaci\u00f3n.",
   "2": "/nLleguemos ante su presencia con alabanza; /nAclam\u00e9mosle con c\u00e1nticos.",
   "3": "/nPorque Jehov\u00e1 es Dios grande, /nY Rey grande sobre todos los dioses.",

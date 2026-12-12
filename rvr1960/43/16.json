@@ -1,6 +1,17 @@
 {
   "book": "S.Juan",
   "chapter": 16,
+  "headings": {
+    "5": [
+      "La obra del Esp\u00edritu Santo"
+    ],
+    "16": [
+      "La tristeza se convertir\u00e1 en gozo"
+    ],
+    "25": [
+      "Yo he vencido al mundo"
+    ]
+  },
   "1": "Estas cosas os he hablado, para que no teng\u00e1is tropiezo.",
   "2": "Os expulsar\u00e1n de las sinagogas; y aun viene la hora cuando cualquiera que os mate, pensar\u00e1 que rinde servicio a Dios.",
   "3": "Y har\u00e1n esto porque no conocen al Padre ni a m\u00ed.",

@@ -1,6 +1,11 @@
 {
   "book": "Proverbios",
   "chapter": 28,
+  "headings": {
+    "1": [
+      "Proverbios antit\u00e9ticos"
+    ]
+  },
   "1": "/nHuye el imp\u00edo sin que nadie lo persiga; /nMas el justo est\u00e1 confiado como un le\u00f3n.",
   "2": "/nPor la rebeli\u00f3n de la tierra sus pr\u00edncipes son muchos; /nMas por el hombre entendido y sabio permanece estable.",
   "3": "/nEl hombre pobre y robador de los pobres /nEs como lluvia torrencial que deja sin pan.",

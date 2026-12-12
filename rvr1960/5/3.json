@@ -1,6 +1,17 @@
 {
   "book": "Deuteronomio",
   "chapter": 3,
+  "headings": {
+    "1": [
+      "Israel derrota a Og rey de Bas\u00e1n"
+    ],
+    "12": [
+      "Rub\u00e9n, Gad y la media tribu de Manas\u00e9s se establecen al oriente del Jord\u00e1n"
+    ],
+    "23": [
+      "No se le permite a Mois\u00e9s entrar a Cana\u00e1n"
+    ]
+  },
   "1": "Volvimos, pues, y subimos camino de Bas\u00e1n, y nos sali\u00f3 al encuentro Og rey de Bas\u00e1n para pelear, \u00e9l y todo su pueblo, en Edrei.",
   "2": "Y me dijo Jehov\u00e1: No tengas temor de \u00e9l, porque en tu mano he entregdo a \u00e9l y a todo su pueblo, con su tierra; y har\u00e1s con \u00e9l como hiciste con Seh\u00f3n rey amorreo, que habitaba en Hesb\u00f3n.",
   "3": "Y Jehov\u00e1 nuestro Dios entreg\u00f3 tambi\u00e9n en nuestra mano a Og rey de Bas\u00e1n, y a todo su pueblo, al cual derrotamos hasta acabar con todos.",

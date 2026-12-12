@@ -1,6 +1,17 @@
 {
   "book": "1 Chronicles",
   "chapter": 5,
+  "headings": {
+    "1": [
+      "Descendants of Reuben"
+    ],
+    "11": [
+      "Descendants of Gad"
+    ],
+    "23": [
+      "The Half-Tribe of Manasseh"
+    ]
+  },
   "1": "The sons of Reuben the firstborn of Israel ( for he was the firstborn, but because he defiled his father\u2019s couch, his birthright was given to the sons of Joseph the son of Israel, so that he could not be enrolled as the oldest son;",
   "2": "though Judah became strong among his brothers and a chief came from him, yet the birthright belonged to Joseph ),",
   "3": "the sons of Reuben, the firstborn of Israel : Hanoch, Pallu, Hezron, and Carmi.",

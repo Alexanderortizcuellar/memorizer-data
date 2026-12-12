@@ -1,6 +1,32 @@
 {
   "book": "Luke",
   "chapter": 8,
+  "headings": {
+    "1": [
+      "Women Accompanying Jesus"
+    ],
+    "4": [
+      "The Parable of the Sower"
+    ],
+    "9": [
+      "The Purpose of the Parables"
+    ],
+    "16": [
+      "A Lamp Under a Jar"
+    ],
+    "19": [
+      "Jesus' Mother and Brothers"
+    ],
+    "22": [
+      "Jesus Calms a Storm"
+    ],
+    "26": [
+      "Jesus Heals a Man with a Demon"
+    ],
+    "40": [
+      "Jesus Heals a Woman and Jairus's Daughter"
+    ]
+  },
   "1": "Soon afterward he went on through cities and villages, proclaiming and bringing the good news of the kingdom of God. And the twelve were with him,",
   "2": "and also some women who had been healed of evil spirits and infirmities : Mary, called Magdalene, from whom seven demons had gone out,",
   "3": "and Joanna, the wife of Chuza, Herod\u2019s household manager, and Susanna, and many others, who provided for them out of their means.",

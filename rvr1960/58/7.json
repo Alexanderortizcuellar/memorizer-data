@@ -1,6 +1,11 @@
 {
   "book": "Hebreos",
   "chapter": 7,
+  "headings": {
+    "1": [
+      "El sacerdocio de Melquisedec"
+    ]
+  },
   "1": "Porque este Melquisedec, rey de Salem, sacerdote del Dios Alt\u00edsimo, que sali\u00f3 a recibir a Abraham que volv\u00eda de la derrota de los reyes, y le bendijo,",
   "2": "a quien asimismo dio Abraham los diezmos de todo; cuyo nombre significa primeramente Rey de justicia, y tambi\u00e9n Rey de Salem, esto es, Rey de paz;",
   "3": "sin padre, sin madre, sin genealog\u00eda; que ni tiene principio de d\u00edas, ni fin de vida, sino hecho semejante al Hijo de Dios, permanece sacerdote para siempre.",

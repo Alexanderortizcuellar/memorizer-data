@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 104,
+  "headings": {
+    "1": [
+      "Dios cuida de su creaci\u00f3n"
+    ]
+  },
   "1": "/nBendice, alma m\u00eda, a Jehov\u00e1. /nJehov\u00e1 Dios m\u00edo, mucho te has engrandecido; /nTe has vestido de gloria y de magnificencia.",
   "2": "/nEl que se cubre de luz como de vestidura, /nQue extiende los cielos como una cortina,",
   "3": "/nQue establece sus aposentos entre las aguas, /nEl que pone las nubes por su carroza, /nEl que anda sobre las alas del viento;",

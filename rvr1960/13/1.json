@@ -1,6 +1,23 @@
 {
   "book": "1 Cr\u00f3nicas",
   "chapter": 1,
+  "headings": {
+    "1": [
+      "Descendientes de Ad\u00e1n"
+    ],
+    "5": [
+      "Descendientes de los hijos de No\u00e9"
+    ],
+    "24": [
+      "Descendientes de Sem"
+    ],
+    "28": [
+      "Descendientes de Ismael y de Cetura"
+    ],
+    "34": [
+      "Descendientes de Esa\u00fa"
+    ]
+  },
   "1": "Ad\u00e1n, Set, En\u00f3s,",
   "2": "Cain\u00e1n, Mahalaleel, Jared,",
   "3": "Enoc, Matusal\u00e9n, Lamec,",

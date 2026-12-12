@@ -1,6 +1,11 @@
 {
   "book": "Ester",
   "chapter": 1,
+  "headings": {
+    "1": [
+      "La reina Vasti desaf\u00eda a Asuero"
+    ]
+  },
   "1": "Aconteci\u00f3 en los d\u00edas de Asuero, el Asuero que rein\u00f3 desde la India hasta Etiop\u00eda sobre ciento veintisiete provincias,",
   "2": "que en aquellos d\u00edas, cuando fue afirmado el rey Asuero sobre el trono de su reino, el cual estaba en Susa capital del reino,",
   "3": "en el tercer a\u00f1o de su reinado hizo banquete a todos sus pr\u00edncipes y cortesanos, teniendo delante de \u00e9l a los m\u00e1s poderosos de Persia y de Media, gobernadores y pr\u00edncipes de provincias,",

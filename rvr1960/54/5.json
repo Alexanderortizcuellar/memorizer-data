@@ -1,6 +1,11 @@
 {
   "book": "1 Timoteo",
   "chapter": 5,
+  "headings": {
+    "1": [
+      "Deberes hacia los dem\u00e1s"
+    ]
+  },
   "1": "No reprendas al anciano, sino exh\u00f3rtale como a padre; a los m\u00e1s j\u00f3venes, como a hermanos;",
   "2": "a las ancianas, como a madres; a las jovencitas, como a hermanas, con toda pureza.",
   "3": "Honra a las viudas que en verdad lo son.",

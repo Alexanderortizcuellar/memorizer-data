@@ -1,6 +1,14 @@
 {
   "book": "Hechos",
   "chapter": 19,
+  "headings": {
+    "1": [
+      "Pablo en \u00c9feso"
+    ],
+    "23": [
+      "El alboroto en \u00c9feso"
+    ]
+  },
   "1": "Aconteci\u00f3 que entre tanto que Apolos estaba en Corinto, Pablo, despu\u00e9s de recorrer las regiones superiores, vino a Efeso, y hallando a ciertos disc\u00edpulos,",
   "2": "les dijo: \u00bfRecibisteis el Esp\u00edritu Santo cuando cre\u00edsteis? Y ellos le dijeron: Ni siquiera hemos o\u00eddo si hay Esp\u00edritu Santo.",
   "3": "Entonces dijo: \u00bfEn qu\u00e9, pues, fuisteis bautizados? Ellos dijeron: En el bautismo de Juan.",

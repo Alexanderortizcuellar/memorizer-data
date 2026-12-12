@@ -1,6 +1,14 @@
 {
   "book": "S.Juan",
   "chapter": 4,
+  "headings": {
+    "1": [
+      "Jes\u00fas y la mujer samaritana"
+    ],
+    "43": [
+      "Jes\u00fas sana al hijo de un noble"
+    ]
+  },
   "1": "Cuando, pues, el Se\u00f1or entendi\u00f3 que los fariseos hab\u00edan o\u00eddo decir: Jes\u00fas hace y bautiza m\u00e1s disc\u00edpulos que Juan",
   "2": "(aunque Jes\u00fas no bautizaba, sino sus disc\u00edpulos),",
   "3": "sali\u00f3 de Judea, y se fue otra vez a Galilea.",

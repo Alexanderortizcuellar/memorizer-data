@@ -1,6 +1,17 @@
 {
   "book": "Deuteronomio",
   "chapter": 23,
+  "headings": {
+    "1": [
+      "Los excluidos de la congregaci\u00f3n"
+    ],
+    "9": [
+      "Leyes sanitarias"
+    ],
+    "15": [
+      "Leyes humanitarias"
+    ]
+  },
   "1": "No entrar\u00e1 en la congregaci\u00f3n de Jehov\u00e1 el que tenga magullados los test\u00edculos, o amputado su miembro viril.",
   "2": "No entrar\u00e1 bastardo en la congregaci\u00f3n de Jehov\u00e1; ni hasta la d\u00e9cima generaci\u00f3n no entrar\u00e1n en la congregaci\u00f3n de Jehov\u00e1.",
   "3": "No entrar\u00e1 amonita ni moabita en la congregaci\u00f3n de Jehov\u00e1, ni hasta la d\u00e9cima generaci\u00f3n de ellos; no entrar\u00e1n en la congregaci\u00f3n de Jehov\u00e1 para siempre,",

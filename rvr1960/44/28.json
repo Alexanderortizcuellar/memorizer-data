@@ -1,6 +1,17 @@
 {
   "book": "Hechos",
   "chapter": 28,
+  "headings": {
+    "1": [
+      "Pablo en la isla de Malta"
+    ],
+    "11": [
+      "Pablo llega a Roma"
+    ],
+    "17": [
+      "Pablo predica en Roma"
+    ]
+  },
   "1": "Estando ya a salvo, supimos que la isla se llamaba Malta.",
   "2": "Y los naturales nos trataron con no poca humanidad; porque encendiendo un fuego, nos recibieron a todos, a causa de la lluvia que ca\u00eda, y del fr\u00edo.",
   "3": "Entonces, habiendo recogido Pablo algunas ramas secas, las ech\u00f3 al fuego; y una v\u00edbora, huyendo del calor, se le prendi\u00f3 en la mano.",

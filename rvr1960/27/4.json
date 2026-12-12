@@ -1,6 +1,11 @@
 {
   "book": "Daniel",
   "chapter": 4,
+  "headings": {
+    "1": [
+      "La locura de Nabucodonosor"
+    ]
+  },
   "1": "Nabucodonosor rey, a todos los pueblos, naciones y lenguas que moran en toda la tierra: Paz os sea multiplicada.",
   "2": "Conviene que yo declare las se\u00f1ales y milagros que el Dios Alt\u00edsimo ha hecho conmigo.",
   "3": "\u00a1Cu\u00e1n grandes son sus se\u00f1ales, y cu\u00e1n potentes sus maravillas! Su reino, reino sempiterno, y su se\u00f1or\u00edo de generaci\u00f3n en generaci\u00f3n.",

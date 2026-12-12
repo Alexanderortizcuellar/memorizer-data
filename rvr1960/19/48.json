@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 48,
+  "headings": {
+    "1": [
+      "Hermosura y gloria de Sion"
+    ]
+  },
   "1": "/nGrande es Jehov\u00e1, y digno de ser en gran manera alabado /nEn la ciudad de nuestro Dios, en su monte santo.",
   "2": "/nHermosa provincia, el gozo de toda la tierra, /nEs el monte de Sion, a los lados del norte, /nLa ciudad del gran Rey.",
   "3": "/nEn sus palacios Dios es conocido por refugio.",

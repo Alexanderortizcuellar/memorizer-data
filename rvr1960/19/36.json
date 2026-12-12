@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 36,
+  "headings": {
+    "1": [
+      "La misericordia de Dios"
+    ]
+  },
   "1": "/nLa iniquidad del imp\u00edo me dice al coraz\u00f3n: /nNo hay temor de Dios delante de sus ojos.",
   "2": "/nSe lisonjea, por tanto, en sus propios ojos, /nDe que su iniquidad no ser\u00e1 hallada y aborrecida.",
   "3": "/nLas palabras de su boca son iniquidad y fraude; /nHa dejado de ser cuerdo y de hacer el bien.",

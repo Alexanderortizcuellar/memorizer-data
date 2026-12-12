@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 33,
+  "headings": {
+    "1": [
+      "Alabanzas al Creador y Preservador"
+    ]
+  },
   "1": "/nAlegraos, oh justos, en Jehov\u00e1; /nEn los \u00edntegros es hermosa la alabanza.",
   "2": "/nAclamad a Jehov\u00e1 con arpa; /nCantadle con salterio y decacordio.",
   "3": "/nCantadle c\u00e1ntico nuevo; /nHacedlo bien, ta\u00f1endo con j\u00fabilo.",

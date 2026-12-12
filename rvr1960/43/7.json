@@ -1,6 +1,32 @@
 {
   "book": "S.Juan",
   "chapter": 7,
+  "headings": {
+    "1": [
+      "Incredulidad de los hermanos de Jes\u00fas"
+    ],
+    "10": [
+      "Jes\u00fas en la fiesta de los tabern\u00e1culos"
+    ],
+    "25": [
+      "\u00bfEs \u00e9ste el Cristo?"
+    ],
+    "32": [
+      "Los fariseos env\u00edan alguaciles para prender a Jes\u00fas"
+    ],
+    "37": [
+      "R\u00edos de agua viva"
+    ],
+    "40": [
+      "Divisi\u00f3n entre la gente"
+    ],
+    "45": [
+      "\u00a1Nunca ha hablado hombre as\u00ed!"
+    ],
+    "53": [
+      "La mujer ad\u00faltera"
+    ]
+  },
   "1": "Despu\u00e9s de estas cosas, andaba Jes\u00fas en Galilea; pues no quer\u00eda andar en Judea, porque los jud\u00edos procuraban matarle.",
   "2": "Estaba cerca la fiesta de los jud\u00edos, la de los tabern\u00e1culos;",
   "3": "y le dijeron sus hermanos: Sal de aqu\u00ed, y vete a Judea, para que tambi\u00e9n tus disc\u00edpulos vean las obras que haces.",

@@ -1,6 +1,11 @@
 {
   "book": "1 Samuel",
   "chapter": 1,
+  "headings": {
+    "1": [
+      "Nacimiento de Samuel"
+    ]
+  },
   "1": "Hubo un var\u00f3n de Ramataim de Zofim, del monte de Efra\u00edn, que se llamaba Elcana hijo de Jeroham, hijo de Eli\u00fa, hijo de Tohu, hijo de Zuf, efrateo.",
   "2": "Y ten\u00eda \u00e9l dos mujeres; el nombre de una era Ana, y el de la otra, Penina. Y Penina ten\u00eda hijos, mas Ana no los ten\u00eda.",
   "3": "Y todos los a\u00f1os aquel var\u00f3n sub\u00eda de su ciudad para adorar y para ofrecer sacrificios a Jehov\u00e1 de los ej\u00e9rcitos en Silo, donde estaban dos hijos de El\u00ed, Ofni y Finees, sacerdotes de Jehov\u00e1.",

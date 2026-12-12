@@ -1,6 +1,14 @@
 {
   "book": "S. Mateo",
   "chapter": 3,
+  "headings": {
+    "1": [
+      "Predicaci\u00f3n de Juan el Bautista"
+    ],
+    "13": [
+      "El bautismo de Jes\u00fas"
+    ]
+  },
   "1": "En aquellos d\u00edas vino Juan el Bautista predicando en el desierto de Judea,",
   "2": "y diciendo: Arrepent\u00edos, porque el reino de los cielos se ha acercado.",
   "3": "Pues \u00e9ste es aquel de quien habl\u00f3 el profeta Isa\u00edas, cuando dijo: par /nVoz del que clama en el desierto: /nPreparad el camino del Se\u00f1or, /nEnderezad sus sendas.",

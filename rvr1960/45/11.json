@@ -1,6 +1,17 @@
 {
   "book": "Romanos",
   "chapter": 11,
+  "headings": {
+    "1": [
+      "El remanente de Israel"
+    ],
+    "11": [
+      "La salvaci\u00f3n de los gentiles"
+    ],
+    "25": [
+      "La restauraci\u00f3n de Israel"
+    ]
+  },
   "1": "Digo, pues: \u00bfHa desechado Dios a su pueblo? En ninguna manera. Porque tambi\u00e9n yo soy israelita, de la descendencia de Abraham, de la tribu de Benjam\u00edn.",
   "2": "No ha desechado Dios a su pueblo, al cual desde antes conoci\u00f3. \u00bfO no sab\u00e9is qu\u00e9 dice de El\u00edas la Escritura, c\u00f3mo invoca a Dios contra Israel, diciendo:",
   "3": "Se\u00f1or, a tus profetas han dado muerte, y tus altares han derribado; y s\u00f3lo yo he quedado, y procuran matarme?",

@@ -1,6 +1,11 @@
 {
   "book": "2 Corintios",
   "chapter": 8,
+  "headings": {
+    "1": [
+      "La ofrenda para los santos"
+    ]
+  },
   "1": "Asimismo, hermanos, os hacemos saber la gracia de Dios que se ha dado a las iglesias de Macedonia;",
   "2": "que en grande prueba de tribulaci\u00f3n, la abundancia de su gozo y su profunda pobreza abundaron en riquezas de su generosidad.",
   "3": "Pues doy testimonio de que con agrado han dado conforme a sus fuerzas, y aun m\u00e1s all\u00e1 de sus fuerzas,",

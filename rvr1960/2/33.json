@@ -1,6 +1,11 @@
 {
   "book": "\u00c9xodo",
   "chapter": 33,
+  "headings": {
+    "1": [
+      "La presencia de Dios prometida"
+    ]
+  },
   "1": "Jehov\u00e1 dijo a Mois\u00e9s: Anda, sube de aqu\u00ed, t\u00fa y el pueblo que sacaste de la tierra de Egipto, a la tierra de la cual jur\u00e9 a Abraham, Isaac y Jacob, diciendo: A tu descendencia la dar\u00e9;",
   "2": "y yo enviar\u00e9 delante de ti el \u00e1ngel, y echar\u00e9 fuera al cananeo y al amorreo, al heteo, al ferezeo, al heveo y al jebuseo",
   "3": "(a la tierra que fluye leche y miel), pero yo no subir\u00e9 en medio de ti, porque eres pueblo de dura cerviz, no sea que te consuma en el camino.",

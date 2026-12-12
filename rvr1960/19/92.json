@@ -1,6 +1,11 @@
 {
   "book": "Salmos",
   "chapter": 92,
+  "headings": {
+    "1": [
+      "Alabanza por la bondad de Dios"
+    ]
+  },
   "1": "/nBueno es alabarte, oh Jehov\u00e1, /nY cantar salmos a tu nombre, oh Alt\u00edsimo;",
   "2": "/nAnunciar por la ma\u00f1ana tu misericordia, /nY tu fidelidad cada noche,",
   "3": "/nEn el decacordio y en el salterio, /nEn tono suave con el arpa.",

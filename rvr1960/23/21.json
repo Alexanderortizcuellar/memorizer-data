@@ -1,6 +1,17 @@
 {
   "book": "Isa\u00edas",
   "chapter": 21,
+  "headings": {
+    "1": [
+      "Profec\u00eda sobre el desierto del mar"
+    ],
+    "11": [
+      "Profec\u00eda sobre Duma"
+    ],
+    "13": [
+      "Profec\u00eda sobre Arabia"
+    ]
+  },
   "1": "Profec\u00eda sobre el desierto del mar. Como torbellino del Neguev, as\u00ed viene del desierto, de la tierra horrenda.",
   "2": "Visi\u00f3n dura me ha sido mostrada. El prevaricador prevarica, y el destructor destruye. Sube, oh Elam; sitia, oh Media. Todo su gemido hice cesar.",
   "3": "Por tanto, mis lomos se han llenado de dolor; angustias se apoderaron de m\u00ed, como angustias de mujer de parto; me agobi\u00e9 oyendo, y al ver me he espantado.",

@@ -1,6 +1,14 @@
 {
   "book": "N\u00fameros",
   "chapter": 6,
+  "headings": {
+    "1": [
+      "El voto de los nazareos"
+    ],
+    "22": [
+      "La bendici\u00f3n sacerdotal"
+    ]
+  },
   "1": "Habl\u00f3 Jehov\u00e1 a Mois\u00e9s, diciendo:",
   "2": "Habla a los hijos de Israel y diles: El hombre o la mujer que se apartare haciendo voto de nazareo, para dedicarse a Jehov\u00e1,",
   "3": "se abstendr\u00e1 de vino y de sidra; no beber\u00e1 vinagre de vino, ni vinagre de sidra, ni beber\u00e1 ning\u00fan licor de uvas, ni tampoco comer\u00e1 uvas frescas ni secas.",
